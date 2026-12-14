@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>阿Q K歌 · 手機遙控</title>
+  <style>
+    :root{color-scheme:light;--bg:#eef2f7;--card:#fff;--text:#172333;--muted:#526274;--line:#c8d2df;--accent:#1859a9;--button:#e7eef8;--danger:#b62b3b;--shadow:0 5px 24px #1723330a}
+    :root[data-theme="dark"]{color-scheme:dark;--bg:#101722;--card:#1a2533;--text:#edf4ff;--muted:#b1c1d5;--line:#42536a;--accent:#83b9ff;--button:#263a52;--danger:#ff97a2;--shadow:none}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:680px;margin:auto;padding:20px 16px max(30px,env(safe-area-inset-bottom))}header{margin-bottom:16px}h1{font-size:1.6rem;margin:0 0 4px}h2{font-size:1.08rem;margin:0 0 16px}p{margin:8px 0}.muted,.hint{color:var(--muted)}.hint{font-size:.875rem}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px;box-shadow:var(--shadow)}.preferences{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-weight:600}select,input[type=text]{width:100%;min-height:46px;margin-top:6px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);padding:9px 10px;font:inherit;min-width:0}button{border:1px solid var(--line);border-radius:11px;min-height:48px;padding:10px 14px;background:var(--button);color:var(--text);font:600 1rem/1.3 system-ui;cursor:pointer;touch-action:manipulation;overflow-wrap:anywhere}button.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}button.danger{color:var(--danger)}button:disabled,input:disabled,select:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{border:2px solid var(--accent);color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.buttons.three{grid-template-columns:repeat(3,minmax(0,1fr))}#pairButton{width:100%;margin-top:14px}#pairCode{font-size:1.4rem;letter-spacing:.18em;text-align:center}#connection{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-weight:600}#connection::before{content:"";width:10px;height:10px;border-radius:50%;background:#8c99ab}#connection[data-status=online]::before{background:#23976c}#connection[data-status=offline]::before{background:var(--danger)}#notice{min-height:24px;margin:12px 2px 0;overflow-wrap:anywhere;color:var(--danger)}.slider{margin:20px 0}.slider:first-of-type{margin-top:8px}.slider:last-child{margin-bottom:0}.slider-label{display:flex;align-items:center;justify-content:space-between;gap:10px}.slider-label output{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700;white-space:nowrap}input[type=range]{width:100%;height:42px;margin:4px 0 0;accent-color:var(--accent);touch-action:pan-y}.record-line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.timer{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}.recording{color:var(--danger)}.warning{border-left:3px solid var(--accent);padding-left:12px;font-size:.875rem;color:var(--muted)}[hidden]{display:none!important}footer{margin-top:22px;color:var(--muted);font-size:.8rem;overflow-wrap:anywhere}.time-line{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;color:var(--muted);font-size:.875rem}@media(max-width:360px){main{padding:16px 10px}.card{padding:14px}.preferences{grid-template-columns:1fr}.buttons.three{grid-template-columns:1fr}h1{font-size:1.4rem}}
+  </style>
+  <script src="/remote.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1 data-i18n="title">手機遙控</h1>
+    <p class="muted" data-i18n="subtitle">阿Q K歌 · 同區域網路</p>
+    <div id="connection" data-status="waiting" role="status">尚未配對</div>
+  </header>
+  <section class="card preferences" aria-label="Preferences">
+    <label><span data-i18n="language">語言</span><select id="language"><option value="zh-TW">繁體中文</option><option value="zh-CN">简体中文</option><option value="en">English</option></select></label>
+    <label><span data-i18n="theme">主題</span><select id="theme"><option value="light" data-i18n="light">淺色</option><option value="dark" data-i18n="dark">深色</option></select></label>
+  </section>
+  <p id="notice" role="alert" aria-live="polite"></p>
+  <section id="pairCard" class="card">
+    <h2 data-i18n="pairTitle">連接你的電腦</h2>
+    <p class="hint" data-i18n="pairHint">在電腦程式開啟手機遙控，掃描 QR Code，或輸入畫面上的 8 位配對碼。</p>
+    <form id="pairForm">
+      <label for="pairCode" data-i18n="pairCode">配對碼</label>
+      <input id="pairCode" name="code" type="text" inputmode="numeric" maxlength="8" minlength="8" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+      <button id="pairButton" class="primary" type="submit" data-i18n="pair">配對</button>
+    </form>
+  </section>
+  <div id="controls" hidden>
+    <p id="engineHint" class="hint"></p>
+    <section class="card">
+      <h2 data-i18n="mixer">音量與監聽</h2>
+      <div class="slider"><div class="slider-label"><label for="micGain" data-i18n="micGain">麥克風音量</label><output id="micGainValue" for="micGain">100%</output></div><input id="micGain" data-command="micGain" type="range" min="0" max="150" step="1" value="100"></div>
+      <div class="slider"><div class="slider-label"><label for="micBoostDb" data-i18n="micBoostDb">麥克風額外增益</label><output id="micBoostDbValue" for="micBoostDb">+0%</output></div><input id="micBoostDb" data-command="micBoostDb" type="range" min="0" max="20" step="1" value="0"><p class="hint" data-i18n="micBoostHint"></p></div>
+      <div class="slider">
+        <label for="micGateEnabled" style="display:flex;align-items:center;gap:10px;min-height:48px"><input id="micGateEnabled" data-command="micGateEnabled" type="checkbox" style="width:22px;height:22px;flex-shrink:0;accent-color:var(--accent)"><span data-i18n="micGateEnabled">啟用麥克風噪音門</span></label>
+        <div class="slider-label"><label for="micGateThresholdDb" data-i18n="micGateThresholdDb">噪音門門檻</label><output id="micGateThresholdDbValue" for="micGateThresholdDb">-45 dB</output></div>
+        <input id="micGateThresholdDb" data-command="micGateThresholdDb" type="range" min="-80" max="-10" step="1" value="-45" aria-describedby="micGateHint">
+        <p id="micGateHint" class="hint" data-i18n="micGateHint">低於門檻的麥克風聲音會平滑關閉；門檻太高可能切掉輕聲或句尾。</p>
+        <p class="hint"><span data-i18n="micInputDb">原始輸入</span>：<output id="micInputDbValue">-100.0 dBFS</output> · <span id="micGateStatus">噪音門已關閉</span></p>
+      </div>
+      <div class="slider"><div class="slider-label"><label for="musicGain" data-i18n="musicGain">伴奏輸出（聽眾）</label><output id="musicGainValue" for="musicGain">70%</output></div><input id="musicGain" data-command="musicGain" type="range" min="0" max="150" step="0.01" value="70"></div>
+      <div class="slider"><div class="slider-label"><label for="musicOffsetMs" data-i18n="musicOffsetMs">伴奏時間偏移（OFFSET）</label><output id="musicOffsetMsValue" for="musicOffsetMs">0 ms</output></div><input id="musicOffsetMs" data-command="musicOffsetMs" type="range" min="0" max="2000" step="1" value="0" aria-describedby="musicOffsetHint"><p id="musicOffsetHint" class="hint" data-i18n="musicOffsetHint"></p><button id="musicOffsetReset" data-command="musicOffsetMs" data-i18n="resetOffset">歸零</button></div>
+      <div class="slider"><div class="slider-label"><label for="musicMonitorGain" data-i18n="musicMonitorGain">伴奏監聽（自己）</label><output id="musicMonitorGainValue" for="musicMonitorGain">56%</output></div><input id="musicMonitorGain" data-command="musicMonitorGain" type="range" min="0" max="150" step="0.01" value="56"></div>
+      <p class="hint" data-i18n="musicDbHint">100% 為原始音量，0% 為靜音；支援小數細調。</p>
+      <p id="musicMonitorUnavailable" class="hint" data-i18n="musicMonitorUnavailable" hidden>此瀏覽器模式直接播放，播放器音量也可能影響聽眾。請調整播放器音量，或在電腦停止混音後啟用獨立監聽相容模式。</p>
+      <p id="externalVolumeHint" class="hint" data-i18n="externalVolumeHint">一般外部瀏覽器的音量，請在該播放器或 Windows 音量混音器調整；調整也可能影響聽眾。</p>
+      <div class="slider"><div class="slider-label"><label for="masterGain" data-i18n="masterGain">混音輸出（聽眾）</label><output id="masterGainValue" for="masterGain">100%</output></div><input id="masterGain" data-command="masterGain" type="range" min="0" max="100" step="1" value="100"></div>
+      <div class="buttons"><button id="micMute" data-command="micMute" aria-pressed="false" data-i18n="micMute">麥克風靜音</button><button id="musicMute" data-command="musicMute" aria-pressed="false" data-i18n="musicMute">伴奏輸出靜音</button></div>
+      <div class="buttons"><button id="monitorMic" data-command="monitorMic" aria-pressed="false" data-i18n="monitorMic">監聽麥克風</button></div>
+    </section>
+    <section class="card">
+      <h2 data-i18n="effects">音效</h2>
+      <div class="slider"><div class="slider-label"><label for="echo" data-i18n="echo">回音</label><output id="echoValue" for="echo">0%</output></div><input id="echo" data-command="echo" type="range" min="0" max="40" step="1" value="0"></div>
+      <div class="slider"><div class="slider-label"><label for="key" data-i18n="key">伴奏升降 Key</label><output id="keyValue" for="key">0</output></div><input id="key" data-command="key" type="range" min="-12" max="12" step="1" value="0"></div>
+    </section>
+    <section class="card">
+      <h2 data-i18n="playback">播放控制</h2>
+      <div class="buttons three"><button id="play" data-command="play" data-i18n="play">播放</button><button id="pause" data-command="pause" data-i18n="pause">暫停</button><button id="rewind" data-command="rewind" data-i18n="rewind">回到開頭</button></div>
+      <div class="slider"><label for="seek" data-i18n="seek">播放進度</label><input id="seek" data-command="seek" type="range" min="0" max="1" step="1" value="0"><div class="time-line"><output id="positionValue" for="seek">0:00</output><span id="durationValue">0:00</span></div></div>
+      <p class="hint" data-i18n="seekHint">進度控制限本機歌曲。</p>
+    </section>
+    <section class="card">
+      <div class="record-line"><h2 data-i18n="recording">錄音</h2><output id="recordTime" class="timer">0:00</output></div>
+      <p id="recordStatus" class="hint"></p>
+      <div class="buttons"><button id="recordStart" data-command="recordStart" data-i18n="recordStart">開始錄音</button><button id="recordStop" class="danger" data-command="recordStop" data-i18n="recordStop">停止錄音</button></div>
+    </section>
+  </div>
+  <footer>
+    <p class="warning" data-i18n="httpWarning">同區網遙控使用 HTTP，未加密；請只在可信任的私人網路使用。</p>
+    <p data-i18n="footer">手機斷線不影響電腦混音及錄音。可在電腦關閉遙控或撤銷配對。</p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{47DCEC05-D77D-4ED7-996D-BEC4C5671A66}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaraokeMixer.App", "src\KaraokeMixer.App\KaraokeMixer.App.csproj", "{4D57F06D-2493-498B-A041-876B89400285}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaraokeMixer.Audio", "src\KaraokeMixer.Audio\KaraokeMixer.Audio.csproj", "{895F3CF8-8A96-4887-A8E2-C8F69C69DCA9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{020F38E2-B7D6-40BA-819C-5E3E5133726A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaraokeMixer.RemoteTests", "tests\KaraokeMixer.RemoteTests\KaraokeMixer.RemoteTests.csproj", "{D301BAAB-14B2-4C4C-B8BA-EBA850734F04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaraokeMixer.Tests", "tests\KaraokeMixer.Tests\KaraokeMixer.Tests.csproj", "{ED960B2E-BFAF-4FCC-9636-227AEA9D9E89}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaraokeMixer.TuningTests", "tests\KaraokeMixer.TuningTests\KaraokeMixer.TuningTests.csproj", "{7C68573D-B4C1-47FB-BC0D-8C7D1A5E4869}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaraokeMixer.UpdateTests", "tests\KaraokeMixer.UpdateTests\KaraokeMixer.UpdateTests.csproj", "{3A7916E3-D041-49ED-949A-41E8370E5C6F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D57F06D-2493-498B-A041-876B89400285}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D57F06D-2493-498B-A041-876B89400285}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D57F06D-2493-498B-A041-876B89400285}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D57F06D-2493-498B-A041-876B89400285}.Release|Any CPU.Build.0 = Release|Any CPU
+		{895F3CF8-8A96-4887-A8E2-C8F69C69DCA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{895F3CF8-8A96-4887-A8E2-C8F69C69DCA9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{895F3CF8-8A96-4887-A8E2-C8F69C69DCA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{895F3CF8-8A96-4887-A8E2-C8F69C69DCA9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D301BAAB-14B2-4C4C-B8BA-EBA850734F04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D301BAAB-14B2-4C4C-B8BA-EBA850734F04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D301BAAB-14B2-4C4C-B8BA-EBA850734F04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D301BAAB-14B2-4C4C-B8BA-EBA850734F04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ED960B2E-BFAF-4FCC-9636-227AEA9D9E89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED960B2E-BFAF-4FCC-9636-227AEA9D9E89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED960B2E-BFAF-4FCC-9636-227AEA9D9E89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED960B2E-BFAF-4FCC-9636-227AEA9D9E89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C68573D-B4C1-47FB-BC0D-8C7D1A5E4869}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C68573D-B4C1-47FB-BC0D-8C7D1A5E4869}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C68573D-B4C1-47FB-BC0D-8C7D1A5E4869}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C68573D-B4C1-47FB-BC0D-8C7D1A5E4869}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A7916E3-D041-49ED-949A-41E8370E5C6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A7916E3-D041-49ED-949A-41E8370E5C6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A7916E3-D041-49ED-949A-41E8370E5C6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A7916E3-D041-49ED-949A-41E8370E5C6F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4D57F06D-2493-498B-A041-876B89400285} = {47DCEC05-D77D-4ED7-996D-BEC4C5671A66}
+		{895F3CF8-8A96-4887-A8E2-C8F69C69DCA9} = {47DCEC05-D77D-4ED7-996D-BEC4C5671A66}
+		{D301BAAB-14B2-4C4C-B8BA-EBA850734F04} = {020F38E2-B7D6-40BA-819C-5E3E5133726A}
+		{ED960B2E-BFAF-4FCC-9636-227AEA9D9E89} = {020F38E2-B7D6-40BA-819C-5E3E5133726A}
+		{7C68573D-B4C1-47FB-BC0D-8C7D1A5E4869} = {020F38E2-B7D6-40BA-819C-5E3E5133726A}
+		{3A7916E3-D041-49ED-949A-41E8370E5C6F} = {020F38E2-B7D6-40BA-819C-5E3E5133726A}
+	EndGlobalSection
+EndGlobal

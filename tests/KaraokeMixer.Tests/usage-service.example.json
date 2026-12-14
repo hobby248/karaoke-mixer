@@ -1,0 +1,10 @@
+{
+  "Endpoint": "https://service.example.invalid/api/usage",
+  "Operator": "Test",
+  "Region": "台灣",
+  "RetentionDays": 30,
+  "PrivacyUrl": "https://service.example.invalid/privacy",
+  "Contact": "Demo",
+  "FeedbackRetentionDays": 90,
+  "FeedbackEnabled": true
+}

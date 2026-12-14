@@ -1,0 +1,24 @@
+<Window x:Class="KaraokeMixer.App.DriverSetupWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="音訊驅動安裝引導" Width="650" Height="560" MinWidth="600" MinHeight="520"
+        Background="#10151F" Foreground="#EDF2FA" FontFamily="Microsoft JhengHei UI" FontSize="15" WindowStartupLocation="CenterOwner">
+    <DockPanel Margin="26">
+        <StackPanel DockPanel.Dock="Top">
+            <TextBlock Text="設定 Discord 混音麥克風" FontSize="24" FontWeight="Bold" Margin="0,0,0,16"/>
+            <Border Background="#1B2433" CornerRadius="9" Padding="18" Margin="0,0,0,16">
+                <StackPanel><TextBlock Text="隨附 VB-CABLE 標準版官方原始安裝包" FontWeight="SemiBold"/>
+                    <TextBlock Text="VB-CABLE 由 VB-Audio 提供，是 Donationware，歡迎捐款支持。" TextWrapping="Wrap" Foreground="#B9C9DD" Margin="0,8,0,4"/>
+                    <TextBlock><Hyperlink NavigateUri="https://vb-audio.com/Cable/" RequestNavigate="Link_Click">官方來源與捐款：vb-audio.com/Cable</Hyperlink></TextBlock>
+                    <TextBlock Margin="0,6,0,0"><Hyperlink NavigateUri="https://vb-audio.com/Services/licensing.htm" RequestNavigate="Link_Click">VB-Audio 授權與再散布條款</Hyperlink></TextBlock>
+                </StackPanel>
+            </Border>
+            <TextBlock Text="1. 按下方按鈕，在 Windows 權限提示選「是」。&#10;2. 在官方安裝程式按「Install Driver」。&#10;3. 完成後，先儲存其他工作，再自行重新啟動電腦。&#10;4. 回到混音台按「重新偵測」。&#10;5. 本程式選 CABLE Input，Discord 輸入選 CABLE Output。" TextWrapping="Wrap" LineHeight="29"/>
+        </StackPanel>
+        <StackPanel DockPanel.Dock="Bottom" Margin="0,18,0,0">
+            <TextBlock x:Name="SetupStatus" Text="安裝只會在你按下按鈕後開始；本程式不會自動重新啟動電腦。" TextWrapping="Wrap" Foreground="#B9C9DD" Margin="0,0,0,14"/>
+            <Button x:Name="InstallButton" Content="啟動 VB-CABLE 官方安裝程式" Padding="14,12" Click="Install_Click"/>
+        </StackPanel>
+        <Grid/>
+    </DockPanel>
+</Window>

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="usage-service.example.json" LogicalName="KaraokeMixer.UsageService.Default.json" />
+    <EmbeddedResource Include="..\..\src\KaraokeMixer.App\Resources\Strings.json" LogicalName="KaraokeMixer.Strings.json" />
+    <Compile Include="..\..\src\KaraokeMixer.App\L.cs" Link="L.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\MusicLevel.cs" Link="MusicLevel.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\GainPresentation.cs" Link="GainPresentation.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\AccompanimentAddress.cs" Link="AccompanimentAddress.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\VbCablePackage.cs" Link="VbCablePackage.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\UpdatePackage.cs" Link="UpdatePackage.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\UpdateInstaller.cs" Link="UpdateInstaller.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\UpdateLease.cs" Link="UpdateLease.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\UserSettings.cs" Link="UserSettings.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\UsageClient.cs" Link="UsageClient.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\FeedbackClient.cs" Link="FeedbackClient.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\ClientIdentity.cs" Link="ClientIdentity.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\ClientAccess.cs" Link="ClientAccess.cs" />
+    <Compile Include="..\..\src\Shared\AutomaticErrorReport.cs" Link="AutomaticErrorReport.cs" />
+    <Compile Include="..\..\src\KaraokeMixer.App\WindowsStartupPolicy.cs" Link="WindowsStartupPolicy.cs" />
+    <ProjectReference Include="..\..\src\KaraokeMixer.Audio\KaraokeMixer.Audio.csproj" />
+  </ItemGroup>
+
+</Project>

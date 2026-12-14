@@ -2,6 +2,12 @@
 
 Windows 桌面 K 歌工具。把麥克風與 YouTube、瀏覽器或本機伴奏混合，再透過 VB-CABLE 送進 Discord。自己聽到的伴奏和聽眾收到的伴奏可以分開調整。
 
+## 原始碼
+
+[自行建置與測試](BUILDING.md) · [Windows 介面](src/KaraokeMixer.App) · [音訊引擎](src/KaraokeMixer.Audio) · [Rust 混音與升降 Key](native/pitch) · [測試](tests)
+
+這份原始碼以 3.0 RC2（v2.99.1）客戶端為基礎。自行建置版使用獨立設定目錄，未內嵌營運服務網址或 VB-CABLE。需要官方線上服務的使用者請下載下方 Windows ZIP。舊版發行標籤保留當時的內容，取得原始碼請選 main 分支。
+
 ## 下載
 
 | 頻道 | Windows x64 可攜版 | 校驗碼 | 版本說明 |
@@ -49,8 +55,8 @@ Windows 桌面 K 歌工具。把麥克風與 YouTube、瀏覽器或本機伴奏�
 
 ## 回報與授權
 
-使用統計與自動錯誤回報都預設關閉。啟用自動回報後，只會送出版本、日期、錯誤分類與防重複編號。自動回報需要服務端支援。必要服務連線會記錄安裝 UUID、版本、最近連線與來源 IP。可在程式內閱讀完整隱私告知，或使用「問題回報／功能建議」聯絡作者。
+官方下載版的使用統計與自動錯誤回報都預設關閉。啟用自動回報後，只會送出版本、日期、錯誤分類與防重複編號。自動回報需要服務端支援。必要服務連線會記錄安裝 UUID、版本、最近連線與來源 IP。可在程式內閱讀完整隱私告知，或使用「問題回報／功能建議」聯絡作者。
 
-作者為 **阿Q x Codex**，Discord ID 為 `quebecliec`。此儲存庫提供編譯後的程式與使用說明，原始碼維持私有。
+作者為 **阿Q x Codex**，Discord ID 為 `quebecliec`。Windows 客戶端原始碼採用 [MIT 授權](LICENSE)。NAS 後台、營運設定及第三方驅動不在開源範圍內。
 
 隨附的 VB-CABLE 是 VB-Audio 提供的 Donationware 官方標準版。其他第三方元件的授權與通知隨下載包附上。[VB-Audio 官方網站](https://vb-audio.com/Cable/) · [VB-Audio 授權條款](https://vb-audio.com/Services/licensing.htm)

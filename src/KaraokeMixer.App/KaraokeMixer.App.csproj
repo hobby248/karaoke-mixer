@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <!-- Numeric update comparisons must allow RC users to receive 3.0.0. -->
+    <Version>2.99.1</Version>
+    <InformationalVersion>3.0.0-rc.2</InformationalVersion>
+    <RuntimeFrameworkVersion>8.0.33</RuntimeFrameworkVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationIcon>Assets\App.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\AutomaticErrorReport.cs" Link="AutomaticErrorReport.cs" />
+    <Compile Include="..\Shared\DiagnosticsContracts.cs" Link="DiagnosticsContracts.cs" />
+    <Compile Include="..\Shared\TuningContracts.cs" Link="TuningContracts.cs" />
+    <Compile Include="..\Shared\ChoirContracts.cs" Link="ChoirContracts.cs" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3537.50" />
+    <PackageReference Include="QRCoder" Version="1.8.1" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\KaraokeMixer.Audio\KaraokeMixer.Audio.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\App.ico" />
+    <EmbeddedResource Include="BrowserPcm.js" />
+    <EmbeddedResource Include="BrowserPcm.Worklet.js" />
+
+    <EmbeddedResource Include="Resources\Strings.json" LogicalName="KaraokeMixer.Strings.json" />
+    <EmbeddedResource Include="Remote\remote.html" LogicalName="KaraokeMixer.Remote.remote.html" />
+    <EmbeddedResource Include="Remote\remote.js" LogicalName="KaraokeMixer.Remote.remote.js" />
+    <Content Include="../../prerequisites/VBCABLE_Driver_Pack45.zip" Condition="Exists('../../prerequisites/VBCABLE_Driver_Pack45.zip')" Link="prerequisites/VBCABLE_Driver_Pack45.zip" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

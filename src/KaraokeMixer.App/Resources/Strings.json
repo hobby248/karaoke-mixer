@@ -1,0 +1,3153 @@
+{
+  "伴奏殘響": {
+    "zh-CN": "伴奏混响",
+    "en": "Backing track reverb"
+  },
+  "伴奏殘響強度": {
+    "zh-CN": "伴奏混响强度",
+    "en": "Backing track reverb level"
+  },
+  "瀏覽器直出時，只有聽眾與混音錄音有伴奏殘響。": {
+    "zh-CN": "浏览器直出时，只有听众与混音录音有伴奏混响。",
+    "en": "With direct browser playback, only the audience and mixed recording hear backing track reverb."
+  },
+  "未變調": {
+    "zh-CN": "未变调",
+    "en": "Bypassed"
+  },
+  "混音 {0} · 升降 Key {1}": {
+    "zh-CN": "混音 {0} · 升降 Key {1}",
+    "en": "Mixer {0} · Pitch {1}"
+  },
+  "Rust 混音（測試）": {
+    "zh-CN": "Rust 混音（测试）",
+    "en": "Rust mixer (beta)"
+  },
+  "Rust 混音模組無法載入，已改用 C# 混音。": {
+    "zh-CN": "Rust 混音模块无法加载，已改用 C# 混音。",
+    "en": "Rust mixer unavailable. Using C# mixing."
+  },
+  "Rust 升降 Key（測試）": {
+    "zh-CN": "Rust 升降 Key（测试）",
+    "en": "Rust pitch shift (beta)"
+  },
+  "Rust 模組無法載入，已改用 C# 升降 Key。": {
+    "zh-CN": "Rust 模块无法加载，已改用 C# 升降 Key。",
+    "en": "Rust module unavailable. Using C# pitch shifting."
+  },
+  "單次混音最久 {0:0.00} ms，超過音訊區塊時長 {1} 次": {
+    "zh-CN": "单次混音最久 {0:0.00} ms，超过音频块时长 {1} 次",
+    "en": "Longest mix call {0:0.00} ms, exceeded audio block duration {1} times"
+  },
+  "人聲殘響": {
+    "zh-CN": "人声混响",
+    "en": "Vocal reverb"
+  },
+  "KTV 包廂": {
+    "zh-CN": "KTV 包厢",
+    "en": "Karaoke room"
+  },
+  "小舞台": {
+    "zh-CN": "小舞台",
+    "en": "Small stage"
+  },
+  "大廳": {
+    "zh-CN": "大厅",
+    "en": "Hall"
+  },
+  "殘響強度": {
+    "zh-CN": "混响强度",
+    "en": "Reverb level"
+  },
+  "自動傳送錯誤回報（選用）": {
+    "zh-CN": "自动发送错误报告（可选）",
+    "en": "Send error reports automatically (optional)"
+  },
+  "同意後僅傳送程式版本、UTC 日期及錯誤類別。閃退資料會在下次啟動後補送；不傳送錄音、路徑、截圖或例外原文。取消後停止傳送並捨棄待送資料；已收到的回報依隱私告知保留。": {
+    "zh-CN": "同意后仅发送程序版本、UTC 日期和错误类别。闪退报告会在下次启动后补发；不发送录音、路径、截图或异常原文。取消后停止发送并丢弃待发数据；已收到的报告按隐私说明保留。",
+    "en": "With consent, only the app version, UTC date and error category are sent. Crash reports are sent after the next launch. Recordings, paths, screenshots and raw exceptions are excluded. Turning this off stops new uploads and discards queued reports; received reports follow the privacy notice."
+  },
+  "無法儲存自動錯誤回報設定。": {
+    "zh-CN": "无法保存自动错误报告设置。",
+    "en": "Could not save the automatic error report setting."
+  },
+  "自動錯誤回報": {
+    "zh-CN": "自动错误报告",
+    "en": "Automatic error reports"
+  },
+"本機模式：兩邊使用同一份檔案。先選耳機、Key 歸零並開始混音，伴奏先不要播放。": {"zh-CN":"本地模式：双方使用同一份文件。先选择耳机、将升降调归零并开始混音，先不要播放伴奏。","en":"Local mode: use the same file on both PCs. Select headphones, reset pitch to zero, start mixing and leave the track paused."},
+"請在 Discord 同一個語音頻道連麥。本機模式只有房主送伴奏，加入者只送人聲。網路與裝置延遲仍可能讓聽眾聽到人聲有先後。": {"zh-CN":"请在 Discord 同一语音频道连麦。本地模式只有房主发送伴奏，加入者只发送人声。网络和设备延迟仍可能让听众听到人声有先后。","en":"Join the same Discord voice channel. In local mode, only the host sends the backing track. Network and device latency can still affect vocal alignment."},
+"YouTube 模式：雙方用官方播放器各自收聽。影片識別碼放在分享給對方的房間碼；後台只收比對用的指紋與長度。官方播放器直接連 YouTube。": {"zh-CN":"YouTube 模式：双方用官方播放器各自收听。视频标识包含在分享给对方的房间码中；后台只收到比对用的指纹和时长。官方播放器直接连接 YouTube。","en":"YouTube mode: both singers listen through the official player. The invite contains the video ID; the server receives only a matching fingerprint and duration. The player connects directly to YouTube."},
+"開房用 YouTube 連結（留空使用本機檔案）": {"zh-CN":"开房用 YouTube 链接（留空使用本地文件）","en":"YouTube link for the host (leave blank for a local file)"},
+"加入：貼上房主給的完整房間碼": {"zh-CN":"加入：粘贴房主提供的完整房间码","en":"Join: paste the full room code from the host"},
+"請輸入有效的 YouTube 影片連結。": {"zh-CN":"请输入有效的 YouTube 视频链接。","en":"Enter a valid YouTube video link."},
+"YouTube 播放器已關閉，合唱房已結束。": {"zh-CN":"YouTube 播放器已关闭，合唱房已结束。","en":"The YouTube player closed, so the room ended."},
+"無法開啟 YouTube 播放器或建立合唱連線。": {"zh-CN":"无法打开 YouTube 播放器或建立合唱连接。","en":"Could not open the YouTube player or connect to the room."},
+"YouTube 伴奏只供各自監聽；請在 Discord 連麥。": {"zh-CN":"YouTube 伴奏只供各自监听；请在 Discord 连麦。","en":"YouTube backing is for personal listening. Join Discord for voice."},
+"YouTube 合唱播放器": {"zh-CN":"YouTube 合唱播放器","en":"YouTube duet player"},
+"正片已可播放": {"zh-CN":"正片已可播放","en":"Video is ready"},
+"重新跟上房主": {"zh-CN":"重新跟上房主","en":"Catch up to host"},
+"請在官方播放器按播放，確認看到正片後，再按「正片已可播放」。": {"zh-CN":"请在官方播放器按播放，确认看到正片后，再按“正片已可播放”。","en":"Press play in the official player. When the actual video starts, click “Video is ready”."},
+"播放器阻擋自動播放。請在播放器按播放，再按「重新跟上房主」。": {"zh-CN":"播放器阻止自动播放。请在播放器按播放，再按“重新跟上房主”。","en":"Autoplay was blocked. Press play in the player, then click “Catch up to host”."},
+"YouTube 無法嵌入或播放這部影片，請另選影片。": {"zh-CN":"YouTube 无法嵌入或播放此视频，请另选视频。","en":"YouTube cannot embed or play this video. Try another one."},
+"YouTube 正在緩衝；請通知房主暫停，準備好後重新跟上。": {"zh-CN":"YouTube 正在缓冲；请通知房主暂停，准备好后重新跟上。","en":"YouTube is buffering. Ask the host to pause, then catch up when ready."},
+"播放與房間進度不同，可按「重新跟上房主」。": {"zh-CN":"播放与房间进度不同，可按“重新跟上房主”。","en":"Playback differs from the room position. Click “Catch up to host” if needed."},
+"此播放器只供本機聽伴奏，不會將音軌送到 Discord。": {"zh-CN":"此播放器只供本地听伴奏，不会把音轨发送到 Discord。","en":"This player is for personal listening and does not send its audio to Discord."},
+"雙人合唱房": {"zh-CN":"双人合唱房","en":"Duet room"},
+"雙人合唱房（測試中・未驗證）": {"zh-CN":"双人合唱房（测试中・未验证）","en":"Duet room (experimental, unverified)"},
+"雙方使用同一份本機伴奏檔。先在主視窗選耳機、將 Key 歸零並開始混音，伴奏先不要播放。": {"zh-CN":"双方使用同一份本地伴奏文件。先在主窗口选择耳机、将升降调归零并开始混音，先不要播放伴奏。","en":"Use the same local backing track. Select headphones, reset pitch to zero, and start mixing in the main window. Leave the track paused."},
+"請在 Discord 同一個語音頻道連麥。房主輸出伴奏與自己人聲；加入者只輸出人聲，伴奏仍可從耳機聽見。請勿另外分享伴奏音訊。網路與裝置延遲仍可能讓聽眾聽到人聲有先後。": {"zh-CN":"请在 Discord 同一语音频道连麦。房主输出伴奏和自己的人声；加入者只输出人声，耳机里仍能听到伴奏。请勿另行分享伴奏音频。网络和设备延迟仍可能让听众听到人声有先后。","en":"Join the same Discord voice channel. The host sends the track and their own voice; the guest sends voice only and hears the track in headphones. Do not share the backing audio separately. Network and device latency can still make the singers sound out of sync to listeners."},
+"同意後，程式會傳送房間識別碼、安裝 UUID、服務驗證資訊、版本、伴奏檔案指紋與長度、準備狀態及播放指令。後台會收到來源 IP。程式不傳送麥克風、伴奏原檔、錄音、歌名或檔案路徑。": {"zh-CN":"同意后，程序会发送房间标识、安装 UUID、服务验证信息、版本、伴奏文件指纹和长度、准备状态及播放指令。后台会收到来源 IP。程序不会发送麦克风音频、伴奏原文件、录音、歌名或文件路径。","en":"After you consent, the app sends room identifiers, installation UUID, service credentials, app version, track fingerprint and duration, readiness, and playback commands. The server receives the source IP. The app sends no microphone audio, backing file, recordings, song title, or file path."},
+"房間同步資料只留在後台記憶體，離房、逾時或服務重啟後清除。安裝與最近連線紀錄依既有服務政策保存，預設未活動 365 天清理；有封鎖或未到期回報時依政策延長。此同意與使用統計分開。": {"zh-CN":"房间同步资料只保存在后台内存中，离房、超时或服务重启后清除。安装和最近连接记录按现有服务政策保留，默认未活动 365 天后清理；存在封锁或未到期反馈时按政策延长。此同意与使用统计分开。","en":"Room sync data stays in server memory and is cleared on leaving, timeout, or restart. Existing service policy retains installation and last-connection records, normally cleaning them after 365 inactive days, with exceptions for bans and unexpired reports. Consent is separate from analytics."},
+"我已閱讀，並同意傳送本次合唱所需的資料。": {"zh-CN":"我已阅读，并同意发送本次合唱所需的资料。","en":"I have read this notice and agree to send the data needed for this duet."},
+"開啟合唱房": {"zh-CN":"开启合唱房","en":"Create room"},
+"加入合唱房": {"zh-CN":"加入合唱房","en":"Join room"},
+"加入：輸入房主的 10 位房間碼": {"zh-CN":"加入：输入房主的 10 位房间码","en":"Join: enter the host’s 10-digit room code"},
+"只把房間碼交給受邀歌手。": {"zh-CN":"只把房间码交给受邀歌手。","en":"Share the code only with your invited singer."},
+"複製房間碼": {"zh-CN":"复制房间码","en":"Copy room code"},
+"已複製房間碼。": {"zh-CN":"已复制房间码。","en":"Room code copied."},
+"我準備好了": {"zh-CN":"我准备好了","en":"I’m ready"},
+"從頭播放": {"zh-CN":"从头播放","en":"Restart from the beginning"},
+"跳到指定位置": {"zh-CN":"跳到指定位置","en":"Jump to position"},
+"跳轉位置：{0}": {"zh-CN":"跳转位置：{0}","en":"Jump position: {0}"},
+"結束合唱房": {"zh-CN":"结束合唱房","en":"End room"},
+"已結束合唱房，伴奏已暫停。": {"zh-CN":"已结束合唱房，伴奏已暂停。","en":"Room ended. The backing track is paused."},
+"請先選擇本機伴奏與耳機，Key 歸零，開始混音後保持伴奏暫停。": {"zh-CN":"请先选择本地伴奏和耳机，将升降调归零，开始混音后保持伴奏暂停。","en":"Select a local track and headphones, reset pitch to zero, then start mixing with the track paused."},
+"正在確認伴奏並連線…": {"zh-CN":"正在确认伴奏并连接…","en":"Checking the backing track and connecting…"},
+"伴奏長度無效，合唱房最多支援 4 小時的檔案。": {"zh-CN":"伴奏长度无效，合唱房最多支持 4 小时的文件。","en":"Invalid track duration. Rooms support tracks up to four hours."},
+"無法讀取伴奏或建立合唱連線。": {"zh-CN":"无法读取伴奏或建立合唱连接。","en":"Could not read the track or establish a duet connection."},
+"同步連線中斷，伴奏已暫停。請重新開房。": {"zh-CN":"同步连接中断，伴奏已暂停。请重新开房。","en":"Sync connection lost. The track is paused. Create a new room to continue."},
+"無法同步本機伴奏，合唱房已結束。": {"zh-CN":"无法同步本地伴奏，合唱房已结束。","en":"Could not sync the local track. The room has ended."},
+"{0} 秒後同步操作": {"zh-CN":"{0} 秒后同步操作","en":"Synced action in {0}s"},
+"房主：Discord 輸出伴奏與自己人聲。": {"zh-CN":"房主：Discord 输出伴奏和自己的人声。","en":"Host: Discord receives your voice and the backing track."},
+"加入者：Discord 只輸出自己人聲。": {"zh-CN":"加入者：Discord 只输出自己的人声。","en":"Guest: Discord receives only your voice."},
+"正在確認同步時間…": {"zh-CN":"正在确认同步时间…","en":"Checking sync timing…"},
+"等待對方加入。": {"zh-CN":"等待对方加入。","en":"Waiting for the other singer to join."},
+"兩位歌手已準備。": {"zh-CN":"两位歌手已准备。","en":"Both singers are ready."},
+"請兩位歌手都按「我準備好了」。": {"zh-CN":"请两位歌手都按“我准备好了”。","en":"Both singers must click “I’m ready”."},
+"目前後台未支援合唱房，需升級至 0.8.0。": {"zh-CN":"当前后台不支持合唱房，需升级至 0.8.0。","en":"The server does not support duet rooms. It needs version 0.8.0."},
+"合唱服務驗證未通過。": {"zh-CN":"合唱服务验证未通过。","en":"Duet service authentication failed."},
+"房間已結束、逾時或房間碼無效。": {"zh-CN":"房间已结束、超时或房间码无效。","en":"The room ended, expired, or the code is invalid."},
+"伴奏檔不一致。請選擇房主使用的同一份檔案。": {"zh-CN":"伴奏文件不一致。请选择房主使用的同一份文件。","en":"The backing tracks differ. Select the same file as the host."},
+"房間已滿、尚有操作待完成，或你已在另一間合唱房。": {"zh-CN":"房间已满、还有操作未完成，或你已在另一间合唱房。","en":"The room is full, an action is pending, or you are already in another room."},
+"請等兩位歌手都準備好。": {"zh-CN":"请等两位歌手都准备好。","en":"Wait until both singers are ready."},
+"合唱服務繁忙，請稍後再試。": {"zh-CN":"合唱服务繁忙，请稍后再试。","en":"The duet service is busy. Try again shortly."},
+"無法連線到合唱服務。請檢查網路後重試。": {"zh-CN":"无法连接到合唱服务。请检查网络后重试。","en":"Could not connect to the duet service. Check your network and try again."},
+  "離線調音碼": {"zh-CN":"离线调音码","en":"Offline tuning code"},
+  "匯出目前調音，或貼上對方的調音碼後預覽。全程離線，不會傳送音訊或開放遙控。": {"zh-CN":"导出当前调音，或粘贴对方的调音码后预览。全程离线，不会传送音频或开放遥控。","en":"Export your current tuning or paste a code to preview it. This works offline and shares neither audio nor remote access."},
+  "產生調音碼": {"zh-CN":"生成调音码","en":"Generate tuning code"},
+  "複製調音碼": {"zh-CN":"复制调音码","en":"Copy tuning code"},
+  "預覽調音": {"zh-CN":"预览调音","en":"Preview tuning"},
+  "確認套用": {"zh-CN":"确认应用","en":"Apply tuning"},
+  "關閉視窗": {"zh-CN":"关闭窗口","en":"Close"},
+  "只分享混音參數。裝置、歌曲、靜音、麥克風監聽開關及帳號資料保留原設定。": {"zh-CN":"只分享混音参数。设备、歌曲、静音、麦克风监听开关及账号资料保留原设置。","en":"Only mixing parameters are shared. Devices, songs, mute switches, microphone monitoring and account data stay as they are."},
+  "已產生調音碼，可複製給其他人。": {"zh-CN":"已生成调音码，可复制给其他人。","en":"Tuning code generated. Copy it to share."},
+  "已複製調音碼。": {"zh-CN":"已复制调音码。","en":"Tuning code copied."},
+  "無法複製，請手動選取代碼。": {"zh-CN":"无法复制，请手动选取代码。","en":"Copy failed. Select and copy the code manually."},
+  "調音碼無效或版本不相容，請重新複製完整代碼。": {"zh-CN":"调音码无效或版本不兼容，请重新复制完整代码。","en":"Invalid or unsupported tuning code. Copy the entire code and try again."},
+  "確認下列數值後再套用。": {"zh-CN":"确认以下数值后再应用。","en":"Review these values before applying."},
+  "人聲 {0}，額外增益 {1}": {"zh-CN":"人声 {0}，额外增益 {1}","en":"Mic {0}, extra gain {1}"},
+  "噪音門：{0}，門檻 {1:0.##} dB": {"zh-CN":"噪音门：{0}，阈值 {1:0.##} dB","en":"Noise gate: {0}, threshold {1:0.##} dB"},
+  "聽眾伴奏 {0}，自己監聽 {1}": {"zh-CN":"听众伴奏 {0}，自己监听 {1}","en":"Audience music {0}, personal monitor {1}"},
+  "總輸出 {0}，人聲回音 {1}": {"zh-CN":"总输出 {0}，人声回声 {1}","en":"Total output {0}, vocal echo {1}"},
+  "Key：{0} 半音，OFFSET：{1} ms": {"zh-CN":"升降调：{0} 半音，OFFSET：{1} ms","en":"Pitch: {0} semitones, offset: {1} ms"},
+  "請先停止混音及錄音，再套用調音碼。": {"zh-CN":"请先停止混音及录音，再应用调音码。","en":"Stop mixing and recording before applying the tuning code."},
+  "這組調音碼有升降 Key。請先選擇內建瀏覽器或本機歌曲。": {"zh-CN":"这组调音码包含升降调。请先选择内置浏览器或本地歌曲。","en":"This code shifts pitch. Select the built-in browser or a local song first."},
+  "已套用離線調音碼。": {"zh-CN":"已应用离线调音码。","en":"Offline tuning code applied."},
+  "請貼上 HTTPS 網址，或輸入歌名搜尋。網址不可包含帳號密碼。": {
+    "zh-CN": "请粘贴 HTTPS 网址，或输入歌名搜索。网址中不能包含账号和密码。",
+    "en": "Paste an HTTPS URL or enter a song title to search. URLs must not contain a username or password."
+  },
+  "升降 Key 模式：請播放此頁面的影片，並在混音台選擇耳機監聽。部分跨來源、受保護或 iframe 播放器無法擷取。": {
+    "zh-CN": "升降调模式：请播放此页面的视频，并在混音台选择耳机监听。部分跨域、受保护或 iframe 播放器无法采集。",
+    "en": "Pitch mode: play a video on this page and select headphones for monitoring in the mixer. Some cross-origin, protected, or iframe players cannot be captured."
+  },
+  "此播放器無法啟用升降 Key。請改用本機歌曲，或停止後將 Key 歸零並關閉瀏覽器升降 Key 模式。": {
+    "zh-CN": "此播放器无法启用升降调。请改用本地歌曲，或先停止混音、将调值归零，再关闭浏览器升降调模式。",
+    "en": "Pitch shifting is unavailable for this player. Use a local song, or stop mixing, reset pitch to zero, and turn off browser pitch mode."
+  },
+  "下一行歌詞顯示驗證": {
+    "zh-CN": "下一行歌词显示验证",
+    "en": "Next line of test lyrics"
+  },
+  "伴奏畫面與歌詞": {
+    "zh-CN": "伴奏画面与歌词",
+    "en": "Accompaniment video and lyrics"
+  },
+  "上一頁": {
+    "zh-CN": "上一页",
+    "en": "Back"
+  },
+  "重新整理": {
+    "zh-CN": "刷新",
+    "en": "Refresh"
+  },
+  "搜尋／前往": {
+    "zh-CN": "搜索／前往",
+    "en": "Search / Go"
+  },
+  "輸入歌名搜尋，或貼上 HTTPS 網址": {
+    "zh-CN": "输入歌名搜索，或粘贴 HTTPS 网址",
+    "en": "Enter a song title or paste an HTTPS URL"
+  },
+  "視窗置頂": {
+    "zh-CN": "窗口置顶",
+    "en": "Always on top"
+  },
+  "全螢幕 F11": {
+    "zh-CN": "全屏 F11",
+    "en": "Full screen F11"
+  },
+  "搜尋歌名或貼 HTTPS 網址；選擇有歌詞的影片即可跟唱。網站可能限制內嵌播放。": {
+    "zh-CN": "搜索歌名或粘贴 HTTPS 网址，选择带歌词的视频即可跟唱。网站可能限制内嵌播放。",
+    "en": "Search for a song or paste an HTTPS URL, then choose a video with lyrics to sing along. Websites may restrict embedded playback."
+  },
+  "準備伴奏視窗…": {
+    "zh-CN": "正在准备伴奏窗口…",
+    "en": "Preparing accompaniment window…"
+  },
+  "伴奏播放元件需要處理": {
+    "zh-CN": "伴奏播放组件需要处理",
+    "en": "Accompaniment player needs attention"
+  },
+  "開啟 Microsoft 官方安裝頁": {
+    "zh-CN": "打开 Microsoft 官方安装页面",
+    "en": "Open Microsoft's installation page"
+  },
+  "已安裝，重新嘗試": {
+    "zh-CN": "已安装，重试",
+    "en": "Installed — retry"
+  },
+  "伴奏視窗的播放程序已中斷。請關閉此視窗後重新開啟。": {
+    "zh-CN": "伴奏窗口的播放进程已中断。请关闭此窗口后重新打开。",
+    "en": "The accompaniment playback process has stopped. Close and reopen this window."
+  },
+  "伴奏視窗尚未就緒。": {
+    "zh-CN": "伴奏窗口尚未就绪。",
+    "en": "The accompaniment window is not ready yet."
+  },
+  "網頁音訊擷取中斷，請停止後重新開始，或改用本機歌曲。": {
+    "zh-CN": "网页音频采集中断，请停止后重新开始，或改用本地歌曲。",
+    "en": "Web audio capture was interrupted. Stop and restart mixing, or use a local song."
+  },
+  "伴奏視窗僅開啟 HTTPS 網頁。": {
+    "zh-CN": "伴奏窗口仅支持 HTTPS 网页。",
+    "en": "The accompaniment window only opens HTTPS pages."
+  },
+  " — 伴奏畫面與歌詞": {
+    "zh-CN": " — 伴奏画面与歌词",
+    "en": " — Accompaniment video and lyrics"
+  },
+  "影片聲音會送到原本播放裝置；回混音台按「開始混音」即可送往 Discord。": {
+    "zh-CN": "视频声音将输出到原来的播放设备；返回混音台点击“开始混音”即可发送到 Discord。",
+    "en": "Video audio plays through its original output device. Return to the mixer and select Start mixing to send it to Discord."
+  },
+  "網頁載入失敗：": {
+    "zh-CN": "网页加载失败：",
+    "en": "Page failed to load: "
+  },
+  "。請確認網路後重新整理。": {
+    "zh-CN": "。请检查网络后刷新。",
+    "en": ". Check your connection and refresh."
+  },
+  "伴奏瀏覽器程序中斷。請關閉此視窗後重新開啟。": {
+    "zh-CN": "伴奏浏览器进程中断。请关闭此窗口后重新打开。",
+    "en": "The accompaniment browser process has stopped. Close and reopen this window."
+  },
+  "伴奏播放程序中斷：{0} / {1} ({2})。請關閉伴奏視窗後重新開啟。": {
+    "zh-CN": "伴奏播放进程中断：{0} / {1} ({2})。请关闭伴奏窗口后重新打开。",
+    "en": "Accompaniment playback stopped: {0} / {1} ({2}). Close and reopen the accompaniment window."
+  },
+  "若電腦沒有 WebView2 Runtime，請先從 Microsoft 官方網站安裝，再按重新嘗試。\n\n": {
+    "zh-CN": "如果电脑未安装 WebView2 Runtime，请先从 Microsoft 官网安装，再点击重试。\n\n",
+    "en": "If WebView2 Runtime is missing, install it from Microsoft's official website, then select Retry.\n\n"
+  },
+  "伴奏視窗尚未就緒。外部瀏覽器與本機歌曲仍可使用。": {
+    "zh-CN": "伴奏窗口尚未就绪，仍可使用外部浏览器和本地歌曲。",
+    "en": "The accompaniment window is not ready. You can still use an external browser or local songs."
+  },
+  "播放程序已中斷，請關閉伴奏視窗後重新開啟。": {
+    "zh-CN": "播放进程已中断，请关闭伴奏窗口后重新打开。",
+    "en": "Playback has stopped. Close and reopen the accompaniment window."
+  },
+  "更新未完成，備份與記錄保留於：": {
+    "zh-CN": "更新未完成，备份和记录保存在：",
+    "en": "The update did not finish. Backups and logs are saved in: "
+  },
+  "K 歌更新": {
+    "zh-CN": "K 歌更新",
+    "en": "Karaoke update"
+  },
+  "此安裝目錄的混音台或更新程序已在執行。": {
+    "zh-CN": "此安装目录中的混音台或更新程序已在运行。",
+    "en": "The mixer or updater is already running from this installation folder."
+  },
+  "K 歌混音台": {
+    "zh-CN": "K 歌混音台",
+    "en": "Karaoke Mixer"
+  },
+  "程式狀態或設定無法安全讀取，請保留備份並聯絡作者。\n": {
+    "zh-CN": "无法安全读取程序状态或设置，请保留备份并联系作者。\n",
+    "en": "The app state or settings could not be read safely. Keep your backups and contact the author.\n"
+  },
+  "音訊驅動安裝引導": {
+    "zh-CN": "音频驱动安装向导",
+    "en": "Audio driver setup"
+  },
+  "設定 Discord 混音麥克風": {
+    "zh-CN": "设置 Discord 混音麦克风",
+    "en": "Set up the Discord mix input"
+  },
+  "隨附 VB-CABLE 標準版官方原始安裝包": {
+    "zh-CN": "附带 VB-CABLE 标准版官方原始安装包",
+    "en": "Includes the original official VB-CABLE standard installer"
+  },
+  "VB-CABLE 由 VB-Audio 提供，是 Donationware，歡迎捐款支持。": {
+    "zh-CN": "VB-CABLE 由 VB-Audio 提供，采用自愿捐赠模式，欢迎捐款支持。",
+    "en": "VB-CABLE is donationware provided by VB-Audio. Donations are welcome."
+  },
+  "官方來源與捐款：vb-audio.com/Cable": {
+    "zh-CN": "官方来源与捐赠：vb-audio.com/Cable",
+    "en": "Official source and donations: vb-audio.com/Cable"
+  },
+  "VB-Audio 授權與再散布條款": {
+    "zh-CN": "VB-Audio 授权与再分发条款",
+    "en": "VB-Audio licensing and redistribution terms"
+  },
+  "1. 按下方按鈕，在 Windows 權限提示選「是」。\n2. 在官方安裝程式按「Install Driver」。\n3. 完成後，先儲存其他工作，再自行重新啟動電腦。\n4. 回到混音台按「重新偵測」。\n5. 本程式選 CABLE Input，Discord 輸入選 CABLE Output。": {
+    "zh-CN": "1. 点击下方按钮，在 Windows 权限提示中选择“是”。\n2. 在官方安装程序中点击“Install Driver”。\n3. 完成后，先保存其他工作，再自行重启电脑。\n4. 返回混音台点击“重新检测”。\n5. 本程序选择 CABLE Input，Discord 输入选择 CABLE Output。",
+    "en": "1. Select the button below and choose Yes at the Windows permission prompt.\n2. Select Install Driver in the official installer.\n3. When finished, save your other work and restart your computer yourself.\n4. Return to the mixer and select Detect devices.\n5. Select CABLE Input in this app and CABLE Output as the Discord input."
+  },
+  "安裝只會在你按下按鈕後開始；本程式不會自動重新啟動電腦。": {
+    "zh-CN": "只有点击按钮后才会开始安装；本程序不会自动重启电脑。",
+    "en": "Installation only starts when you select the button. This app will not restart your computer automatically."
+  },
+  "啟動 VB-CABLE 官方安裝程式": {
+    "zh-CN": "启动 VB-CABLE 官方安装程序",
+    "en": "Launch the official VB-CABLE installer"
+  },
+  "正在驗證官方安裝包…": {
+    "zh-CN": "正在验证官方安装包…",
+    "en": "Verifying the official installer…"
+  },
+  "Windows 未啟動安裝程式。": {
+    "zh-CN": "Windows 未启动安装程序。",
+    "en": "Windows did not start the installer."
+  },
+  "官方安裝視窗已開啟。請在視窗內按 Install Driver，完成後自行重新啟動電腦。": {
+    "zh-CN": "官方安装窗口已打开。请在窗口中点击 Install Driver，完成后自行重启电脑。",
+    "en": "The official installer is open. Select Install Driver in that window, then restart your computer yourself when finished."
+  },
+  "安裝視窗已結束。若已完成安裝，請儲存其他工作後自行重新啟動電腦；之後回混音台重新偵測。": {
+    "zh-CN": "安装窗口已关闭。如果已完成安装，请先保存其他工作，再自行重启电脑，然后返回混音台重新检测。",
+    "en": "The installer has closed. If installation finished, save your other work and restart your computer, then return to the mixer and detect devices again."
+  },
+  "你已取消 Windows 權限要求，未啟動安裝。": {
+    "zh-CN": "你已取消 Windows 权限请求，未启动安装。",
+    "en": "You canceled the Windows permission request. Installation did not start."
+  },
+  "安裝程式未啟動：": {
+    "zh-CN": "安装程序未启动：",
+    "en": "The installer did not start: "
+  },
+  "無法開啟網頁：": {
+    "zh-CN": "无法打开网页：",
+    "en": "Unable to open the page: "
+  },
+  "請檢查回報內容與送出同意。": {
+    "zh-CN": "请检查反馈内容并确认同意提交。",
+    "en": "Check your report and consent to submit it."
+  },
+  "回報服務須使用 HTTPS。": {
+    "zh-CN": "反馈服务必须使用 HTTPS。",
+    "en": "The feedback service requires HTTPS."
+  },
+  "回報較頻繁，請稍後使用同一編號重試。": {
+    "zh-CN": "提交过于频繁，请稍后使用同一编号重试。",
+    "en": "Reports are being sent too frequently. Try again later using the same report ID."
+  },
+  "回報未確認成功，內容仍保留在視窗；請稍後重試，勿重複建立回報。": {
+    "zh-CN": "尚未确认提交成功，内容仍保留在窗口中。请稍后重试，不要重复创建反馈。",
+    "en": "Submission could not be confirmed. Your content remains in this window. Try again later without creating a duplicate report."
+  },
+  "回報收據無法確認，請保留回報編號並稍後重試。": {
+    "zh-CN": "无法确认反馈回执，请保留反馈编号并稍后重试。",
+    "en": "The report receipt could not be verified. Keep your report ID and try again later."
+  },
+  "問題回報": {
+    "zh-CN": "问题反馈",
+    "en": "Report a problem"
+  },
+  "功能建議": {
+    "zh-CN": "功能建议",
+    "en": "Suggest a feature"
+  },
+  "其他": {
+    "zh-CN": "其他",
+    "en": "Other"
+  },
+  "我同意將上述欄位送給營運者處理這份回報": {
+    "zh-CN": "我同意将上述信息发送给运营者，用于处理此反馈",
+    "en": "I consent to sending these fields to the operator to handle this report"
+  },
+  "送出回報": {
+    "zh-CN": "提交反馈",
+    "en": "Send report"
+  },
+  "問題回報與功能建議": {
+    "zh-CN": "问题反馈与功能建议",
+    "en": "Problems and feature requests"
+  },
+  "只傳送你填寫的內容與程式版本，不附加錄音、歌曲、截圖或原始錯誤記錄。使用統計未開啟時，也能手動送出回報。": {
+    "zh-CN": "只发送你填写的内容和程序版本，不附加录音、歌曲、截图或原始错误日志。即使未开启使用统计，也能手动提交反馈。",
+    "en": "Only your entries and the app version are sent. Recordings, songs, screenshots, and raw error logs are not attached. You can submit reports manually even when usage statistics are off."
+  },
+  "接收者：{0}；地區：{1}；回報保存 {2} 天。\n聯絡：{3}": {
+    "zh-CN": "接收方：{0}；地区：{1}；反馈保存 {2} 天。\n联系方式：{3}",
+    "en": "Recipient: {0}; region: {1}; reports are kept for {2} days.\nContact: {3}"
+  },
+  "閱讀完整隱私告知": {
+    "zh-CN": "阅读完整隐私说明",
+    "en": "Read the full privacy notice"
+  },
+  "回報服務尚未設定。可先透過 Discord id:quebecliec 聯絡作者。": {
+    "zh-CN": "反馈服务尚未配置。可以先通过 Discord id:quebecliec 联系作者。",
+    "en": "The feedback service is not configured. You can contact the author on Discord: quebecliec."
+  },
+  "回報類型": {
+    "zh-CN": "反馈类型",
+    "en": "Report type"
+  },
+  "主旨（最多 120 字）": {
+    "zh-CN": "主题（最多 120 字）",
+    "en": "Subject (up to 120 characters)"
+  },
+  "詳細內容／重現步驟（最多 4000 字）": {
+    "zh-CN": "详细内容／重现步骤（最多 4000 字）",
+    "en": "Details / steps to reproduce (up to 4000 characters)"
+  },
+  "聯絡方式（選填，例如 Discord ID）": {
+    "zh-CN": "联系方式（选填，例如 Discord ID）",
+    "en": "Contact (optional, for example your Discord ID)"
+  },
+  "請勿填寫密碼、私密內容或不必要的他人資料。聯絡方式僅用於這份回報的回覆。": {
+    "zh-CN": "请勿填写密码、私密内容或不必要的他人信息。联系方式仅用于回复此反馈。",
+    "en": "Do not include passwords, private content, or unnecessary information about others. Your contact details will only be used to reply to this report."
+  },
+  "本機介面驗證": {
+    "zh-CN": "本地界面验证",
+    "en": "Local UI verification"
+  },
+  "此為自製測試內容；不會送出網路請求。": {
+    "zh-CN": "这是自制测试内容，不会发送网络请求。",
+    "en": "This is locally created test content. No network request will be sent."
+  },
+  "正在送出。回報編號：": {
+    "zh-CN": "正在提交。反馈编号：",
+    "en": "Sending. Report ID: "
+  },
+  "已送出，請保留回報編號：": {
+    "zh-CN": "已提交，请保留反馈编号：",
+    "en": "Sent. Keep your report ID: "
+  },
+  "回報已送出": {
+    "zh-CN": "反馈已提交",
+    "en": "Report sent"
+  },
+  "回報尚未確認，請稍後重試。編號：": {
+    "zh-CN": "尚未确认反馈成功，请稍后重试。编号：",
+    "en": "Your report has not been confirmed. Try again later. ID: "
+  },
+  "回報未確認成功，請保留內容與編號，稍後重試。\n回報編號：": {
+    "zh-CN": "尚未确认提交成功，请保留内容和编号，稍后重试。\n反馈编号：",
+    "en": "Submission could not be confirmed. Keep your content and ID and try again later.\nReport ID: "
+  },
+  "本機畫面與歌詞 — ": {
+    "zh-CN": "本地画面与歌词 — ",
+    "en": "Local video and lyrics — "
+  },
+  "影片聲音由混音台處理；此視窗只顯示畫面。F11 全螢幕、Esc 返回。": {
+    "zh-CN": "视频声音由混音台处理，此窗口只显示画面。按 F11 全屏，按 Esc 返回。",
+    "en": "The mixer handles the audio; this window only shows the video. F11 enters full screen; Esc returns."
+  },
+  "畫面同步微調：80 ms（正值延後畫面）": {
+    "zh-CN": "画面同步微调：80 ms（正值延后画面）",
+    "en": "Video sync offset: 80 ms (positive values delay video)"
+  },
+  "畫面同步微調：{0:0} ms（正值延後畫面）": {
+    "zh-CN": "画面同步微调：{0:0} ms（正值延后画面）",
+    "en": "Video sync offset: {0:0} ms (positive values delay video)"
+  },
+  "影片無法顯示；音訊仍由混音台播放。可能缺少 Windows 支援的影像編碼：": {
+    "zh-CN": "无法显示视频，音频仍由混音台播放。可能缺少 Windows 支持的视频编解码器：",
+    "en": "The video cannot be displayed, but audio still plays through the mixer. A Windows video codec may be missing: "
+  },
+  "已復原 {0} 組中斷的錄音；原檔另存 .recovery-backup。": {
+    "zh-CN": "已恢复 {0} 组中断的录音，原文件另存为 .recovery-backup。",
+    "en": "Recovered {0} interrupted recording sets. The originals were saved as .recovery-backup files."
+  },
+  "錄音復原未完成，原檔保留：": {
+    "zh-CN": "录音恢复未完成，原文件已保留：",
+    "en": "Recording recovery did not finish. The originals were kept: "
+  },
+  "使用統計已停用，無法存取本機佇列：": {
+    "zh-CN": "使用统计已停用，无法访问本地队列：",
+    "en": "Usage statistics are disabled because the local queue cannot be accessed: "
+  },
+  "{0:+0;-0;0} 半音": {
+    "zh-CN": "{0:+0;-0;0} 半音",
+    "en": "{0:+0;-0;0} semitones"
+  },
+  "請先選擇本機影片。": {
+    "zh-CN": "请先选择本地视频。",
+    "en": "Select a local video first."
+  },
+  "選擇錄音保存資料夾": {
+    "zh-CN": "选择录音保存文件夹",
+    "en": "Choose a recording folder"
+  },
+  "已復原 {0} 組錄音。": {
+    "zh-CN": "已恢复 {0} 组录音。",
+    "en": "Recovered {0} recording sets."
+  },
+  "無法復原此資料夾的錄音：": {
+    "zh-CN": "无法恢复此文件夹中的录音：",
+    "en": "Unable to recover recordings in this folder: "
+  },
+  "無法開啟錄音資料夾：": {
+    "zh-CN": "无法打开录音文件夹：",
+    "en": "Unable to open the recording folder: "
+  },
+  "停止並保存兩軌": {
+    "zh-CN": "停止并保存双轨",
+    "en": "Stop and save both tracks"
+  },
+  "正在錄音：完整混音＋乾麥克風。麥克風靜音同時套用至兩軌。": {
+    "zh-CN": "正在录音：完整混音＋干声麦克风。麦克风静音同时应用于双轨。",
+    "en": "Recording the full mix and dry microphone. Muting the microphone affects both tracks."
+  },
+  "兩軌已保存：": {
+    "zh-CN": "双轨已保存：",
+    "en": "Both tracks saved: "
+  },
+  "開始錄音（兩軌）": {
+    "zh-CN": "开始录音（双轨）",
+    "en": "Start recording (two tracks)"
+  },
+  "錄音 ": {
+    "zh-CN": "录音 ",
+    "en": "Recording "
+  },
+  "未錄音": {
+    "zh-CN": "未录音",
+    "en": "Not recording"
+  },
+  "請先停止混音及錄音，再檢查更新。": {
+    "zh-CN": "请先停止混音和录音，再检查更新。",
+    "en": "Stop mixing and recording before checking for updates."
+  },
+  "正在檢查 GitHub 官方版本…": {
+    "zh-CN": "正在检查 GitHub 官方版本…",
+    "en": "Checking the official GitHub release…"
+  },
+  "目前已是最新版本。": {
+    "zh-CN": "当前已是最新版本。",
+    "en": "You are up to date."
+  },
+  "發現新版本 v": {
+    "zh-CN": "发现新版本 v",
+    "en": "New version available: v"
+  },
+  "；停止混音後可再按檢查更新。": {
+    "zh-CN": "；停止混音后可再次检查更新。",
+    "en": ". Stop mixing, then check for updates again."
+  },
+  "發現 v{0}。是否下載？下載後會再次詢問安裝。\n設定、瀏覽器資料與錄音會保留。": {
+    "zh-CN": "发现 v{0}，是否下载？下载后会再次询问是否安装。\n设置、浏览器数据和录音将予以保留。",
+    "en": "Version {0} is available. Download it? You will be asked again before installation.\nSettings, browser data, and recordings will be preserved."
+  },
+  "軟體更新": {
+    "zh-CN": "软件更新",
+    "en": "Software update"
+  },
+  "正在下載並驗證更新…": {
+    "zh-CN": "正在下载并验证更新…",
+    "en": "Downloading and verifying the update…"
+  },
+  "更新已下載。停止混音後可重新檢查並安裝。": {
+    "zh-CN": "更新已下载。停止混音后可重新检查并安装。",
+    "en": "The update has downloaded. Stop mixing, then check again to install it."
+  },
+  "更新驗證完成。是否立即安裝並重新開啟？": {
+    "zh-CN": "更新验证完成。是否立即安装并重新打开程序？",
+    "en": "The update has been verified. Install it and restart the app now?"
+  },
+  "準備安裝": {
+    "zh-CN": "准备安装",
+    "en": "Ready to install"
+  },
+  "更新未完成，現有版本保留：": {
+    "zh-CN": "更新未完成，现有版本已保留：",
+    "en": "The update did not finish. Your existing version was kept: "
+  },
+  "阿Q x Codex": {
+    "zh-CN": "阿Q x Codex",
+    "en": "阿Q x Codex"
+  },
+  "麥克風": {
+    "zh-CN": "麦克风",
+    "en": "Microphone"
+  },
+  "尚未啟動": {
+    "zh-CN": "尚未启动",
+    "en": "Not started"
+  },
+  "介面驗證畫面；裝置名稱為測試資料。": {
+    "zh-CN": "界面验证画面；设备名称均为测试数据。",
+    "en": "UI verification screen; device names are test data."
+  },
+  "麥克風（介面驗證）": {
+    "zh-CN": "麦克风（界面验证）",
+    "en": "Microphone (UI test)"
+  },
+  "CABLE Input（介面驗證）": {
+    "zh-CN": "CABLE Input（界面验证）",
+    "en": "CABLE Input (UI test)"
+  },
+  "耳機（介面驗證）": {
+    "zh-CN": "耳机（界面验证）",
+    "en": "Headphones (UI test)"
+  },
+  "瀏覽器（介面驗證）": {
+    "zh-CN": "浏览器（界面验证）",
+    "en": "Browser (UI test)"
+  },
+  "戴上耳機，選好裝置，再開始混音。": {
+    "zh-CN": "戴上耳机，选好设备，再开始混音。",
+    "en": "Put on headphones, select your devices, then start mixing."
+  },
+  "開始混音": {
+    "zh-CN": "开始混音",
+    "en": "Start mixing"
+  },
+  "停止": {
+    "zh-CN": "停止",
+    "en": "Stop"
+  },
+  "安裝音訊驅動": {
+    "zh-CN": "安装音频驱动",
+    "en": "Install audio driver"
+  },
+  "重新偵測": {
+    "zh-CN": "重新检测",
+    "en": "Detect devices"
+  },
+  "01  音訊裝置": {
+    "zh-CN": "01  音频设备",
+    "en": "01  Audio devices"
+  },
+  "我的麥克風": {
+    "zh-CN": "我的麦克风",
+    "en": "My microphone"
+  },
+  "Discord 混音輸出": {
+    "zh-CN": "Discord 混音输出",
+    "en": "Discord mix output"
+  },
+  "耳機監聽": {
+    "zh-CN": "耳机监听",
+    "en": "Headphone monitoring"
+  },
+  "Discord 輸入選 CABLE Output；上方混音輸出選 CABLE Input。": {
+    "zh-CN": "Discord 输入选择 CABLE Output；上方混音输出选择 CABLE Input。",
+    "en": "Select CABLE Output as the Discord input and CABLE Input as the mix output above."
+  },
+  "02  伴奏來源": {
+    "zh-CN": "02  伴奏来源",
+    "en": "02  Accompaniment source"
+  },
+  "內建伴奏視窗": {
+    "zh-CN": "内置伴奏窗口",
+    "en": "Built-in player"
+  },
+  "外部瀏覽器": {
+    "zh-CN": "外部浏览器",
+    "en": "External browser"
+  },
+  "本機歌曲": {
+    "zh-CN": "本地歌曲",
+    "en": "Local song"
+  },
+  "開啟伴奏畫面與歌詞": {
+    "zh-CN": "打开伴奏画面与歌词",
+    "en": "Open video and lyrics"
+  },
+  "搜尋歌曲或貼上 HTTPS 網址，看影片內的歌詞。網站登入、播放權限及編碼限制仍適用。": {
+    "zh-CN": "搜索歌曲或粘贴 HTTPS 网址，查看视频中的歌词。网站登录、播放权限和编解码限制仍然适用。",
+    "en": "Search for a song or paste an HTTPS URL to view lyrics in the video. Website login, playback permissions, and codec restrictions still apply."
+  },
+  "瀏覽器升降 Key 模式（需選擇耳機；限可擷取的網頁播放器）": {
+    "zh-CN": "浏览器升降调模式（需选择耳机；仅限可采集的网页播放器）",
+    "en": "Browser pitch mode (headphones required; compatible web players only)"
+  },
+  "開啟 YouTube": {
+    "zh-CN": "打开 YouTube",
+    "en": "Open YouTube"
+  },
+  "先開啟瀏覽器，再按「重新偵測」。會擷取所選瀏覽器的所有分頁；Discord 請使用桌面版。": {
+    "zh-CN": "先打开浏览器，再点击“重新检测”。将采集所选浏览器的所有标签页；Discord 请使用桌面版。",
+    "en": "Open your browser, then select Detect devices. Audio from all tabs in the selected browser will be captured. Use the Discord desktop app."
+  },
+  "選擇歌曲": {
+    "zh-CN": "选择歌曲",
+    "en": "Choose song"
+  },
+  "尚未選擇 MP4／MP3／WAV／M4A 等媒體": {
+    "zh-CN": "尚未选择 MP4／MP3／WAV／M4A 等媒体文件",
+    "en": "No media selected (MP4, MP3, WAV, M4A, etc.)"
+  },
+  "開啟本機影片畫面／歌詞": {
+    "zh-CN": "打开本地视频画面／歌词",
+    "en": "Open local video / lyrics"
+  },
+  "播放": {
+    "zh-CN": "播放",
+    "en": "Play"
+  },
+  "暫停": {
+    "zh-CN": "暂停",
+    "en": "Pause"
+  },
+  "回到開頭": {
+    "zh-CN": "回到开头",
+    "en": "Rewind"
+  },
+  "人聲": {
+    "zh-CN": "人声",
+    "en": "Vocals"
+  },
+  "麥克風靜音": {
+    "zh-CN": "麦克风静音",
+    "en": "Mute microphone"
+  },
+  "人聲回音": {
+    "zh-CN": "人声回声",
+    "en": "Vocal echo"
+  },
+  "伴奏": {
+    "zh-CN": "伴奏",
+    "en": "Music"
+  },
+  "伴奏靜音": {
+    "zh-CN": "伴奏静音",
+    "en": "Mute accompaniment"
+  },
+  "瀏覽器音量影響原始伴奏音量。": {
+    "zh-CN": "浏览器音量会影响原始伴奏音量。",
+    "en": "Browser volume affects the original accompaniment level."
+  },
+  "混音輸出": {
+    "zh-CN": "混音输出",
+    "en": "Mix output"
+  },
+  "監聽我的人聲": {
+    "zh-CN": "监听我的人声",
+    "en": "Monitor my voice"
+  },
+  "降低音量可避免失真。": {
+    "zh-CN": "降低音量可避免失真。",
+    "en": "Lower the volume to prevent distortion."
+  },
+  "03  伴奏升降 Key": {
+    "zh-CN": "03  伴奏升降调",
+    "en": "03  Accompaniment pitch"
+  },
+  "歸零": {
+    "zh-CN": "归零",
+    "en": "Reset"
+  },
+  "0 半音": {
+    "zh-CN": "0 半音",
+    "en": "0 semitones"
+  },
+  "±12 半音；速度不變，人聲不變。外部瀏覽器僅支援原調。內建瀏覽器需在開始混音前勾選升降 Key 模式；部分跨來源或受保護播放器不支援。": {
+    "zh-CN": "±12 半音，速度和麦克风人声保持不变。外部浏览器仅支持原调。内置浏览器需在开始混音前勾选升降调模式；部分跨域或受保护的播放器不支持此功能。",
+    "en": "Shift up to ±12 semitones without changing tempo or microphone vocals. External browsers support the original key only. Enable pitch mode before starting a mix with the built-in browser. Some cross-origin or protected players are unsupported."
+  },
+  "04  雙軌錄音": {
+    "zh-CN": "04  双轨录音",
+    "en": "04  Two-track recording"
+  },
+  "選擇保存資料夾": {
+    "zh-CN": "选择保存文件夹",
+    "en": "Choose save folder"
+  },
+  "開啟錄音資料夾": {
+    "zh-CN": "打开录音文件夹",
+    "en": "Open recordings"
+  },
+  "保存完整混音＋乾麥克風兩個 WAV。乾軌在回音之前取樣；麥克風靜音同時影響兩軌。錄音不會自動上傳。": {
+    "zh-CN": "保存完整混音和干声麦克风两个 WAV 文件。干声轨在添加回声前采样；麦克风静音同时影响双轨。录音不会自动上传。",
+    "en": "Saves two WAV files: the full mix and dry microphone. The dry track is captured before echo is added. Muting the microphone affects both tracks. Recordings are not uploaded automatically."
+  },
+  "檢查更新": {
+    "zh-CN": "检查更新",
+    "en": "Check for updates"
+  },
+  "問題回報／功能建議": {
+    "zh-CN": "问题反馈／功能建议",
+    "en": "Feedback / feature requests"
+  },
+  "關於／使用條款／隱私設定": {
+    "zh-CN": "关于／使用条款／隐私设置",
+    "en": "About / terms / privacy"
+  },
+  "Discord 設定與使用說明": {
+    "zh-CN": "Discord 设置与使用说明",
+    "en": "Discord setup and instructions"
+  },
+  "1. 安裝 VB-CABLE 後依官方說明重新啟動電腦，再開啟本程式。\n2. Discord 輸入選 CABLE Output，輸出選你的耳機。\n3. 關閉 Discord 的噪音抑制、回音消除及自動增益，避免伴奏被壓掉。\n4. 使用語音活動；關閉自動靈敏度，將門檻調低，並先試聽。\n5. 直播畫面時，關閉該直播來源的聲音分享，避免伴奏播出兩次。\n6. 瀏覽器直接播放到耳機；本機歌曲由本程式送到耳機。\n7. 軟體人聲監聽會有延遲；有音效卡直接監聽時，優先使用音效卡。": {
+    "zh-CN": "1. 安装 VB-CABLE 后，按官方说明重启电脑，再打开本程序。\n2. Discord 输入选择 CABLE Output，输出选择你的耳机。\n3. 关闭 Discord 的噪声抑制、回声消除和自动增益，避免伴奏被抑制。\n4. 使用语音活动模式；关闭自动灵敏度，调低门限，并先试听。\n5. 直播画面时，关闭该直播来源的音频分享，避免伴奏播放两次。\n6. 浏览器直接输出到耳机；本地歌曲由本程序输出到耳机。\n7. 软件人声监听存在延迟；如果声卡支持直接监听，请优先使用声卡。",
+    "en": "1. After installing VB-CABLE, restart your computer as instructed by its installer, then open this app.\n2. In Discord, select CABLE Output as the input and your headphones as the output.\n3. Turn off Discord noise suppression, echo cancellation, and automatic gain control so they do not suppress the accompaniment.\n4. Use Voice Activity, turn off automatic sensitivity, lower the threshold, and test first.\n5. When sharing video, turn off audio sharing for that stream source to avoid playing the accompaniment twice.\n6. Browser audio plays directly to your headphones; this app sends local songs to your headphones.\n7. Software voice monitoring adds latency. If your audio interface supports direct monitoring, use that instead."
+  },
+  "VB-CABLE 官方下載頁": {
+    "zh-CN": "VB-CABLE 官方下载页面",
+    "en": "Official VB-CABLE download page"
+  },
+  "設定讀取失敗，改用預設值：": {
+    "zh-CN": "设置读取失败，改用默认值：",
+    "en": "Could not read settings; using defaults: "
+  },
+  "不使用監聽": {
+    "zh-CN": "不使用监听",
+    "en": "No monitoring"
+  },
+  "未偵測到 VB-CABLE。按「安裝音訊驅動」啟動隨附的官方安裝程式。": {
+    "zh-CN": "未检测到 VB-CABLE。点击“安装音频驱动”，启动附带的官方安装程序。",
+    "en": "VB-CABLE was not detected. Select Install audio driver to launch the included official installer."
+  },
+  "裝置已更新。確認 Discord 輸入為 CABLE Output。": {
+    "zh-CN": "设备已更新。请确认 Discord 输入为 CABLE Output。",
+    "en": "Devices refreshed. Make sure the Discord input is CABLE Output."
+  },
+  "音訊裝置偵測失敗：": {
+    "zh-CN": "音频设备检测失败：",
+    "en": "Audio device detection failed: "
+  },
+  "音訊與影片|*.mp3;*.wav;*.m4a;*.mp4;*.aac;*.wma;*.aiff;*.aif;*.flac;*.wmv;*.mov;*.avi|所有檔案|*.*": {
+    "zh-CN": "音频与视频|*.mp3;*.wav;*.m4a;*.mp4;*.aac;*.wma;*.aiff;*.aif;*.flac;*.wmv;*.mov;*.avi|所有文件|*.*",
+    "en": "Audio and video|*.mp3;*.wav;*.m4a;*.mp4;*.aac;*.wma;*.aiff;*.aif;*.flac;*.wmv;*.mov;*.avi|All files|*.*"
+  },
+  "請選擇實體麥克風。": {
+    "zh-CN": "请选择实体麦克风。",
+    "en": "Select a physical microphone."
+  },
+  "請先安裝 VB-CABLE，再按重新偵測。": {
+    "zh-CN": "请先安装 VB-CABLE，再点击重新检测。",
+    "en": "Install VB-CABLE first, then select Detect devices."
+  },
+  "請開啟瀏覽器，重新偵測並選擇伴奏來源。": {
+    "zh-CN": "请打开浏览器，重新检测并选择伴奏来源。",
+    "en": "Open your browser, detect devices again, and select the accompaniment source."
+  },
+  "請選擇存在的本機歌曲。": {
+    "zh-CN": "请选择确实存在的本地歌曲文件。",
+    "en": "Select an existing local song file."
+  },
+  "監聽人聲前，請先選擇耳機裝置。": {
+    "zh-CN": "监听人声前，请先选择耳机设备。",
+    "en": "Select a headphone device before monitoring your voice."
+  },
+  "瀏覽器升降 Key 模式需選擇耳機監聽，才能聽到處理後的伴奏。": {
+    "zh-CN": "浏览器升降调模式需要选择耳机监听，才能听到处理后的伴奏。",
+    "en": "Select headphone monitoring to hear the processed accompaniment in browser pitch mode."
+  },
+  "準備伴奏視窗": {
+    "zh-CN": "准备伴奏窗口",
+    "en": "Preparing accompaniment window"
+  },
+  "音訊中斷，已停止混音：": {
+    "zh-CN": "音频中断，已停止混音：",
+    "en": "Audio was interrupted; mixing has stopped: "
+  },
+  "錄音發生問題，請停止並保存後檢查檔案：": {
+    "zh-CN": "录音出现问题，请停止并保存后检查文件：",
+    "en": "A recording problem occurred. Stop, save, and check the files: "
+  },
+  "啟動中": {
+    "zh-CN": "正在启动",
+    "en": "Starting"
+  },
+  "正在開啟音訊裝置…": {
+    "zh-CN": "正在打开音频设备…",
+    "en": "Opening audio devices…"
+  },
+  "混音中": {
+    "zh-CN": "正在混音",
+    "en": "Mixing"
+  },
+  "混音已開始。按「播放」送出本機伴奏。": {
+    "zh-CN": "混音已开始。点击“播放”发送本地伴奏。",
+    "en": "Mixing has started. Select Play to send the local accompaniment."
+  },
+  "混音已開始。請在伴奏視窗播放歌曲，畫面可放大或全螢幕。": {
+    "zh-CN": "混音已开始。请在伴奏窗口播放歌曲，画面可放大或全屏。",
+    "en": "Mixing has started. Play a song in the accompaniment window. You can resize it or use full screen."
+  },
+  "混音已開始。請在所選瀏覽器播放伴奏；Discord 請使用桌面版。": {
+    "zh-CN": "混音已开始。请在所选浏览器播放伴奏；Discord 请使用桌面版。",
+    "en": "Mixing has started. Play the accompaniment in the selected browser. Use the Discord desktop app."
+  },
+  "無法開始：": {
+    "zh-CN": "无法开始：",
+    "en": "Unable to start: "
+  },
+  "已停止": {
+    "zh-CN": "已停止",
+    "en": "Stopped"
+  },
+  "混音已停止，Discord 不會再收到本程式的聲音。": {
+    "zh-CN": "混音已停止，Discord 不会再收到本程序的声音。",
+    "en": "Mixing has stopped. Discord will no longer receive audio from this app."
+  },
+  "尚未取得網頁伴奏。請點選影片播放；若仍無聲，停止後歸零 Key 並取消相容模式，或改用本機媒體。": {
+    "zh-CN": "尚未采集到网页伴奏。请点击视频播放；如果仍然无声，请先停止混音，将调值归零并取消兼容模式，或改用本地媒体。",
+    "en": "No web accompaniment has been captured yet. Play the video. If there is still no sound, stop mixing, reset pitch to zero, turn off compatibility mode, or use local media."
+  },
+  "音量過高！請降低人聲或伴奏。": {
+    "zh-CN": "音量过高！请降低人声或伴奏音量。",
+    "en": "Volume too high! Lower the vocals or accompaniment."
+  },
+  "所選瀏覽器已關閉。重新偵測後再開始混音。": {
+    "zh-CN": "所选浏览器已关闭。请重新检测后再开始混音。",
+    "en": "The selected browser has closed. Detect devices again before starting a mix."
+  },
+  "伴奏視窗未就緒：": {
+    "zh-CN": "伴奏窗口尚未就绪：",
+    "en": "The accompaniment window is not ready: "
+  },
+  "伴奏視窗已關閉，混音已停止。": {
+    "zh-CN": "伴奏窗口已关闭，混音已停止。",
+    "en": "The accompaniment window closed, so mixing has stopped."
+  },
+  "伴奏視窗的音訊程序中斷。請關閉伴奏視窗後重新開啟。": {
+    "zh-CN": "伴奏窗口的音频进程中断。请关闭伴奏窗口后重新打开。",
+    "en": "The accompaniment window's audio process was interrupted. Close and reopen the accompaniment window."
+  },
+  "無法開啟瀏覽器：": {
+    "zh-CN": "无法打开浏览器：",
+    "en": "Unable to open the browser: "
+  },
+  "需要處理": {
+    "zh-CN": "需要处理",
+    "en": "Needs attention"
+  },
+  "設定未儲存：": {
+    "zh-CN": "设置未保存：",
+    "en": "Settings were not saved: "
+  },
+  "正在完成兩軌保存，請稍候再關閉。": {
+    "zh-CN": "正在完成双轨保存，请稍候再关闭。",
+    "en": "Finishing saving both tracks. Please wait before closing."
+  },
+  "使用前請閱讀": {
+    "zh-CN": "使用前请阅读",
+    "en": "Please read before use"
+  },
+  "關於、使用條款與隱私設定": {
+    "zh-CN": "关于、使用条款与隐私设置",
+    "en": "About, terms, and privacy settings"
+  },
+  "使用統計尚未開放：營運者、服務位址、儲存地區與保存期限待完成設定。": {
+    "zh-CN": "使用统计尚未开放：运营者、服务地址、存储地区和保存期限尚未配置完成。",
+    "en": "Usage statistics are unavailable until the operator, service address, storage region, and retention period are configured."
+  },
+  "我自願傳送上述匿名使用統計（可隨時撤回）": {
+    "zh-CN": "我自愿发送上述匿名使用统计（可随时撤回）",
+    "en": "I voluntarily share the anonymous usage statistics above (I can withdraw at any time)"
+  },
+  "開啟完整隱私政策": {
+    "zh-CN": "打开完整隐私政策",
+    "en": "Open the full privacy policy"
+  },
+  "啟動時檢查更新；下載及安裝前仍會詢問": {
+    "zh-CN": "启动时检查更新；下载和安装前仍会询问",
+    "en": "Check for updates at startup; ask before downloading and installing"
+  },
+  "同意使用條款並繼續": {
+    "zh-CN": "同意使用条款并继续",
+    "en": "Accept the terms and continue"
+  },
+  "儲存並關閉": {
+    "zh-CN": "保存并关闭",
+    "en": "Save and close"
+  },
+  "設定未儲存": {
+    "zh-CN": "设置未保存",
+    "en": "Settings not saved"
+  },
+  "使用統計與回報隱私告知": {
+    "zh-CN": "使用统计与反馈隐私说明",
+    "en": "Usage statistics and feedback privacy notice"
+  },
+  "新套件與個人檔案同名，已取消更新：": {
+    "zh-CN": "新软件包与个人文件同名，已取消更新：",
+    "en": "A new package file conflicts with a personal file. Update canceled: "
+  },
+  "復原目錄不符。": {
+    "zh-CN": "恢复目录不匹配。",
+    "en": "The recovery folder does not match."
+  },
+  "另一個混音台或更新程序仍在執行，未修改檔案。": {
+    "zh-CN": "另一个混音台或更新程序仍在运行，未修改任何文件。",
+    "en": "Another mixer or updater is still running. No files were changed."
+  },
+  "新版主程式無法啟動。": {
+    "zh-CN": "新版主程序无法启动。",
+    "en": "The new app version could not start."
+  },
+  "新版驗證逾時，已停止驗證程序。": {
+    "zh-CN": "新版验证超时，已停止验证进程。",
+    "en": "Verification of the new version timed out. The verification process was stopped."
+  },
+  "新版啟動或版本驗證失敗。": {
+    "zh-CN": "新版启动或版本验证失败。",
+    "en": "The new version failed to start or pass version verification."
+  },
+  "請先關閉其他混音台。": {
+    "zh-CN": "请先关闭其他混音台。",
+    "en": "Close other mixer instances first."
+  },
+  "不安全的更新路徑。": {
+    "zh-CN": "更新路径不安全。",
+    "en": "Unsafe update path."
+  },
+  "不安全的 Windows 檔名。": {
+    "zh-CN": "Windows 文件名不安全。",
+    "en": "Unsafe Windows filename."
+  },
+  "更新路徑超出程式目錄。": {
+    "zh-CN": "更新路径超出了程序目录。",
+    "en": "The update path is outside the app folder."
+  },
+  "更新目錄不可包含連結或接合點。": {
+    "zh-CN": "更新目录不能包含链接或联接点。",
+    "en": "The update folder must not contain links or junctions."
+  },
+  "更新清單過大。": {
+    "zh-CN": "更新清单过大。",
+    "en": "The update manifest is too large."
+  },
+  "缺少更新清單。": {
+    "zh-CN": "缺少更新清单。",
+    "en": "The update manifest is missing."
+  },
+  "更新版本或清單無效。": {
+    "zh-CN": "更新版本或清单无效。",
+    "en": "Invalid update version or manifest."
+  },
+  "更新清單重複。": {
+    "zh-CN": "更新清单中存在重复项。",
+    "en": "The update manifest contains duplicate entries."
+  },
+  "更新檔案驗證失敗：": {
+    "zh-CN": "更新文件验证失败：",
+    "en": "Update file verification failed: "
+  },
+  "缺少主程式。": {
+    "zh-CN": "缺少主程序。",
+    "en": "The main executable is missing."
+  },
+  "更新包含未列出的檔案。": {
+    "zh-CN": "更新包含清单中未列出的文件。",
+    "en": "The update contains files not listed in the manifest."
+  },
+  "更新壓縮包過大。": {
+    "zh-CN": "更新压缩包过大。",
+    "en": "The update archive is too large."
+  },
+  "壓縮包包含重複路徑。": {
+    "zh-CN": "压缩包包含重复路径。",
+    "en": "The archive contains duplicate paths."
+  },
+  "更新下載位址不受信任。": {
+    "zh-CN": "更新下载地址不受信任。",
+    "en": "The update download address is not trusted."
+  },
+  "更新下載重新導向過多。": {
+    "zh-CN": "更新下载重定向次数过多。",
+    "en": "Too many redirects while downloading the update."
+  },
+  "版本下載位址不符。": {
+    "zh-CN": "版本下载地址不匹配。",
+    "en": "The release download address does not match."
+  },
+  "新版本缺少完整套件或 SHA-256。": {
+    "zh-CN": "新版本缺少完整软件包或 SHA-256 校验文件。",
+    "en": "The release is missing its complete package or SHA-256 checksum."
+  },
+  "校驗檔過大。": {
+    "zh-CN": "校验文件过大。",
+    "en": "The checksum file is too large."
+  },
+  "SHA-256 格式錯誤。": {
+    "zh-CN": "SHA-256 格式错误。",
+    "en": "Invalid SHA-256 format."
+  },
+  "套件過大。": {
+    "zh-CN": "软件包过大。",
+    "en": "The package is too large."
+  },
+  "下載套件 SHA-256 不符，未執行更新。": {
+    "zh-CN": "下载的软件包 SHA-256 不匹配，未执行更新。",
+    "en": "The downloaded package's SHA-256 does not match. No update was performed."
+  },
+  "更新程序無法啟動。": {
+    "zh-CN": "更新程序无法启动。",
+    "en": "The updater could not start."
+  },
+  "統計營運者：{0}；後台處理與儲存地區：{1}；保存：{2} 天。\n聯絡：{3}\n傳送目的：改善相容性及功能。資料由上述營運者接收，連線使用 HTTPS。\n完整隱私告知可在本程式內閱讀。": {
+    "zh-CN": "统计运营者：{0}；后台处理与存储地区：{1}；保存期限：{2} 天。\n联系方式：{3}\n发送目的：改善兼容性和功能。数据由上述运营者接收，通过 HTTPS 传输。\n可在本程序内阅读完整隐私说明。",
+    "en": "Statistics operator: {0}; processing and storage region: {1}; retention: {2} days.\nContact: {3}\nPurpose: improving compatibility and features. The operator above receives the data over HTTPS.\nYou can read the full privacy notice in this app."
+  },
+  "設定檔為空。": {
+    "zh-CN": "设置文件为空。",
+    "en": "The settings file is empty."
+  },
+  "備份設定檔為空。": {
+    "zh-CN": "备份设置文件为空。",
+    "en": "The settings backup is empty."
+  },
+  "找不到隨附的 VB-CABLE 安裝包。請完整解壓縮 K 歌混音台。": {
+    "zh-CN": "找不到附带的 VB-CABLE 安装包。请完整解压 K 歌混音台。",
+    "en": "The included VB-CABLE installer archive was not found. Extract the entire Karaoke Mixer package."
+  },
+  "VB-CABLE 安裝包校驗失敗，已停止啟動安裝。請重新取得完整軟體包。": {
+    "zh-CN": "VB-CABLE 安装包校验失败，已取消启动安装。请重新获取完整软件包。",
+    "en": "The VB-CABLE archive failed verification, so installation was not started. Download a fresh complete app package."
+  },
+  "VB-CABLE 安裝程式校驗失敗。": {
+    "zh-CN": "VB-CABLE 安装程序校验失败。",
+    "en": "The VB-CABLE installer failed verification."
+  },
+  "外觀與語言": {
+    "zh-CN": "外观与语言",
+    "en": "Appearance and language"
+  },
+  "繁體中文": {
+    "zh-CN": "繁體中文",
+    "en": "繁體中文"
+  },
+  "简体中文": {
+    "zh-CN": "简体中文",
+    "en": "简体中文"
+  },
+  "English": {
+    "zh-CN": "English",
+    "en": "English"
+  },
+  "語言": {
+    "zh-CN": "语言",
+    "en": "Language"
+  },
+  "主題": {
+    "zh-CN": "主题",
+    "en": "Theme"
+  },
+  "淺色": {
+    "zh-CN": "浅色",
+    "en": "Light"
+  },
+  "深色": {
+    "zh-CN": "深色",
+    "en": "Dark"
+  },
+  "跟隨 Windows": {
+    "zh-CN": "跟随 Windows",
+    "en": "Follow Windows"
+  },
+  "手機遙控": {
+    "zh-CN": "手机遥控",
+    "en": "Phone remote"
+  },
+  "啟用手機遙控": {
+    "zh-CN": "启用手机遥控",
+    "en": "Enable phone remote"
+  },
+  "停止手機遙控": {
+    "zh-CN": "停止手机遥控",
+    "en": "Stop phone remote"
+  },
+  "重新產生配對碼": {
+    "zh-CN": "重新生成配对码",
+    "en": "Generate a new pairing code"
+  },
+  "配對碼": {
+    "zh-CN": "配对码",
+    "en": "Pairing code"
+  },
+  "已配對裝置": {
+    "zh-CN": "已配对设备",
+    "en": "Paired devices"
+  },
+  "撤銷所有配對": {
+    "zh-CN": "撤销所有配对",
+    "en": "Revoke all pairings"
+  },
+  "僅供同一區域網路使用": {
+    "zh-CN": "仅限同一局域网使用",
+    "en": "For use on the same local network only"
+  },
+  "關閉": {
+    "zh-CN": "关闭",
+    "en": "off"
+  },
+  "儲存": {
+    "zh-CN": "保存",
+    "en": "Save"
+  },
+  "1. 著作權與平台規則\n本軟體提供播放、混音、升降調及錄音工具，不授予歌曲、影片、歌詞、表演或其他內容的使用權。使用者應取得必要授權，遵守所在地法令及 Discord、影音網站等平台規則。請勿利用本軟體侵害他人權利或規避網站的存取限制。": {
+    "zh-CN": "1. 著作权与平台规则\n本软件提供播放、混音、升降调和录音工具，不授予歌曲、视频、歌词、表演或其他内容的使用权。用户应取得必要授权，遵守所在地法律法规以及 Discord、影音网站等平台的规则。请勿使用本软件侵犯他人权利或绕过网站的访问限制。",
+    "en": "1. Copyright and platform rules\nThis software provides playback, mixing, pitch shifting, and recording tools. It does not grant rights to use songs, videos, lyrics, performances, or any other content. You must obtain any required permissions and comply with local laws and the rules of Discord, media websites, and other platforms. Do not use this software to infringe others' rights or bypass website access restrictions."
+  },
+  "2. 錄音與他人隱私\n錄音會儲存完整混音與獨立乾麥克風兩個 WAV 檔。乾軌代表本軟體加入回音之前的麥克風輸入；若裝置本身混入他人聲音或效果，乾軌也可能包含。錄音、公開直播或分享前，請依法告知相關人員並取得必要同意。麥克風靜音同時套用至兩軌。": {
+    "zh-CN": "2. 录音与他人隐私\n录音会保存完整混音和独立干声麦克风两个 WAV 文件。干声轨是指本软件添加回声之前的麦克风输入；如果设备本身混入了他人的声音或音效，干声轨也可能包含这些内容。录音、公开直播或分享之前，请依法告知相关人员，并取得必要同意。麦克风静音同时应用于双轨。",
+    "en": "2. Recording and other people's privacy\nRecording saves two WAV files: the full mix and a separate dry microphone track. The dry track is the microphone input before this software adds echo. If the device itself mixes in other people's voices or effects, those may also be present in the dry track. Before recording, broadcasting publicly, or sharing, inform the people concerned and obtain any consent required by law. Muting the microphone affects both tracks."
+  },
+  "3. 本機檔案與相容性\n錄音只儲存在使用者選擇的本機資料夾，不會自動上傳。請保留原始媒體並自行備份重要錄音。電腦效能、音效裝置、網路、編解碼器、網站限制及儲存空間均可能影響使用；重要直播或錄音前請先測試。斷電、磁碟損壞等情形可能造成資料不完整，復原功能無法保證完整救回。": {
+    "zh-CN": "3. 本地文件与兼容性\n录音只保存在用户选择的本地文件夹中，不会自动上传。请保留原始媒体，并自行备份重要录音。电脑性能、音频设备、网络、编解码器、网站限制和存储空间都可能影响使用；重要直播或录音前请先测试。断电、磁盘损坏等情况可能造成数据不完整，恢复功能无法保证完全恢复。",
+    "en": "3. Local files and compatibility\nRecordings are saved only in the local folder you choose and are not uploaded automatically. Keep your original media and back up important recordings yourself. Computer performance, audio devices, networking, codecs, website restrictions, and available storage may affect operation. Test before important broadcasts or recordings. Power loss, disk damage, and similar events may leave data incomplete. Recovery cannot guarantee that all data will be restored."
+  },
+  "4. 更新及第三方元件\n更新檢查可自行開啟或關閉；安裝前會詢問，混音或錄音期間不執行更新或強制重新啟動。更新保留個人設定、瀏覽器資料、媒體及錄音。VB-CABLE 等第三方元件由各自作者提供，適用各自授權與條款；本軟體與 Discord、YouTube 或其他平台無隸屬或背書關係。": {
+    "zh-CN": "4. 更新与第三方组件\n可自行开启或关闭更新检查；安装前会询问，混音或录音期间不会执行更新或强制重启。更新将保留个人设置、浏览器数据、媒体和录音。VB-CABLE 等第三方组件由各自作者提供，适用其各自的许可和条款；本软件与 Discord、YouTube 或其他平台无隶属关系，也未获得其背书。",
+    "en": "4. Updates and third-party components\nYou can turn update checks on or off. You will be asked before installation, and updates or forced restarts will not occur during mixing or recording. Updates preserve personal settings, browser data, media, and recordings. Third-party components such as VB-CABLE are provided by their respective authors and are subject to their own licenses and terms. This software is not affiliated with or endorsed by Discord, YouTube, or other platforms."
+  },
+  "5. 自願使用統計\n同意本使用條款不代表同意傳送使用統計。統計需獨立勾選，預設關閉；尚未設定完整隱私告知與服務前不會開放啟用。可收集軟體版本、工作階段次數與時間、功能使用次數及分類錯誤碼。不收集音訊、錄音、媒體檔案、完整路徑、歌曲網址、搜尋文字、聊天內容或裝置識別碼。不提供個人追蹤或出售資料。撤回同意即停止收集與傳送並清除尚未送出的統計；已送出的匿名彙總無法識別或單獨刪除。": {
+    "zh-CN": "5. 自愿使用统计\n同意本使用条款不代表同意发送使用统计。统计需要单独勾选，默认关闭；完整隐私说明和服务配置完成之前，不会开放启用。可收集软件版本、会话次数与时长、功能使用次数及分类错误码。不收集音频、录音、媒体文件、完整路径、歌曲网址、搜索文本、聊天内容或设备标识符。不进行个人跟踪，也不出售数据。撤回同意后，将停止收集和发送，并清除尚未发送的统计；已发送的匿名汇总无法按个人识别或单独删除。",
+    "en": "5. Voluntary usage statistics\nAccepting these terms does not mean consenting to usage statistics. Statistics require separate consent and are off by default. They cannot be enabled until the full privacy notice and service are configured. Collected data may include the app version, session counts and durations, feature usage counts, and categorized error codes. Audio, recordings, media files, full paths, song URLs, search text, chat content, and device identifiers are not collected. Individuals are not tracked and data is not sold. Withdrawing consent stops collection and transmission and clears unsent statistics. Anonymous aggregates already sent cannot identify individuals or be deleted individually."
+  },
+  "6. 手動問題回報與功能建議\n此功能與使用統計獨立。只有你按下送出並同意後，才會傳送你填寫的類型、主旨、內容、選填聯絡方式與程式版本，用於處理及回覆這份回報。這些內容可能包含你主動提供的個人資訊，與匿名統計分開保存。營運者、處理地區、保存期限及隱私告知會在送出前顯示。請勿填寫密碼或不必要的他人資料；不會自動附加錄音、媒體檔案或原始記錄。請保留回報編號，如需更正或刪除可聯絡營運者。": {
+    "zh-CN": "6. 手动问题反馈与功能建议\n此功能与使用统计相互独立。只有你同意并点击提交后，才会发送你填写的类型、主题、内容、选填联系方式和程序版本，用于处理和回复此反馈。这些内容可能包含你主动提供的个人信息，与匿名统计分开保存。提交前会显示运营者、处理地区、保存期限和隐私说明。请勿填写密码或不必要的他人信息；不会自动附加录音、媒体文件或原始日志。请保留反馈编号，需要更正或删除时可联系运营者。",
+    "en": "6. Manual problem reports and feature requests\nThis feature is independent of usage statistics. Only after you consent and select Send will the type, subject, content, optional contact details, and app version be transmitted to handle and reply to your report. Your entries may contain personal information you choose to provide and are stored separately from anonymous statistics. The operator, processing region, retention period, and privacy notice are shown before submission. Do not include passwords or unnecessary information about others. Recordings, media files, and raw logs are not attached automatically. Keep your report ID and contact the operator if you need a correction or deletion."
+  },
+  "如不同意，請關閉並停止使用本軟體。條款變更會重新提示。正式對外提供前，應依實際服務地區與營運方式確認條款及個資告知。": {
+    "zh-CN": "如果不同意，请关闭并停止使用本软件。条款变更时将重新提示。正式对外提供前，应根据实际服务地区和运营方式确认条款及个人信息说明。",
+    "en": "If you do not agree, close the software and stop using it. Changes to the terms will be presented again. Before offering the software publicly, the terms and personal data notice should be reviewed for the actual service regions and operating practices."
+  },
+  "營運者：{0}\n聯絡：{1}\n後台處理與儲存地區：{2}\n\n自願使用統計\n用於改善軟體功能與相容性。預設關閉，須另外勾選同意。收集版本、UTC 日期、工作階段次數與分鐘、功能使用次數及分類錯誤次數；不收集音訊、錄音、媒體檔案、歌名、網址、路徑、搜尋、聊天或裝置識別碼。統計保存 {3} 天，期限清理每小時執行。\n\n手動問題與建議\n只有勾選這份回報的同意並按下送出後才傳送。內容包含回報編號、類型、主旨、你填寫的文字、程式版本及選填聯絡方式，用於處理問題或聯絡回覆。這些資料可能包含你主動提供的個人資訊，與匿名統計分開保存，保存 {4} 天。不附加錄音、歌曲、截圖或原始錯誤記錄。請勿填寫密碼、私密內容或不必要的他人資料。\n\n存取與撤回\n資料由上述營運者接收，只供管理員登入查看，不出售資料。可隨時在程式內關閉使用統計；停止後清除尚未送出的佇列。統計沒有個人識別，已送出的彙總無法按個人辨識刪除。手動回報如需更正或刪除，請提供回報編號與營運者聯絡。服務設定變更時，使用統計須重新取得同意。\n\n連線與主機記錄\n傳輸使用 HTTPS。後台服務不將 IP 寫入統計資料或請求記錄；NAS、網路代理與主機本身的記錄由營運者依實際環境設定及揭露。": {
+    "zh-CN": "运营者：{0}\n联系方式：{1}\n后台处理与存储地区：{2}\n\n自愿使用统计\n用于改善软件功能和兼容性。默认关闭，必须另外勾选同意。收集版本、UTC 日期、会话次数与分钟数、功能使用次数及分类错误次数；不收集音频、录音、媒体文件、歌名、网址、路径、搜索、聊天或设备标识符。统计保存 {3} 天，每小时执行一次到期清理。\n\n手动问题与建议\n只有勾选此反馈的同意选项并点击提交后才会发送。内容包括反馈编号、类型、主题、你填写的文本、程序版本和选填联系方式，用于处理问题或联系回复。这些数据可能包含你主动提供的个人信息，与匿名统计分开保存，保存 {4} 天。不附加录音、歌曲、截图或原始错误日志。请勿填写密码、私密内容或不必要的他人信息。\n\n访问与撤回\n数据由上述运营者接收，仅供管理员登录查看，不出售数据。可随时在程序内关闭使用统计；关闭后会清除尚未发送的队列。统计不包含个人标识，已发送的汇总无法按个人识别并删除。如需更正或删除手动反馈，请提供反馈编号并联系运营者。服务配置变更时，使用统计需要重新取得同意。\n\n连接与主机日志\n使用 HTTPS 传输。后台服务不将 IP 写入统计数据或请求日志；NAS、网络代理和主机本身的日志，由运营者根据实际环境配置并披露。",
+    "en": "Operator: {0}\nContact: {1}\nProcessing and storage region: {2}\n\nVoluntary usage statistics\nUsed to improve app features and compatibility. Off by default and subject to separate consent. Collected data includes the version, UTC date, session counts and minutes, feature usage counts, and categorized error counts. Audio, recordings, media files, song titles, URLs, paths, searches, chats, and device identifiers are not collected. Statistics are kept for {3} days. Expired records are cleaned up hourly.\n\nManual problems and suggestions\nData is sent only after you consent to this report and select Send. It includes the report ID, type, subject, text you entered, app version, and optional contact details, and is used to address the problem or contact you with a reply. Your entries may contain personal information you choose to provide. They are stored separately from anonymous statistics for {4} days. Recordings, songs, screenshots, and raw error logs are not attached. Do not include passwords, private content, or unnecessary information about others.\n\nAccess and withdrawal\nThe operator above receives the data. Only signed-in administrators can view it; data is not sold. You can turn off usage statistics in the app at any time. This clears the unsent queue. Statistics contain no personal identifiers, so aggregates already sent cannot be identified and deleted by individual. To correct or delete a manual report, contact the operator with your report ID. Changes to service configuration require renewed consent to usage statistics.\n\nConnection and host logs\nData is transmitted over HTTPS. The backend service does not write IP addresses to statistics or request logs. The operator configures and discloses NAS, network proxy, and host logging according to the actual environment."
+  },
+  "營運者：{0}\n聯絡：{1}\n後台處理與儲存地區：{2}": {
+    "zh-CN": "运营者：{0}\n联系方式：{1}\n后台处理与存储地区：{2}",
+    "en": "Operator: {0}\nContact: {1}\nProcessing and storage region: {2}"
+  },
+  "自願使用統計\n用於改善軟體功能與相容性。預設關閉，須另外勾選同意。收集版本、UTC 日期、工作階段次數與分鐘、功能使用次數及分類錯誤次數；不收集音訊、錄音、媒體檔案、歌名、網址、路徑、搜尋、聊天或裝置識別碼。統計保存 {3} 天，期限清理每小時執行。": {
+    "zh-CN": "自愿使用统计\n用于改善软件功能和兼容性。默认关闭，必须另外勾选同意。收集版本、UTC 日期、会话次数与分钟数、功能使用次数及分类错误次数；不收集音频、录音、媒体文件、歌名、网址、路径、搜索、聊天或设备标识符。统计保存 {3} 天，每小时执行一次到期清理。",
+    "en": "Voluntary usage statistics\nUsed to improve app features and compatibility. Off by default and subject to separate consent. Collected data includes the version, UTC date, session counts and minutes, feature usage counts, and categorized error counts. Audio, recordings, media files, song titles, URLs, paths, searches, chats, and device identifiers are not collected. Statistics are kept for {3} days. Expired records are cleaned up hourly."
+  },
+  "手動問題與建議\n只有勾選這份回報的同意並按下送出後才傳送。內容包含回報編號、類型、主旨、你填寫的文字、程式版本及選填聯絡方式，用於處理問題或聯絡回覆。這些資料可能包含你主動提供的個人資訊，與匿名統計分開保存，保存 {4} 天。不附加錄音、歌曲、截圖或原始錯誤記錄。請勿填寫密碼、私密內容或不必要的他人資料。": {
+    "zh-CN": "手动问题与建议\n只有勾选此反馈的同意选项并点击提交后才会发送。内容包括反馈编号、类型、主题、你填写的文本、程序版本和选填联系方式，用于处理问题或联系回复。这些数据可能包含你主动提供的个人信息，与匿名统计分开保存，保存 {4} 天。不附加录音、歌曲、截图或原始错误日志。请勿填写密码、私密内容或不必要的他人信息。",
+    "en": "Manual problems and suggestions\nData is sent only after you consent to this report and select Send. It includes the report ID, type, subject, text you entered, app version, and optional contact details, and is used to address the problem or contact you with a reply. Your entries may contain personal information you choose to provide. They are stored separately from anonymous statistics for {4} days. Recordings, songs, screenshots, and raw error logs are not attached. Do not include passwords, private content, or unnecessary information about others."
+  },
+  "存取與撤回\n資料由上述營運者接收，只供管理員登入查看，不出售資料。可隨時在程式內關閉使用統計；停止後清除尚未送出的佇列。統計沒有個人識別，已送出的彙總無法按個人辨識刪除。手動回報如需更正或刪除，請提供回報編號與營運者聯絡。服務設定變更時，使用統計須重新取得同意。": {
+    "zh-CN": "访问与撤回\n数据由上述运营者接收，仅供管理员登录查看，不出售数据。可随时在程序内关闭使用统计；关闭后会清除尚未发送的队列。统计不包含个人标识，已发送的汇总无法按个人识别并删除。如需更正或删除手动反馈，请提供反馈编号并联系运营者。服务配置变更时，使用统计需要重新取得同意。",
+    "en": "Access and withdrawal\nThe operator above receives the data. Only signed-in administrators can view it; data is not sold. You can turn off usage statistics in the app at any time. This clears the unsent queue. Statistics contain no personal identifiers, so aggregates already sent cannot be identified and deleted by individual. To correct or delete a manual report, contact the operator with your report ID. Changes to service configuration require renewed consent to usage statistics."
+  },
+  "連線與主機記錄\n傳輸使用 HTTPS。後台服務不將 IP 寫入統計資料或請求記錄；NAS、網路代理與主機本身的記錄由營運者依實際環境設定及揭露。": {
+    "zh-CN": "连接与主机日志\n使用 HTTPS 传输。后台服务不将 IP 写入统计数据或请求日志；NAS、网络代理和主机本身的日志，由运营者根据实际环境配置并披露。",
+    "en": "Connection and host logs\nData is transmitted over HTTPS. The backend service does not write IP addresses to statistics or request logs. The operator configures and discloses NAS, network proxy, and host logging according to the actual environment."
+  },
+  "網頁載入失敗：{0}": {
+    "zh-CN": "网页加载失败：{0}",
+    "en": "Page failed to load: {0}"
+  },
+  "更新未完成，備份與記錄保留於：{0}": {
+    "zh-CN": "更新未完成，备份和记录保存在：{0}",
+    "en": "The update did not finish. Backups and logs are saved in: {0}"
+  },
+  "安裝程式未啟動：{0}": {
+    "zh-CN": "安装程序未启动：{0}",
+    "en": "The installer did not start: {0}"
+  },
+  "無法開啟網頁：{0}": {
+    "zh-CN": "无法打开网页：{0}",
+    "en": "Unable to open the page: {0}"
+  },
+  "正在送出。回報編號：{0}": {
+    "zh-CN": "正在提交。反馈编号：{0}",
+    "en": "Sending. Report ID: {0}"
+  },
+  "已送出，請保留回報編號：{0}": {
+    "zh-CN": "已提交，请保留反馈编号：{0}",
+    "en": "Sent. Keep your report ID: {0}"
+  },
+  "回報尚未確認，請稍後重試。編號：{0}": {
+    "zh-CN": "尚未确认反馈成功，请稍后重试。编号：{0}",
+    "en": "Your report has not been confirmed. Try again later. ID: {0}"
+  },
+  "回報未確認成功，請保留內容與編號，稍後重試。\n回報編號：{0}": {
+    "zh-CN": "尚未确认提交成功，请保留内容和编号，稍后重试。\n反馈编号：{0}",
+    "en": "Submission could not be confirmed. Keep your content and ID and try again later.\nReport ID: {0}"
+  },
+  "影片無法顯示；音訊仍由混音台播放。可能缺少 Windows 支援的影像編碼：{0}": {
+    "zh-CN": "无法显示视频，音频仍由混音台播放。可能缺少 Windows 支持的视频编解码器：{0}",
+    "en": "The video cannot be displayed, but audio still plays through the mixer. A Windows video codec may be missing: {0}"
+  },
+  "錄音復原未完成，原檔保留：{0}": {
+    "zh-CN": "录音恢复未完成，原文件已保留：{0}",
+    "en": "Recording recovery did not finish. The originals were kept: {0}"
+  },
+  "使用統計已停用，無法存取本機佇列：{0}": {
+    "zh-CN": "使用统计已停用，无法访问本地队列：{0}",
+    "en": "Usage statistics are disabled because the local queue cannot be accessed: {0}"
+  },
+  "無法復原此資料夾的錄音：{0}": {
+    "zh-CN": "无法恢复此文件夹中的录音：{0}",
+    "en": "Unable to recover recordings in this folder: {0}"
+  },
+  "無法開啟錄音資料夾：{0}": {
+    "zh-CN": "无法打开录音文件夹：{0}",
+    "en": "Unable to open the recording folder: {0}"
+  },
+  "兩軌已保存：{0}": {
+    "zh-CN": "双轨已保存：{0}",
+    "en": "Both tracks saved: {0}"
+  },
+  "更新未完成，現有版本保留：{0}": {
+    "zh-CN": "更新未完成，现有版本已保留：{0}",
+    "en": "The update did not finish. Your existing version was kept: {0}"
+  },
+  "設定讀取失敗，改用預設值：{0}": {
+    "zh-CN": "设置读取失败，改用默认值：{0}",
+    "en": "Could not read settings; using defaults: {0}"
+  },
+  "音訊裝置偵測失敗：{0}": {
+    "zh-CN": "音频设备检测失败：{0}",
+    "en": "Audio device detection failed: {0}"
+  },
+  "音訊中斷，已停止混音：{0}": {
+    "zh-CN": "音频中断，已停止混音：{0}",
+    "en": "Audio was interrupted; mixing has stopped: {0}"
+  },
+  "錄音發生問題，請停止並保存後檢查檔案：{0}": {
+    "zh-CN": "录音出现问题，请停止并保存后检查文件：{0}",
+    "en": "A recording problem occurred. Stop, save, and check the files: {0}"
+  },
+  "無法開始：{0}": {
+    "zh-CN": "无法开始：{0}",
+    "en": "Unable to start: {0}"
+  },
+  "伴奏視窗未就緒：{0}": {
+    "zh-CN": "伴奏窗口尚未就绪：{0}",
+    "en": "The accompaniment window is not ready: {0}"
+  },
+  "無法開啟瀏覽器：{0}": {
+    "zh-CN": "无法打开浏览器：{0}",
+    "en": "Unable to open the browser: {0}"
+  },
+  "設定未儲存：{0}": {
+    "zh-CN": "设置未保存：{0}",
+    "en": "Settings were not saved: {0}"
+  },
+  "新套件與個人檔案同名，已取消更新：{0}": {
+    "zh-CN": "新软件包与个人文件同名，已取消更新：{0}",
+    "en": "A new package file conflicts with a personal file. Update canceled: {0}"
+  },
+  "更新檔案驗證失敗：{0}": {
+    "zh-CN": "更新文件验证失败：{0}",
+    "en": "Update file verification failed: {0}"
+  },
+  "套用並關閉": {
+    "zh-CN": "应用并关闭",
+    "en": "Apply and close"
+  },
+  "啟用": {
+    "zh-CN": "启用",
+    "en": "Enable"
+  },
+  "停用": {
+    "zh-CN": "停用",
+    "en": "Disable"
+  },
+  "配對碼已更新": {
+    "zh-CN": "配对码已更新",
+    "en": "Pairing code updated"
+  },
+  "配對碼已過期，請重新產生": {
+    "zh-CN": "配对码已过期，请重新生成",
+    "en": "Pairing code expired. Generate a new code."
+  },
+  "重新配對": {
+    "zh-CN": "重新配对",
+    "en": "Pair again"
+  },
+  "同區網遙控使用 HTTP，未加密；請只在可信任的私人網路使用。": {
+    "zh-CN": "局域网遥控使用未加密的 HTTP，请仅在可信任的专用网络中使用。",
+    "en": "Local remote control uses unencrypted HTTP. Use it only on a trusted private network."
+  },
+  "尚未啟用": {
+    "zh-CN": "尚未启用",
+    "en": "Not enabled"
+  },
+  "沒有可用的私人網路位址，請連接同一區域網路。": {
+    "zh-CN": "没有可用的专用网络地址，请连接到同一局域网。",
+    "en": "No private network address is available. Connect to the same local network."
+  },
+  "Windows 可能要求允許私人網路存取。": {
+    "zh-CN": "Windows 可能会请求允许专用网络访问。",
+    "en": "Windows may ask you to allow private network access."
+  },
+  "配對碼有效至 {0}": {
+    "zh-CN": "配对码有效至 {0}",
+    "en": "Pairing code expires at {0}"
+  },
+  "已配對 {0} 部裝置": {
+    "zh-CN": "已配对 {0} 台设备",
+    "en": "{0} paired devices"
+  },
+  "所有配對已撤銷": {
+    "zh-CN": "已撤销所有配对",
+    "en": "All pairings revoked"
+  },
+  "暫時無法套用設定，請稍後重試。": {
+    "zh-CN": "暂时无法应用设置，请稍后重试。",
+    "en": "Unable to apply settings right now. Try again later."
+  },
+  "錄音 {0}": {
+    "zh-CN": "录音 {0}",
+    "en": "Recording {0}"
+  },
+  "兩軌已保存：{0}-mix.wav / -mic.wav": {
+    "zh-CN": "双轨已保存：{0}-mix.wav / -mic.wav",
+    "en": "Both tracks saved: {0}-mix.wav / -mic.wav"
+  },
+  "發現新版本 v{0}；停止混音後可再按檢查更新。": {
+    "zh-CN": "发现新版本 v{0}；停止混音后可再次检查更新。",
+    "en": "Version {0} is available. Stop mixing, then check for updates again."
+  },
+  "本機畫面與歌詞 — {0}": {
+    "zh-CN": "本地画面与歌词 — {0}",
+    "en": "Local video and lyrics — {0}"
+  },
+  "{0} — 伴奏畫面與歌詞": {
+    "zh-CN": "{0} — 伴奏画面与歌词",
+    "en": "{0} — Accompaniment video and lyrics"
+  },
+  "網頁載入失敗：{0}。請確認網路後重新整理。": {
+    "zh-CN": "网页加载失败：{0}。请检查网络后刷新。",
+    "en": "Page failed to load: {0}. Check your connection and refresh."
+  },
+  "手機連線位址": {
+    "zh-CN": "手机连接地址",
+    "en": "Phone connection address"
+  },
+  "掃描 QR Code 或輸入網址": {
+    "zh-CN": "扫描二维码或输入网址",
+    "en": "Scan the QR code or enter the address"
+  },
+  "掃描 QR Code": {
+    "zh-CN": "扫描二维码",
+    "en": "Scan QR code"
+  },
+  "配對": {
+    "zh-CN": "配对",
+    "en": "Pair"
+  },
+  "連線中": {
+    "zh-CN": "正在连接",
+    "en": "Connecting"
+  },
+  "已連線": {
+    "zh-CN": "已连接",
+    "en": "Connected"
+  },
+  "已中斷連線": {
+    "zh-CN": "连接已断开",
+    "en": "Disconnected"
+  },
+  "連線已中斷，請重新連線。": {
+    "zh-CN": "连接已断开，请重新连接。",
+    "en": "Connection lost. Reconnect to continue."
+  },
+  "配對失敗，請確認配對碼後再試。": {
+    "zh-CN": "配对失败，请确认配对码后重试。",
+    "en": "Pairing failed. Check the code and try again."
+  },
+  "請先啟用手機遙控。": {
+    "zh-CN": "请先启用手机遥控。",
+    "en": "Enable phone remote first."
+  },
+  "複製網址": {
+    "zh-CN": "复制网址",
+    "en": "Copy address"
+  },
+  "網址已複製": {
+    "zh-CN": "网址已复制",
+    "en": "Address copied"
+  },
+  "僅限私人區域網路；不開放外網連線。": {
+    "zh-CN": "仅限专用局域网，不开放外网连接。",
+    "en": "Private local networks only. Internet connections are not supported."
+  },
+  "手機斷線不影響混音與錄音。": {
+    "zh-CN": "手机断开连接不会影响混音和录音。",
+    "en": "Disconnecting your phone does not interrupt mixing or recording."
+  },
+  "重新產生配對碼會撤銷目前所有配對。": {
+    "zh-CN": "重新生成配对码将撤销当前所有配对。",
+    "en": "Generating a new code revokes all current pairings."
+  },
+  "遙控已停用": {
+    "zh-CN": "遥控已停用",
+    "en": "Remote control disabled"
+  },
+  "遙控已啟用": {
+    "zh-CN": "遥控已启用",
+    "en": "Remote control enabled"
+  },
+  "目前沒有已配對裝置": {
+    "zh-CN": "当前没有已配对设备",
+    "en": "No paired devices"
+  },
+  "音量": {
+    "zh-CN": "音量",
+    "en": "Volume"
+  },
+  "總音量": {
+    "zh-CN": "总音量",
+    "en": "Master volume"
+  },
+  "升降 Key": {
+    "zh-CN": "升降调",
+    "en": "Pitch"
+  },
+  "回音": {
+    "zh-CN": "回声",
+    "en": "Echo"
+  },
+  "錄音": {
+    "zh-CN": "录音",
+    "en": "Recording"
+  },
+  "播放進度": {
+    "zh-CN": "播放进度",
+    "en": "Playback position"
+  },
+  "連線狀態": {
+    "zh-CN": "连接状态",
+    "en": "Connection status"
+  },
+  "不需重新啟動程式": {
+    "zh-CN": "无需重启程序",
+    "en": "No app restart required"
+  },
+  "若電腦沒有 WebView2 Runtime，請先從 Microsoft 官方網站安裝，再按重新嘗試。\n\n{0}": {
+    "zh-CN": "如果电脑未安装 WebView2 Runtime，请先从 Microsoft 官网安装，再点击重试。\n\n{0}",
+    "en": "If WebView2 Runtime is missing, install it from Microsoft's official website, then select Retry.\n\n{0}"
+  },
+  "程式狀態或設定無法安全讀取，請保留備份並聯絡作者。\n{0}": {
+    "zh-CN": "无法安全读取程序状态或设置，请保留备份并联系作者。\n{0}",
+    "en": "The app state or settings could not be read safely. Keep your backups and contact the author.\n{0}"
+  },
+  "更新未完成，備份與記錄保留於：{0}\n{1}": {
+    "zh-CN": "更新未完成，备份和记录保存在：{0}\n{1}",
+    "en": "The update did not finish. Backups and logs are saved in: {0}\n{1}"
+  },
+  "瀏覽器音訊擷取需要 Windows build 20348 以上，建議 Windows 11。": {
+    "zh-CN": "浏览器音频采集需要 Windows 内部版本 20348 或更高版本，建议使用 Windows 11。",
+    "en": "Browser audio capture requires Windows build 20348 or later. Windows 11 is recommended."
+  },
+  "擷取已啟動。": {
+    "zh-CN": "采集已启动。",
+    "en": "Capture has already started."
+  },
+  "Windows 未回應程式音訊擷取。請關閉後重開瀏覽器，再重試。": {
+    "zh-CN": "Windows 未响应应用音频采集。请关闭并重新打开浏览器，然后重试。",
+    "en": "Windows did not respond to app audio capture. Close and reopen your browser, then try again."
+  },
+  "Windows 未傳回音訊介面。": {
+    "zh-CN": "Windows 未返回音频接口。",
+    "en": "Windows did not return an audio interface."
+  },
+  "無法解碼此媒體的音訊。請確認檔案未損壞，並使用 Windows 支援的編碼（例如 MP3、WAV、M4A 或 AAC 音訊的 MP4）。": {
+    "zh-CN": "无法解码此媒体的音频。请确认文件未损坏，并使用 Windows 支持的编码格式，例如 MP3、WAV、M4A 或包含 AAC 音频的 MP4。",
+    "en": "Unable to decode this media's audio. Make sure the file is not damaged and uses a Windows-supported format, such as MP3, WAV, M4A, or MP4 with AAC audio."
+  },
+  "磁碟寫入跟不上錄音，兩軌已停止。已寫入的檔案可復原。": {
+    "zh-CN": "磁盘写入速度跟不上录音，双轨已停止。已写入的文件可以恢复。",
+    "en": "Disk writes cannot keep up with recording, so both tracks have stopped. The data already written can be recovered."
+  },
+  "WAV 已達容量上限，請開始新的錄音。": {
+    "zh-CN": "WAV 已达到容量上限，请开始新的录音。",
+    "en": "The WAV file has reached its size limit. Start a new recording."
+  },
+  "錄音未完整完成。保留兩軌供復原：": {
+    "zh-CN": "录音未完整完成，双轨文件已保留以供恢复：",
+    "en": "Recording did not finish completely. Both tracks were kept for recovery: "
+  },
+  "待復原 WAV 格式與錄音格式不符，原檔未變更。": {
+    "zh-CN": "待恢复 WAV 的格式与录音格式不匹配，原文件未被更改。",
+    "en": "The WAV format does not match the recording format. The original file was not changed."
+  },
+  "已復原 {0} 組；另有 {1} 組無法修復，原檔保留。": {
+    "zh-CN": "已恢复 {0} 组，另有 {1} 组无法修复，原文件已保留。",
+    "en": "Recovered {0} sets. Another {1} sets could not be repaired; their originals were kept."
+  },
+  "請先停止混音。": {
+    "zh-CN": "请先停止混音。",
+    "en": "Stop mixing first."
+  },
+  "耳機監聽與 Discord 輸出不可使用同一裝置。": {
+    "zh-CN": "耳机监听与 Discord 输出不能使用同一设备。",
+    "en": "Headphone monitoring and Discord output must use different devices."
+  },
+  "請先選擇歌曲。": {
+    "zh-CN": "请先选择歌曲。",
+    "en": "Select a song first."
+  },
+  "請先開始混音，並停止前一段錄音。": {
+    "zh-CN": "请先开始混音，并停止上一段录音。",
+    "en": "Start mixing and stop any previous recording first."
+  },
+  "配對碼已使用，請重新產生": {
+    "zh-CN": "配对码已使用，请重新生成",
+    "en": "Pairing code already used. Generate a new code."
+  },
+  "無法啟用手機遙控，請檢查私人網路與防火牆。": {
+    "zh-CN": "无法启用手机遥控，请检查专用网络与防火墙。",
+    "en": "Unable to enable phone remote. Check your private network and firewall."
+  },
+  "錄音未完整完成。保留兩軌供復原：{0}": {
+    "zh-CN": "录音未完整完成，双轨文件已保留以供恢复：{0}",
+    "en": "Recording did not finish completely. Both tracks were kept for recovery: {0}"
+  },
+  "手機遙控（已啟用）": {
+    "zh-CN": "手机遥控（已启用）",
+    "en": "Phone remote (enabled)"
+  },
+  "K 歌混音台 — 使用條款與免責聲明（第 3 版）\n作者：阿Q x Codex\n聯絡方式：Discord id:quebecliec": {
+    "zh-CN": "K 歌混音台 — 使用条款与免责声明（第 3 版）\n作者：阿Q x Codex\n联系方式：Discord id:quebecliec",
+    "en": "Karaoke Mixer — Terms of Use and Disclaimer (Version 3)\nAuthor: 阿Q x Codex\nContact: Discord id:quebecliec"
+  },
+  "K 歌混音台 — 使用條款與免責聲明（第 3 版）\n作者：阿Q x Codex\n聯絡方式：Discord id:quebecliec\n\n1. 著作權與平台規則\n本軟體提供播放、混音、升降調及錄音工具，不授予歌曲、影片、歌詞、表演或其他內容的使用權。使用者應取得必要授權，遵守所在地法令及 Discord、影音網站等平台規則。請勿利用本軟體侵害他人權利或規避網站的存取限制。\n\n2. 錄音與他人隱私\n錄音會儲存完整混音與獨立乾麥克風兩個 WAV 檔。乾軌代表本軟體加入回音之前的麥克風輸入；若裝置本身混入他人聲音或效果，乾軌也可能包含。錄音、公開直播或分享前，請依法告知相關人員並取得必要同意。麥克風靜音同時套用至兩軌。\n\n3. 本機檔案與相容性\n錄音只儲存在使用者選擇的本機資料夾，不會自動上傳。請保留原始媒體並自行備份重要錄音。電腦效能、音效裝置、網路、編解碼器、網站限制及儲存空間均可能影響使用；重要直播或錄音前請先測試。斷電、磁碟損壞等情形可能造成資料不完整，復原功能無法保證完整救回。\n\n4. 更新及第三方元件\n更新檢查可自行開啟或關閉；安裝前會詢問，混音或錄音期間不執行更新或強制重新啟動。更新保留個人設定、瀏覽器資料、媒體及錄音。VB-CABLE 等第三方元件由各自作者提供，適用各自授權與條款；本軟體與 Discord、YouTube 或其他平台無隸屬或背書關係。\n\n5. 自願使用統計\n同意本使用條款不代表同意傳送使用統計。統計需獨立勾選，預設關閉；尚未設定完整隱私告知與服務前不會開放啟用。可收集軟體版本、工作階段次數與時間、功能使用次數及分類錯誤碼。不收集音訊、錄音、媒體檔案、完整路徑、歌曲網址、搜尋文字、聊天內容或裝置識別碼。不提供個人追蹤或出售資料。撤回同意即停止收集與傳送並清除尚未送出的統計；已送出的匿名彙總無法識別或單獨刪除。\n\n6. 手動問題回報與功能建議\n此功能與使用統計獨立。只有你按下送出並同意後，才會傳送你填寫的類型、主旨、內容、選填聯絡方式與程式版本，用於處理及回覆這份回報。這些內容可能包含你主動提供的個人資訊，與匿名統計分開保存。營運者、處理地區、保存期限及隱私告知會在送出前顯示。請勿填寫密碼或不必要的他人資料；不會自動附加錄音、媒體檔案或原始記錄。請保留回報編號，如需更正或刪除可聯絡營運者。\n\n7. 區域網路手機遙控\n手機遙控預設關閉，由你在電腦上啟用並提供配對碼。此功能限同一區域網路，使用未加密 HTTP，請只在可信任的私人網路使用。手機只交換控制指令及必要的混音、播放與錄音狀態，不接收麥克風音訊、錄音、歌曲檔案或後台管理帳密。電腦端配對授權在停用遙控或關閉程式後失效；瀏覽器可能保存配對 Cookie，直到期限或你自行清除。可隨時撤銷所有配對。手機斷線不停止電腦混音及錄音，請在電腦確認最終狀態。\n\n8. 責任範圍\n軟體按現況提供，於法律允許範圍內不保證特定用途、不中斷或零錯誤。責任限制僅在適用法律允許範圍內有效，不排除依法不得免除的責任、故意或重大過失責任，以及使用者依法享有的強制性權利。\n\n如不同意，請關閉並停止使用本軟體。條款變更會重新提示。正式對外提供前，應依實際服務地區與營運方式確認條款及個資告知。": {
+    "zh-CN": "K 歌混音台 — 使用条款与免责声明（第 3 版）\n作者：阿Q x Codex\n联系方式：Discord id:quebecliec\n\n1. 著作权与平台规则\n本软件提供播放、混音、升降调和录音工具，不授予歌曲、视频、歌词、表演或其他内容的使用权。用户应取得必要授权，遵守所在地法律法规以及 Discord、影音网站等平台的规则。请勿使用本软件侵犯他人权利或绕过网站的访问限制。\n\n2. 录音与他人隐私\n录音会保存完整混音和独立干声麦克风两个 WAV 文件。干声轨是指本软件添加回声之前的麦克风输入；如果设备本身混入了他人的声音或音效，干声轨也可能包含这些内容。录音、公开直播或分享之前，请依法告知相关人员，并取得必要同意。麦克风静音同时应用于双轨。\n\n3. 本地文件与兼容性\n录音只保存在用户选择的本地文件夹中，不会自动上传。请保留原始媒体，并自行备份重要录音。电脑性能、音频设备、网络、编解码器、网站限制和存储空间都可能影响使用；重要直播或录音前请先测试。断电、磁盘损坏等情况可能造成数据不完整，恢复功能无法保证完全恢复。\n\n4. 更新与第三方组件\n可自行开启或关闭更新检查；安装前会询问，混音或录音期间不会执行更新或强制重启。更新将保留个人设置、浏览器数据、媒体和录音。VB-CABLE 等第三方组件由各自作者提供，适用其各自的许可和条款；本软件与 Discord、YouTube 或其他平台无隶属关系，也未获得其背书。\n\n5. 自愿使用统计\n同意本使用条款不代表同意发送使用统计。统计需要单独勾选，默认关闭；完整隐私说明和服务配置完成之前，不会开放启用。可收集软件版本、会话次数与时长、功能使用次数及分类错误码。不收集音频、录音、媒体文件、完整路径、歌曲网址、搜索文本、聊天内容或设备标识符。不进行个人跟踪，也不出售数据。撤回同意后，将停止收集和发送，并清除尚未发送的统计；已发送的匿名汇总无法按个人识别或单独删除。\n\n6. 手动问题反馈与功能建议\n此功能与使用统计相互独立。只有你同意并点击提交后，才会发送你填写的类型、主题、内容、选填联系方式和程序版本，用于处理和回复此反馈。这些内容可能包含你主动提供的个人信息，与匿名统计分开保存。提交前会显示运营者、处理地区、保存期限和隐私说明。请勿填写密码或不必要的他人信息；不会自动附加录音、媒体文件或原始日志。请保留反馈编号，需要更正或删除时可联系运营者。\n\n7. 局域网手机遥控\n手机遥控默认关闭，由你在电脑上启用并提供配对码。此功能仅限同一局域网，使用未加密的 HTTP，请仅在可信任的专用网络中使用。手机只交换控制指令以及必要的混音、播放和录音状态，不接收麦克风音频、录音、歌曲文件或后台管理账号密码。停用遥控或关闭程序后，电脑端的配对授权即失效；浏览器可能保留配对 Cookie，直到其过期或你自行清除。可随时撤销所有配对。手机断开连接不会停止电脑上的混音和录音，请在电脑上确认最终状态。\n\n8. 责任范围\n本软件按现状提供，在法律允许范围内，不保证适合特定用途、不间断或完全无错误。责任限制仅在适用法律允许范围内有效，不排除依法不得免除的责任、故意或重大过失责任，以及用户依法享有的强制性权利。\n\n如果不同意，请关闭并停止使用本软件。条款变更时将重新提示。正式对外提供前，应根据实际服务地区和运营方式确认条款及个人信息说明。",
+    "en": "Karaoke Mixer — Terms of Use and Disclaimer (Version 3)\nAuthor: 阿Q x Codex\nContact: Discord id:quebecliec\n\n1. Copyright and platform rules\nThis software provides playback, mixing, pitch shifting, and recording tools. It does not grant rights to use songs, videos, lyrics, performances, or any other content. You must obtain any required permissions and comply with local laws and the rules of Discord, media websites, and other platforms. Do not use this software to infringe others' rights or bypass website access restrictions.\n\n2. Recording and other people's privacy\nRecording saves two WAV files: the full mix and a separate dry microphone track. The dry track is the microphone input before this software adds echo. If the device itself mixes in other people's voices or effects, those may also be present in the dry track. Before recording, broadcasting publicly, or sharing, inform the people concerned and obtain any consent required by law. Muting the microphone affects both tracks.\n\n3. Local files and compatibility\nRecordings are saved only in the local folder you choose and are not uploaded automatically. Keep your original media and back up important recordings yourself. Computer performance, audio devices, networking, codecs, website restrictions, and available storage may affect operation. Test before important broadcasts or recordings. Power loss, disk damage, and similar events may leave data incomplete. Recovery cannot guarantee that all data will be restored.\n\n4. Updates and third-party components\nYou can turn update checks on or off. You will be asked before installation, and updates or forced restarts will not occur during mixing or recording. Updates preserve personal settings, browser data, media, and recordings. Third-party components such as VB-CABLE are provided by their respective authors and are subject to their own licenses and terms. This software is not affiliated with or endorsed by Discord, YouTube, or other platforms.\n\n5. Voluntary usage statistics\nAccepting these terms does not mean consenting to usage statistics. Statistics require separate consent and are off by default. They cannot be enabled until the full privacy notice and service are configured. Collected data may include the app version, session counts and durations, feature usage counts, and categorized error codes. Audio, recordings, media files, full paths, song URLs, search text, chat content, and device identifiers are not collected. Individuals are not tracked and data is not sold. Withdrawing consent stops collection and transmission and clears unsent statistics. Anonymous aggregates already sent cannot identify individuals or be deleted individually.\n\n6. Manual problem reports and feature requests\nThis feature is independent of usage statistics. Only after you consent and select Send will the type, subject, content, optional contact details, and app version be transmitted to handle and reply to your report. Your entries may contain personal information you choose to provide and are stored separately from anonymous statistics. The operator, processing region, retention period, and privacy notice are shown before submission. Do not include passwords or unnecessary information about others. Recordings, media files, and raw logs are not attached automatically. Keep your report ID and contact the operator if you need a correction or deletion.\n\n7. Local network phone remote\nPhone remote is off by default. You enable it on your computer and provide the pairing code. This feature works only on the same local network and uses unencrypted HTTP. Use it only on a trusted private network. The phone exchanges only control commands and the necessary mixing, playback, and recording status. It does not receive microphone audio, recordings, song files, or backend administrator credentials. Pairing authorization on the computer expires when you disable remote control or close the app. The browser may retain the pairing cookie until it expires or you clear it. You can revoke all pairings at any time. Disconnecting the phone does not stop mixing or recording on the computer. Check the final status on the computer.\n\n8. Scope of liability\nThis software is provided as is. To the extent permitted by law, no guarantee is made of fitness for a particular purpose, uninterrupted operation, or error-free operation. Limitations of liability apply only where permitted by applicable law. They do not exclude liability that cannot legally be excluded, liability for intentional misconduct or gross negligence, or mandatory rights you have under the law.\n\nIf you do not agree, close the software and stop using it. Changes to the terms will be presented again. Before offering the software publicly, the terms and personal data notice should be reviewed for the actual service regions and operating practices."
+  },
+  "7. 區域網路手機遙控\n手機遙控預設關閉，由你在電腦上啟用並提供配對碼。此功能限同一區域網路，使用未加密 HTTP，請只在可信任的私人網路使用。手機只交換控制指令及必要的混音、播放與錄音狀態，不接收麥克風音訊、錄音、歌曲檔案或後台管理帳密。電腦端配對授權在停用遙控或關閉程式後失效；瀏覽器可能保存配對 Cookie，直到期限或你自行清除。可隨時撤銷所有配對。手機斷線不停止電腦混音及錄音，請在電腦確認最終狀態。": {
+    "zh-CN": "7. 局域网手机遥控\n手机遥控默认关闭，由你在电脑上启用并提供配对码。此功能仅限同一局域网，使用未加密的 HTTP，请仅在可信任的专用网络中使用。手机只交换控制指令以及必要的混音、播放和录音状态，不接收麦克风音频、录音、歌曲文件或后台管理账号密码。停用遥控或关闭程序后，电脑端的配对授权即失效；浏览器可能保留配对 Cookie，直到其过期或你自行清除。可随时撤销所有配对。手机断开连接不会停止电脑上的混音和录音，请在电脑上确认最终状态。",
+    "en": "7. Local network phone remote\nPhone remote is off by default. You enable it on your computer and provide the pairing code. This feature works only on the same local network and uses unencrypted HTTP. Use it only on a trusted private network. The phone exchanges only control commands and the necessary mixing, playback, and recording status. It does not receive microphone audio, recordings, song files, or backend administrator credentials. Pairing authorization on the computer expires when you disable remote control or close the app. The browser may retain the pairing cookie until it expires or you clear it. You can revoke all pairings at any time. Disconnecting the phone does not stop mixing or recording on the computer. Check the final status on the computer."
+  },
+  "8. 責任範圍\n軟體按現況提供，於法律允許範圍內不保證特定用途、不中斷或零錯誤。責任限制僅在適用法律允許範圍內有效，不排除依法不得免除的責任、故意或重大過失責任，以及使用者依法享有的強制性權利。": {
+    "zh-CN": "8. 责任范围\n本软件按现状提供，在法律允许范围内，不保证适合特定用途、不间断或完全无错误。责任限制仅在适用法律允许范围内有效，不排除依法不得免除的责任、故意或重大过失责任，以及用户依法享有的强制性权利。",
+    "en": "8. Scope of liability\nThis software is provided as is. To the extent permitted by law, no guarantee is made of fitness for a particular purpose, uninterrupted operation, or error-free operation. Limitations of liability apply only where permitted by applicable law. They do not exclude liability that cannot legally be excluded, liability for intentional misconduct or gross negligence, or mandatory rights you have under the law."
+  },
+  "伴奏輸出（聽眾）": {
+    "zh-CN": "伴奏输出（听众）",
+    "en": "Music output (audience)"
+  },
+  "伴奏監聽（自己）": {
+    "zh-CN": "伴奏监听（自己）",
+    "en": "Music monitor (me)"
+  },
+  "伴奏輸出靜音": {
+    "zh-CN": "伴奏输出静音",
+    "en": "Mute music output"
+  },
+  "混音輸出（聽眾）": {
+    "zh-CN": "混音输出（听众）",
+    "en": "Mix output (audience)"
+  },
+  "可直接輸入百分比，支援 0.1%。": {
+    "zh-CN": "可直接输入百分比，支持 0.1%。",
+    "en": "Enter a percentage directly, including 0.1% steps."
+  },
+  "只調整自己的伴奏，不影響聽眾或錄音；0% 為自己靜音。": {
+    "zh-CN": "只调整自己的伴奏，不影响听众或录音；0% 为自己静音。",
+    "en": "Changes only your music monitor, not the audience or recording. Set 0% to silence it for yourself."
+  },
+  "未選擇耳機，個人伴奏監聽未啟用。": {
+    "zh-CN": "未选择耳机，个人伴奏监听未启用。",
+    "en": "No headphones selected. Personal music monitoring is off."
+  },
+  "此模式由瀏覽器直接出聲。請改用內建相容模式或本機歌曲，才能分開調整自己與聽眾音量。": {
+    "zh-CN": "此模式由浏览器直接出声。请改用内置兼容模式或本地歌曲，才能分开调整自己与听众音量。",
+    "en": "This mode plays directly from the browser. Use the built-in compatibility mode or local media for separate personal and audience volumes."
+  },
+  "獨立伴奏監聽／升降 Key 相容模式（需耳機；限可擷取的播放器）": {
+    "zh-CN": "独立伴奏监听／升降 Key 兼容模式（需耳机；限可捕获的播放器）",
+    "en": "Separate music monitor / key compatibility mode (headphones required; supported players only)"
+  },
+  "獨立伴奏監聽／升降 Key 模式需選擇耳機。若不使用，請取消相容模式。": {
+    "zh-CN": "独立伴奏监听／升降 Key 模式需选择耳机。若不使用，请取消兼容模式。",
+    "en": "Select headphones for separate music monitoring / key mode, or turn off compatibility mode."
+  },
+  "獨立伴奏監聽模式：請播放影片，再分別調整聽眾輸出與自己的監聽。部分跨來源、受保護或 iframe 播放器無法擷取。": {
+    "zh-CN": "独立伴奏监听模式：请播放视频，再分别调整听众输出与自己的监听。部分跨源、受保护或 iframe 播放器无法捕获。",
+    "en": "Separate music monitor: play the video, then adjust audience output and your own monitor separately. Some cross-origin, protected or iframe players cannot be captured."
+  },
+  "此播放器無法啟用獨立監聽／升降 Key。請改用本機歌曲；或關閉相容模式，改由瀏覽器直接出聲。": {
+    "zh-CN": "此播放器无法启用独立监听／升降 Key。请改用本地歌曲；或关闭兼容模式，改由浏览器直接出声。",
+    "en": "This player cannot use separate monitoring / key mode. Use local media, or turn off compatibility mode for direct browser playback."
+  },
+  "尚未取得網頁伴奏。請點選影片播放；若仍無聲，請改用本機媒體，或停止後歸零 Key 並取消相容模式（瀏覽器直出無法分開調整監聽）。": {
+    "zh-CN": "尚未获取网页伴奏。请点击视频播放；若仍无声，请改用本地媒体，或停止后归零 Key 并取消兼容模式（浏览器直出无法分开调整监听）。",
+    "en": "No webpage audio received. Start the video. If still silent, use local media, or stop, reset Key and turn off compatibility mode. Direct browser playback has no separate monitor volume."
+  },
+  "獨立伴奏監聽已啟用；請在混音台分別調整聽眾與自己的伴奏音量。": {
+    "zh-CN": "独立伴奏监听已启用；请在混音台分别调整听众与自己的伴奏音量。",
+    "en": "Separate music monitoring is enabled. Adjust audience and personal music volumes in the mixer."
+  },
+  "1. 安裝 VB-CABLE 後依官方說明重新啟動電腦，再開啟本程式。\n2. Discord 輸入選 CABLE Output，輸出選你的耳機。\n3. 關閉 Discord 的噪音抑制、回音消除及自動增益，避免伴奏被壓掉。\n4. 使用語音活動；關閉自動靈敏度，將門檻調低，並先試聽。\n5. 直播畫面時，關閉該直播來源的聲音分享，避免伴奏播出兩次。\n6. 本機與內建相容模式可分開調整自己／聽眾的伴奏；外部瀏覽器仍由原播放器出聲。\n7. 軟體人聲監聽會有延遲；有音效卡直接監聽時，優先使用音效卡。": {
+    "zh-CN": "1. 安装 VB-CABLE 后，按官方说明重启电脑，再打开本程序。\n2. Discord 输入选择 CABLE Output，输出选择你的耳机。\n3. 关闭 Discord 的噪声抑制、回声消除和自动增益，避免伴奏被抑制。\n4. 使用语音活动模式；关闭自动灵敏度，调低门限，并先试听。\n5. 直播画面时，关闭该直播来源的音频分享，避免伴奏播放两次。\n6. 本地与内置兼容模式可分开调整自己／听众的伴奏；外部浏览器仍由原播放器出声。\n7. 软件人声监听存在延迟；如果声卡支持直接监听，请优先使用声卡。",
+    "en": "1. After installing VB-CABLE, restart your computer as instructed by its installer, then open this app.\n2. In Discord, select CABLE Output as the input and your headphones as the output.\n3. Turn off Discord noise suppression, echo cancellation, and automatic gain control so they do not suppress the accompaniment.\n4. Use Voice Activity, turn off automatic sensitivity, lower the threshold, and test first.\n5. When sharing video, turn off audio sharing for that stream source to avoid playing the accompaniment twice.\n6. Local media and built-in compatibility mode have separate personal and audience music levels. External browsers play directly.\n7. Software voice monitoring adds latency. If your audio interface supports direct monitoring, use that instead."
+  },
+  "±12 半音；速度不變，人聲不變。外部瀏覽器僅支援原調。內建相容模式可獨立監聽與升降 Key，預設啟用；部分跨來源或受保護播放器不支援。": {
+    "zh-CN": "±12 半音；速度不变，人声不变。外部浏览器仅支持原调。内置兼容模式可独立监听与升降 Key，默认启用；部分跨源或受保护播放器不支持。",
+    "en": "±12 semitones; speed and vocals stay unchanged. External browsers keep the original key. Built-in compatibility mode enables separate monitoring and key changes by default. Some cross-origin or protected players are unsupported."
+  },
+  "靜音": {
+    "zh-CN": "静音",
+    "en": "Muted"
+  },
+  "直接輸入 dB；0 dB 是原音量，負值更小聲，最低格為靜音。": {
+    "zh-CN": "直接输入 dB；0 dB 是原音量，负值更小声，最低格为静音。",
+    "en": "Enter dB directly. 0 dB is the original level, negative is quieter, and the bottom is muted."
+  },
+  "0 dB 為原音量；負值會更小聲，最低格為靜音。": {
+    "zh-CN": "0 dB 为原音量；负值会更小声，最低格为静音。",
+    "en": "0 dB is the original level. Negative is quieter; the bottom is muted."
+  },
+  "只調整自己的伴奏，不影響聽眾或錄音；最低格為自己靜音。": {
+    "zh-CN": "只调整自己的伴奏，不影响听众或录音；最低格为自己静音。",
+    "en": "Changes only your music monitor, not the audience or recording. The bottom silences it for yourself."
+  },
+  "網頁音訊模組載入失敗（PCM-MODULE）。請停止混音後重試，並提供網站網址以便檢查。": {
+    "zh-CN": "网页音频模块加载失败（PCM-MODULE）。请停止混音后重试，并提供网站网址以便检查。",
+    "en": "The web audio module failed to load (PCM-MODULE). Stop mixing and try again; provide the website URL for investigation."
+  },
+  "目前瀏覽器無法使用音訊處理模組（PCM-WORKLET）。請更新 WebView2 Runtime 後重試。": {
+    "zh-CN": "当前浏览器无法使用音频处理模块（PCM-WORKLET）。请更新 WebView2 Runtime 后重试。",
+    "en": "The browser audio processor is unavailable (PCM-WORKLET). Update WebView2 Runtime and try again."
+  },
+  "目前音訊裝置無法提供 48 kHz 網頁擷取（PCM-RATE）。請改用其他裝置或本機歌曲。": {
+    "zh-CN": "当前音频设备无法提供 48 kHz 网页采集（PCM-RATE）。请改用其他设备或本地歌曲。",
+    "en": "The audio device cannot provide 48 kHz web capture (PCM-RATE). Use another device or a local song."
+  },
+  "網頁音訊處理中斷（PCM-PROCESSOR）。請停止混音後重試。": {
+    "zh-CN": "网页音频处理中断（PCM-PROCESSOR）。请停止混音后重试。",
+    "en": "Web audio processing stopped (PCM-PROCESSOR). Stop mixing and try again."
+  },
+  "網頁音訊資料處理不及（PCM-BUSY）。請停止混音後重試。": {
+    "zh-CN": "网页音频数据处理不及（PCM-BUSY）。请停止混音后重试。",
+    "en": "Web audio processing could not keep up (PCM-BUSY). Stop mixing and try again."
+  },
+  "此網頁無法提供音訊擷取（PCM-CAPTURE）。請確認影片已播放；部分受保護或嵌入播放器無法使用相容模式。": {
+    "zh-CN": "此网页无法提供音频采集（PCM-CAPTURE）。请确认视频已播放；部分受保护或嵌入播放器无法使用兼容模式。",
+    "en": "This page cannot provide audio capture (PCM-CAPTURE). Make sure the video is playing; some protected or embedded players do not support compatibility mode."
+  },
+  "更新頻道": {
+    "zh-CN": "更新频道",
+    "en": "Update channel"
+  },
+  "選擇要接收的更新版本": {
+    "zh-CN": "选择要接收的更新版本",
+    "en": "Choose which updates to receive"
+  },
+  "正式版（建議）": {
+    "zh-CN": "正式版（推荐）",
+    "en": "Stable (recommended)"
+  },
+  "測試版": {
+    "zh-CN": "测试版",
+    "en": "Preview"
+  },
+  "只接收正式發布的更新。": {
+    "zh-CN": "仅接收正式发布的更新。",
+    "en": "Receive stable releases only."
+  },
+  "接收較新的測試版與正式版。測試版可能仍有問題；切回正式版不會自動降版。": {
+    "zh-CN": "接收较新的测试版与正式版。测试版可能仍有问题；切回正式版不会自动降级。",
+    "en": "Receive newer previews and stable releases. Previews may have issues; switching to stable does not downgrade the app."
+  },
+  "每次安裝前仍會詢問，混音或錄音時不會更新。": {
+    "zh-CN": "每次安装前仍会询问，混音或录音时不会更新。",
+    "en": "Installation still requires confirmation. Updates do not run while mixing or recording."
+  },
+  "套用並檢查更新": {
+    "zh-CN": "应用并检查更新",
+    "en": "Apply and check updates"
+  },
+  "更新版本清單無效。": {
+    "zh-CN": "更新版本列表无效。",
+    "en": "The update release list is invalid."
+  },
+  "更新版本清單過多，請稍後重試。": {
+    "zh-CN": "更新版本列表过大，请稍后重试。",
+    "en": "The release list is too large. Please try again later."
+  },
+  "更新版本無效。": {
+    "zh-CN": "更新版本无效。",
+    "en": "The update version is invalid."
+  },
+  "更新套件清單重複。": {
+    "zh-CN": "更新软件包列表重复。",
+    "en": "The update contains duplicate package entries."
+  },
+  "更新回應過大。": {
+    "zh-CN": "更新响应过大。",
+    "en": "The update response is too large."
+  },
+  "回報對話（{0} 則未讀）": {
+    "zh-CN": "反馈对话（{0} 条未读）",
+    "en": "Support messages ({0} unread)"
+  },
+  "服務狀態暫時無法確認；混音仍可使用，回報可稍後重試。": {
+    "zh-CN": "暂时无法确认服务状态；混音仍可使用，反馈可稍后重试。",
+    "en": "Service status is temporarily unavailable. Mixing remains available; try support again later."
+  },
+  "使用授權": {
+    "zh-CN": "使用授权",
+    "en": "Usage authorization"
+  },
+  "此裝置目前缺少使用授權，請聯絡作者。\n{0} 秒後關閉程式。": {
+    "zh-CN": "此设备目前缺少使用授权，请联系作者。\n程序将在 {0} 秒后关闭。",
+    "en": "This installation is not currently authorized for use. Please contact the author.\nThe app will close in {0} seconds."
+  },
+  "錄音已完成保存；個人設定與檔案會保留。": {
+    "zh-CN": "录音已保存；个人设置与文件会保留。",
+    "en": "Recording has been saved. Your settings and files will be kept."
+  },
+  "錄音保存未完成；原檔與復原資料已保留，請聯絡作者。": {
+    "zh-CN": "录音保存未完成；原文件与恢复数据已保留，请联系作者。",
+    "en": "Recording could not be fully saved. Original files and recovery data have been kept; please contact the author."
+  },
+  "K 歌混音台 — 使用條款與免責聲明（第 4 版）\n作者：阿Q x Codex\n聯絡方式：Discord id:quebecliec": {
+    "zh-CN": "K 歌混音台 — 使用条款与免责声明（第 4 版）\n作者：阿Q x Codex\n联系方式：Discord id:quebecliec",
+    "en": "Karaoke Mixer — Terms of Use and Disclaimer (Version 4)\nAuthor: 阿Q x Codex\nContact: Discord id:quebecliec"
+  },
+  "6. 手動問題回報與功能建議\n此功能與使用統計獨立。只有你同意並送出後，才會傳送填寫的回報、對話文字、選填聯絡方式、程式版本及明確選取的附件。音檔與截圖不會自動上傳，送出前請確認內容與相關人員同意，勿包含密碼或不必要的他人資料。回報會連結本機程式 UUID，並以獨立憑證驗證查看與回覆權限；UUID 本身不是登入密碼。程式可讀取自己的歷史回報與管理員回覆。回報與附件依告知期限保存，與匿名統計分開；如需更正或刪除請提供回報編號聯絡營運者。本機識別與對話憑證請勿分享，遺失後可能無法重新存取原對話。": {
+    "zh-CN": "6. 手动问题反馈与功能建议\n此功能与使用统计相互独立。只有你同意并提交后，才会发送填写的反馈、对话文字、选填联系方式、程序版本及明确选取的附件。音频与截图不会自动上传，提交前请确认内容与相关人员的同意，不要包含密码或不必要的他人资料。反馈会关联本地程序 UUID，并以独立凭证验证查看与回复权限；UUID 本身不是登录密码。程序可读取自己的历史反馈与管理员回复。反馈与附件按告知期限保存，与匿名统计分开；如需更正或删除，请提供反馈编号联系运营者。请勿分享本地标识与对话凭证，遗失后可能无法重新访问原对话。",
+    "en": "6. Manual problem reports and feature requests\nThis feature is independent of usage statistics. Only after you consent and send a report will the report, conversation text, optional contact details, app version, and attachments you explicitly select be transmitted. Audio and screenshots are not uploaded automatically. Check the content and obtain any necessary consent before sending; do not include passwords or unnecessary information about others. Reports are linked to a locally stored installation UUID, with a separate credential controlling access and replies. The UUID is not a login password. The app can retrieve your own report history and administrator replies. Reports and attachments are kept for the disclosed period, separately from anonymous statistics. Contact the operator with the report ID for corrections or deletion. Do not share your local identity or conversation credential; losing them may prevent access to earlier conversations."
+  },
+  "9. 服務識別與濫用處理\n接受本條款後，程式啟動與使用期間會透過 HTTPS 向營運者確認服務狀態，傳送隨機產生並保存在本機的程式 UUID 與版本；伺服器會記錄來源 IP 與最近連線時間，用於回報權限及防止濫用。這與可撤回的自願匿名統計分開，不建立硬體指紋。未封鎖識別資料於無活動且無保存中的回報後最多保留 365 天；生效中的封鎖紀錄保留至管理員解除。管理員可封鎖 UUID 或 IP；IP 可能由多人共用，若認為有誤請聯絡作者。明確收到封鎖結果時，程式會顯示缺少使用授權並倒數關閉，先完成錄音保存，不刪除本機資料。無法連線不等於被封鎖，離線時無法即時確認新封鎖。": {
+    "zh-CN": "9. 服务识别与滥用处理\n接受本条款后，程序在启动及使用期间会通过 HTTPS 向运营者确认服务状态，发送随机生成并保存在本地的程序 UUID 和版本；服务器会记录来源 IP 与最近连接时间，用于反馈权限及防止滥用。这与可撤回的自愿匿名统计分开，不建立硬件指纹。未封禁的识别资料在无活动且无保留中的反馈后最多保存 365 天；生效中的封禁记录保留至管理员解除。管理员可封禁 UUID 或 IP；IP 可能由多人共用，若认为有误请联系作者。明确收到封禁结果时，程序会显示缺少使用授权并倒数关闭，先完成录音保存，不删除本地资料。无法连接不等于被封禁，离线时无法即时确认新的封禁。",
+    "en": "9. Service identification and abuse prevention\nAfter you accept these terms, the app checks service status with the operator over HTTPS at startup and during use, sending a randomly generated installation UUID stored locally and the app version. The server records the source IP address and most recent connection time to authorize support access and prevent abuse. This is separate from optional anonymous statistics, whose consent can be withdrawn, and does not create a hardware fingerprint. Unblocked identity records are retained for no more than 365 days after inactivity and when no retained reports remain. Active block records remain until an administrator removes the block. Administrators may block a UUID or IP address. IP addresses can be shared by multiple people; contact the author if you believe a block is mistaken. On receiving an explicit blocked status, the app displays a missing authorization notice and closes after a countdown, first saving the recording and keeping local data. Connection failure does not mean you are blocked; new blocks cannot be checked immediately while offline."
+  },
+  "營運者：{0}\n聯絡：{1}\n後台處理與儲存地區：{2}\n\n自願使用統計\n用於改善軟體功能與相容性。預設關閉，須另外勾選同意。收集版本、UTC 日期、工作階段次數與分鐘、功能使用次數及分類錯誤次數；不收集音訊、錄音、媒體檔案、歌名、網址、路徑、搜尋、聊天或裝置識別碼。統計保存 {3} 天，期限清理每小時執行。\n\n手動問題與建議\n只有同意並送出後，才傳送回報、對話文字、選填聯絡方式、版本及明確選取的音檔或截圖；不會自動上傳錄音。回報與附件連結程式 UUID，以獨立憑證限制查看及回覆權限，與匿名統計分開保存，於最後活動後保存 {4} 天。程式可讀取自己的歷史對話與管理員回覆。請勿提供密碼或不必要的他人資料；送出音檔及截圖前請確認必要同意。\n\n存取與撤回\n資料由上述營運者接收，只供管理員登入查看，不出售資料。可隨時在程式內關閉使用統計；停止後清除尚未送出的佇列。統計沒有個人識別，已送出的彙總無法按個人辨識刪除。手動回報如需更正或刪除，請提供回報編號與營運者聯絡。服務設定變更時，使用統計須重新取得同意。\n\n連線與主機記錄\n傳輸使用 HTTPS。接受使用條款後，程式啟動與使用期間會傳送隨機程式 UUID、版本並確認服務狀態；伺服器記錄來源 IP 與最近連線時間，以驗證回報權限及防止濫用，不建立硬體指紋，也不將 UUID 或 IP 加入自願匿名統計。無活動且無保存中的回報後，未封鎖識別資料最多保存 365 天；生效中的封鎖紀錄保留至管理員解除。明確被封鎖時會先完成錄音保存，再倒數關閉；連線失敗不等於被封鎖。NAS、網路代理與主機其他記錄由營運者依實際環境設定及揭露。": {
+    "zh-CN": "运营者：{0}\n联系方式：{1}\n后台处理与存储地区：{2}\n\n自愿使用统计\n用于改善软件功能和兼容性。默认关闭，必须另外勾选同意。收集版本、UTC 日期、会话次数与分钟数、功能使用次数及分类错误次数；不收集音频、录音、媒体文件、歌名、网址、路径、搜索、聊天或设备标识符。统计保存 {3} 天，每小时执行一次到期清理。\n\n手动问题与建议\n只有同意并提交后，才会发送反馈、对话文字、选填联系方式、版本及明确选取的音频或截图；不会自动上传录音。反馈与附件关联程序 UUID，以独立凭证限制查看与回复权限，与匿名统计分开保存，在最后活动后保存 {4} 天。程序可读取自己的历史对话与管理员回复。请勿提供密码或不必要的他人资料；提交音频及截图前请确认必要同意。\n\n访问与撤回\n数据由上述运营者接收，仅供管理员登录查看，不出售数据。可随时在程序内关闭使用统计；关闭后会清除尚未发送的队列。统计不包含个人标识，已发送的汇总无法按个人识别并删除。如需更正或删除手动反馈，请提供反馈编号并联系运营者。服务配置变更时，使用统计需要重新取得同意。\n\n连接与主机日志\n使用 HTTPS 传输。接受使用条款后，程序在启动和使用期间会发送随机生成的程序 UUID 与版本并确认服务状态；服务器记录来源 IP 与最近连接时间，用于验证反馈权限及防止滥用，不建立硬件指纹，也不将 UUID 或 IP 加入自愿匿名统计。无活动且无保存中的反馈后，未封锁身份数据最多保存 365 天；生效中的封锁记录保留至管理员解除。明确被封锁时会先完成录音保存，再倒计时关闭；连接失败不等于被封锁。NAS、网络代理与主机其他日志，由运营者根据实际环境配置并披露。",
+    "en": "Operator: {0}\nContact: {1}\nProcessing and storage region: {2}\n\nVoluntary usage statistics\nUsed to improve app features and compatibility. Off by default and subject to separate consent. Collected data includes the version, UTC date, session counts and minutes, feature usage counts, and categorized error counts. Audio, recordings, media files, song titles, URLs, paths, searches, chats, and device identifiers are not collected. Statistics are kept for {3} days. Expired records are cleaned up hourly.\n\nManual problems and suggestions\nOnly after you consent and send a report will the report, conversation text, optional contact details, version, and audio or screenshots you explicitly select be transmitted. Recordings are not uploaded automatically. Reports and attachments are linked to the installation UUID, with a separate credential restricting access and replies. They are stored separately from anonymous statistics for {4} days after the last activity. The app can retrieve your own conversation history and administrator replies. Do not provide passwords or unnecessary information about others; obtain any necessary consent before sending audio or screenshots.\n\nAccess and withdrawal\nThe operator above receives the data. Only signed-in administrators can view it; data is not sold. You can turn off usage statistics in the app at any time. This clears the unsent queue. Statistics contain no personal identifiers, so aggregates already sent cannot be identified and deleted by individual. To correct or delete a manual report, contact the operator with your report ID. Changes to service configuration require renewed consent to usage statistics.\n\nConnection and host logs\nData is transmitted over HTTPS. After you accept the terms, the app sends a random installation UUID and version and checks service status at startup and during use. The server records the source IP address and latest connection time to authorize support access and prevent abuse. It does not create a hardware fingerprint or add the UUID or IP address to optional anonymous statistics. Unblocked identity records are retained for no more than 365 days after inactivity and when no retained reports remain. Active block records remain until an administrator removes the block. An explicit blocked status causes the app to save the recording before a shutdown countdown; connection failure does not mean you are blocked. The operator configures and discloses other NAS, network proxy, and host logs according to the actual environment."
+  },
+  "手動問題與建議\n只有同意並送出後，才傳送回報、對話文字、選填聯絡方式、版本及明確選取的音檔或截圖；不會自動上傳錄音。回報與附件連結程式 UUID，以獨立憑證限制查看及回覆權限，與匿名統計分開保存，於最後活動後保存 {4} 天。程式可讀取自己的歷史對話與管理員回覆。請勿提供密碼或不必要的他人資料；送出音檔及截圖前請確認必要同意。": {
+    "zh-CN": "手动问题与建议\n只有同意并提交后，才会发送反馈、对话文字、选填联系方式、版本及明确选取的音频或截图；不会自动上传录音。反馈与附件关联程序 UUID，以独立凭证限制查看与回复权限，与匿名统计分开保存，在最后活动后保存 {4} 天。程序可读取自己的历史对话与管理员回复。请勿提供密码或不必要的他人资料；提交音频及截图前请确认必要同意。",
+    "en": "Manual problems and suggestions\nOnly after you consent and send a report will the report, conversation text, optional contact details, version, and audio or screenshots you explicitly select be transmitted. Recordings are not uploaded automatically. Reports and attachments are linked to the installation UUID, with a separate credential restricting access and replies. They are stored separately from anonymous statistics for {4} days after the last activity. The app can retrieve your own conversation history and administrator replies. Do not provide passwords or unnecessary information about others; obtain any necessary consent before sending audio or screenshots."
+  },
+  "連線與主機記錄\n傳輸使用 HTTPS。接受使用條款後，程式啟動與使用期間會傳送隨機程式 UUID、版本並確認服務狀態；伺服器記錄來源 IP 與最近連線時間，以驗證回報權限及防止濫用，不建立硬體指紋，也不將 UUID 或 IP 加入自願匿名統計。無活動且無保存中的回報後，未封鎖識別資料最多保存 365 天；生效中的封鎖紀錄保留至管理員解除。明確被封鎖時會先完成錄音保存，再倒數關閉；連線失敗不等於被封鎖。NAS、網路代理與主機其他記錄由營運者依實際環境設定及揭露。": {
+    "zh-CN": "连接与主机记录\n使用 HTTPS 传输。接受使用条款后，程序在启动和使用期间会发送随机生成的程序 UUID 与版本并确认服务状态；服务器记录来源 IP 与最近连接时间，用于验证反馈权限及防止滥用，不建立硬件指纹，也不将 UUID 或 IP 加入自愿匿名统计。无活动且无保存中的反馈后，未封锁身份数据最多保存 365 天；生效中的封锁记录保留至管理员解除。明确被封锁时会先完成录音保存，再倒计时关闭；连接失败不等于被封锁。NAS、网络代理与主机其他日志，由运营者根据实际环境配置并披露。",
+    "en": "Connection and host logs\nData is transmitted over HTTPS. After you accept the terms, the app sends a random installation UUID and version and checks service status at startup and during use. The server records the source IP address and latest connection time to authorize support access and prevent abuse. It does not create a hardware fingerprint or add the UUID or IP address to optional anonymous statistics. Unblocked identity records are retained for no more than 365 days after inactivity and when no retained reports remain. Active block records remain until an administrator removes the block. An explicit blocked status causes the app to save the recording before a shutdown countdown; connection failure does not mean you are blocked. The operator configures and discloses other NAS, network proxy, and host logs according to the actual environment."
+  },
+  "客戶端身分無法使用，請保留原始設定並聯絡作者。": {
+    "zh-CN": "客户端身份无法使用，请保留原始设置并联系作者。",
+    "en": "The client identity is unavailable. Keep your original settings and contact the author."
+  },
+  "此客戶端目前無法使用回報服務。": {
+    "zh-CN": "此客户端目前无法使用反馈服务。",
+    "en": "The feedback service is currently unavailable for this client."
+  },
+  "回報服務尚未設定。": {
+    "zh-CN": "反馈服务尚未配置。",
+    "en": "The feedback service is not configured."
+  },
+  "請輸入回覆內容（最多 4000 字）。": {
+    "zh-CN": "请输入回复内容（最多 4000 字）。",
+    "en": "Enter your reply (up to 4000 characters)."
+  },
+  "附件僅支援 WAV、MP3、FLAC、OGG、M4A、AAC 音訊及 PNG、JPG、GIF、WebP 圖片。": {
+    "zh-CN": "附件仅支持 WAV、MP3、FLAC、OGG、M4A、AAC 音频和 PNG、JPG、GIF、WebP 图片。",
+    "en": "Attachments support WAV, MP3, FLAC, OGG, M4A, and AAC audio, and PNG, JPG, GIF, and WebP images."
+  },
+  "附件過大或為空檔案：音訊上限 100 MiB，圖片上限 10 MiB。": {
+    "zh-CN": "附件过大或为空文件：音频上限 100 MiB，图片上限 10 MiB。",
+    "en": "The attachment is empty or too large. Audio is limited to 100 MiB; images to 10 MiB."
+  },
+  "附件格式與副檔名不符，請選擇有效的音訊或圖片。": {
+    "zh-CN": "附件格式与扩展名不匹配，请选择有效的音频或图片。",
+    "en": "The file format does not match its extension. Choose a valid audio file or image."
+  },
+  "附件選取後已變更，請重新選擇並確認同意。": {
+    "zh-CN": "附件在选取后已更改，请重新选择并确认同意。",
+    "en": "The attachment changed after selection. Select it again and confirm your consent."
+  },
+  "附件下載大小不符，未保存檔案。": {
+    "zh-CN": "附件下载大小不匹配，未保存文件。",
+    "en": "The downloaded attachment size does not match. No file was saved."
+  },
+  "回報識別碼無效。": {
+    "zh-CN": "反馈编号无效。",
+    "en": "Invalid report ID."
+  },
+  "回報資料無法確認，請保留內容與編號後重試。": {
+    "zh-CN": "无法确认反馈数据，请保留内容与编号后重试。",
+    "en": "The report data could not be verified. Keep your content and ID and try again."
+  },
+  "回報服務暫時無法使用，請保留內容與編號後重試。": {
+    "zh-CN": "反馈服务暂时无法使用，请保留内容与编号后重试。",
+    "en": "The feedback service is temporarily unavailable. Keep your content and ID and try again."
+  },
+  "本機回報草稿無法讀取，原檔與備份已保留。": {
+    "zh-CN": "无法读取本地反馈草稿，原文件和备份已保留。",
+    "en": "The local report draft could not be read. The original and backup have been kept."
+  },
+  "回報草稿檔案過大。": {
+    "zh-CN": "反馈草稿文件过大。",
+    "en": "The report draft file is too large."
+  },
+  "重新整理對話": {
+    "zh-CN": "刷新对话",
+    "en": "Refresh conversations"
+  },
+  "送出回覆": {
+    "zh-CN": "发送回复",
+    "en": "Send reply"
+  },
+  "選擇附件": {
+    "zh-CN": "选择附件",
+    "en": "Choose attachments"
+  },
+  "上傳選取的附件": {
+    "zh-CN": "上传选中的附件",
+    "en": "Upload selected attachments"
+  },
+  "清除附件選取": {
+    "zh-CN": "清除附件选择",
+    "en": "Clear selected attachments"
+  },
+  "我同意傳送這份回覆的文字": {
+    "zh-CN": "我同意发送此回复的文字",
+    "en": "I consent to sending the text of this reply"
+  },
+  "我確認有權分享選取的檔案，並同意上傳這些附件": {
+    "zh-CN": "我确认有权分享选中的文件，并同意上传这些附件",
+    "en": "I confirm I have permission to share the selected files and consent to uploading them"
+  },
+  "本機回報草稿或身分無法讀取，原始資料已保留；請聯絡作者。": {
+    "zh-CN": "无法读取本地反馈草稿或身份，原始数据已保留，请联系作者。",
+    "en": "The local report draft or identity could not be read. Your original data has been kept. Contact the author."
+  },
+  "回報草稿保存在這部電腦；文字與附件都需要你按下送出。": {
+    "zh-CN": "反馈草稿保存在此电脑上；文字和附件都需要你主动发送。",
+    "en": "Report drafts are saved on this computer. Text and attachments are sent only when you choose to send them."
+  },
+  "草稿無法保存。仍要關閉並捨棄尚未保存的文字嗎？": {
+    "zh-CN": "无法保存草稿。仍要关闭并放弃尚未保存的文字吗？",
+    "en": "The draft could not be saved. Close anyway and discard the unsaved text?"
+  },
+  "新回報": {
+    "zh-CN": "新建反馈",
+    "en": "New report"
+  },
+  "只傳送你填寫的內容與程式版本。附件須另行選取並同意後才上傳；不會自動附加錄音、歌曲或錯誤記錄。使用統計關閉時也能回報。": {
+    "zh-CN": "只发送你填写的内容和程序版本。附件须另外选择并同意后才会上传，不会自动附加录音、歌曲或错误日志。即使关闭使用统计，也能提交反馈。",
+    "en": "Only your entries and the app version are sent. Attachments are uploaded only after you select them and consent. Recordings, songs, and error logs are not attached automatically. Feedback works even when usage statistics are off."
+  },
+  "送出後可在「對話紀錄」查看作者回覆、補充文字及選取附件。": {
+    "zh-CN": "提交后可在“对话记录”中查看作者回复、补充文字和选择附件。",
+    "en": "After sending, use Conversations to read the author's replies, add details, and choose attachments."
+  },
+  "對話紀錄": {
+    "zh-CN": "对话记录",
+    "en": "Conversations"
+  },
+  "選擇回報以查看對話與未讀回覆。": {
+    "zh-CN": "选择反馈以查看对话和未读回复。",
+    "en": "Select a report to view its conversation and unread replies."
+  },
+  "補充回覆（最多 4000 字）": {
+    "zh-CN": "补充回复（最多 4000 字）",
+    "en": "Add a reply (up to 4000 characters)"
+  },
+  "附件只會加入所選的本人訊息。音訊上限 100 MiB；圖片上限 10 MiB。每則訊息最多 5 個附件，每份回報最多 20 個。": {
+    "zh-CN": "附件只会添加到选中的本人消息。音频上限 100 MiB，图片上限 10 MiB。每条消息最多 5 个附件，每份反馈最多 20 个。",
+    "en": "Attachments are added only to your selected message. Audio is limited to 100 MiB; images to 10 MiB. Each message can have up to 5 attachments, and each report up to 20."
+  },
+  "回報草稿尚未保存，請保留視窗內容後重試。": {
+    "zh-CN": "反馈草稿尚未保存，请保留窗口内容后重试。",
+    "en": "The report draft has not been saved. Keep the content in this window and try again."
+  },
+  "重試同一份回報": {
+    "zh-CN": "重试同一份反馈",
+    "en": "Retry this report"
+  },
+  "重試同一份回覆": {
+    "zh-CN": "重试同一份回复",
+    "en": "Retry this reply"
+  },
+  "連線尚未確認，內容與編號已保留；請稍後重試。": {
+    "zh-CN": "尚未确认连接，内容和编号已保留，请稍后重试。",
+    "en": "The connection has not been confirmed. Your content and ID have been kept. Try again later."
+  },
+  "操作尚未確認成功，內容與編號已保留；請稍後使用同一編號重試。": {
+    "zh-CN": "尚未确认操作成功，内容和编号已保留，请稍后使用同一编号重试。",
+    "en": "The operation could not be confirmed. Your content and ID have been kept. Try again later using the same ID."
+  },
+  "{0} · {1} · 未讀 {2}": {
+    "zh-CN": "{0} · {1} · 未读 {2}",
+    "en": "{0} · {1} · {2} unread"
+  },
+  "目前沒有回報紀錄。": {
+    "zh-CN": "当前没有反馈记录。",
+    "en": "No reports yet."
+  },
+  "{0} · {1}\n回報編號：{2}": {
+    "zh-CN": "{0} · {1}\n反馈编号：{2}",
+    "en": "{0} · {1}\nReport ID: {2}"
+  },
+  "作者": {
+    "zh-CN": "作者",
+    "en": "Author"
+  },
+  "我": {
+    "zh-CN": "我",
+    "en": "Me"
+  },
+  "下載 {0}（{1} MiB）": {
+    "zh-CN": "下载 {0}（{1} MiB）",
+    "en": "Download {0} ({1} MiB)"
+  },
+  "將附件加入這則訊息": {
+    "zh-CN": "将附件添加到此消息",
+    "en": "Add attachments to this message"
+  },
+  "處理中": {
+    "zh-CN": "处理中",
+    "en": "In progress"
+  },
+  "已解決": {
+    "zh-CN": "已解决",
+    "en": "Resolved"
+  },
+  "待處理": {
+    "zh-CN": "待处理",
+    "en": "Pending"
+  },
+  "附件將加入訊息：{0}": {
+    "zh-CN": "附件将添加到消息：{0}",
+    "en": "Attachments will be added to message: {0}"
+  },
+  "請先選擇一則本人訊息。": {
+    "zh-CN": "请先选择一条本人消息。",
+    "en": "Select one of your own messages first."
+  },
+  "回覆已送出。": {
+    "zh-CN": "回复已发送。",
+    "en": "Reply sent."
+  },
+  "選擇要主動上傳的音訊或圖片": {
+    "zh-CN": "选择要主动上传的音频或图片",
+    "en": "Choose audio or images to upload"
+  },
+  "支援的附件|*.wav;*.mp3;*.flac;*.ogg;*.m4a;*.aac;*.png;*.jpg;*.jpeg;*.gif;*.webp": {
+    "zh-CN": "支持的附件|*.wav;*.mp3;*.flac;*.ogg;*.m4a;*.aac;*.png;*.jpg;*.jpeg;*.gif;*.webp",
+    "en": "Supported attachments|*.wav;*.mp3;*.flac;*.ogg;*.m4a;*.aac;*.png;*.jpg;*.jpeg;*.gif;*.webp"
+  },
+  "附件數量超過限制，請減少選取檔案。": {
+    "zh-CN": "附件数量超出限制，请减少选中的文件。",
+    "en": "Too many attachments. Select fewer files."
+  },
+  "附件已選取，尚未上傳。請確認同意後按上傳。": {
+    "zh-CN": "附件已选中，尚未上传。请确认同意后点击上传。",
+    "en": "Attachments selected, but not uploaded. Confirm your consent, then select Upload."
+  },
+  "正在上傳：{0}": {
+    "zh-CN": "正在上传：{0}",
+    "en": "Uploading: {0}"
+  },
+  "選取的附件已上傳。": {
+    "zh-CN": "选中的附件已上传。",
+    "en": "Selected attachments uploaded."
+  },
+  "保存回報附件": {
+    "zh-CN": "保存反馈附件",
+    "en": "Save report attachment"
+  },
+  "所有檔案|*.*": {
+    "zh-CN": "所有文件|*.*",
+    "en": "All files|*.*"
+  },
+  "附件已保存；開啟前請確認檔案來源。": {
+    "zh-CN": "附件已保存，打开前请确认文件来源。",
+    "en": "Attachment saved. Check the file's source before opening it."
+  },
+  "取消": {
+    "zh-CN": "取消",
+    "en": "Cancel"
+  },
+  "台灣": {
+    "zh-CN": "台湾",
+    "en": "Taiwan"
+  },
+  "回報會連結程式 UUID，傳送你填寫的內容與程式版本。附件須另行選取並同意後才上傳；不會自動附加錄音、歌曲或錯誤記錄。使用統計關閉時也能回報。": {
+    "zh-CN": "反馈会关联程序 UUID，发送你填写的内容和程序版本。附件需要另行选择并同意后才上传；不会自动附加录音、歌曲或错误日志。使用统计关闭时也能反馈。",
+    "en": "Reports are linked to the app UUID and include your entries and the app version. Attachments are uploaded only after you select them and consent. Recordings, songs, and error logs are not attached automatically. Feedback works even when usage statistics are off."
+  },
+  "營運者：{0}\n聯絡：{1}\n後台處理與儲存地區：{2}\n\n自願使用統計\n用於改善軟體功能與相容性。預設關閉，須另外勾選同意。收集版本、UTC 日期、工作階段次數與分鐘、功能使用次數及分類錯誤次數；不收集音訊、錄音、媒體檔案、歌名、網址、路徑、搜尋、聊天或裝置識別碼。統計保存 {3} 天，期限清理每小時執行。\n\n手動問題與建議\n只有同意並送出後，才傳送回報、對話文字、選填聯絡方式、版本及明確選取的音檔或截圖；不會自動上傳錄音。回報與附件連結程式 UUID，以獨立憑證限制查看及回覆權限，與匿名統計分開保存，於最後活動後保存 {4} 天。到期或刪除時移除索引；未引用的附件會在安全緩衝期與清理排程後刪除，通常不超過 25 小時。程式可讀取自己的歷史對話與管理員回覆。請勿提供密碼或不必要的他人資料；送出音檔及截圖前請確認必要同意。\n\n存取與撤回\n資料由上述營運者接收，只供管理員登入查看，不出售資料。可隨時在程式內關閉使用統計；停止後清除尚未送出的佇列。統計沒有個人識別，已送出的彙總無法按個人辨識刪除。手動回報如需更正或刪除，請提供回報編號與營運者聯絡。服務設定變更時，使用統計須重新取得同意。\n\n連線與主機記錄\n傳輸使用 HTTPS。接受使用條款後，程式啟動與使用期間會傳送隨機程式 UUID、版本並確認服務狀態；伺服器記錄來源 IP 與最近連線時間，以驗證回報權限及防止濫用，不建立硬體指紋，也不將 UUID 或 IP 加入自願匿名統計。無活動且無保存中的回報後，未封鎖識別資料最多保存 365 天；生效中的封鎖紀錄保留至管理員解除。明確被封鎖時會先完成錄音保存，再倒數關閉；連線失敗不等於被封鎖。NAS、網路代理與主機其他記錄由營運者依實際環境設定及揭露。": {
+    "zh-CN": "运营者：{0}\n联系方式：{1}\n后台处理与存储地区：{2}\n\n自愿使用统计\n用于改善软件功能和兼容性。默认关闭，必须另外勾选同意。收集版本、UTC 日期、会话次数与分钟数、功能使用次数及分类错误次数；不收集音频、录音、媒体文件、歌名、网址、路径、搜索、聊天或设备标识符。统计保存 {3} 天，每小时执行一次到期清理。\n\n手动问题与建议\n只有同意并提交后，才会发送反馈、对话文字、选填联系方式、版本及明确选取的音频或截图；不会自动上传录音。反馈与附件关联程序 UUID，以独立凭证限制查看与回复权限，与匿名统计分开保存，在最后活动后保存 {4} 天。到期或删除时移除索引；未引用的附件会在安全缓冲期和清理任务后删除，通常不超过 25 小时。程序可读取自己的历史对话与管理员回复。请勿提供密码或不必要的他人资料；提交音频及截图前请确认必要同意。\n\n访问与撤回\n数据由上述运营者接收，仅供管理员登录查看，不出售数据。可随时在程序内关闭使用统计；关闭后会清除尚未发送的队列。统计不包含个人标识，已发送的汇总无法按个人识别并删除。如需更正或删除手动反馈，请提供反馈编号并联系运营者。服务配置变更时，使用统计需要重新取得同意。\n\n连接与主机日志\n使用 HTTPS 传输。接受使用条款后，程序在启动和使用期间会发送随机生成的程序 UUID 与版本并确认服务状态；服务器记录来源 IP 与最近连接时间，用于验证反馈权限及防止滥用，不建立硬件指纹，也不将 UUID 或 IP 加入自愿匿名统计。无活动且无保存中的反馈后，未封锁身份数据最多保存 365 天；生效中的封锁记录保留至管理员解除。明确被封锁时会先完成录音保存，再倒计时关闭；连接失败不等于被封锁。NAS、网络代理与主机其他日志，由运营者根据实际环境配置并披露。",
+    "en": "Operator: {0}\nContact: {1}\nProcessing and storage region: {2}\n\nVoluntary usage statistics\nUsed to improve app features and compatibility. Off by default and subject to separate consent. Collected data includes the version, UTC date, session counts and minutes, feature usage counts, and categorized error counts. Audio, recordings, media files, song titles, URLs, paths, searches, chats, and device identifiers are not collected. Statistics are kept for {3} days. Expired records are cleaned up hourly.\n\nManual problems and suggestions\nOnly after you consent and send a report will the report, conversation text, optional contact details, version, and audio or screenshots you explicitly select be transmitted. Recordings are not uploaded automatically. Reports and attachments are linked to the installation UUID, with a separate credential restricting access and replies. They are stored separately from anonymous statistics for {4} days after the last activity. When a report expires or is deleted, its attachment index is removed. Unreferenced files are deleted after a safety grace period and scheduled cleanup, usually within 25 hours. The app can retrieve your own conversation history and administrator replies. Do not provide passwords or unnecessary information about others; obtain any necessary consent before sending audio or screenshots.\n\nAccess and withdrawal\nThe operator above receives the data. Only signed-in administrators can view it; data is not sold. You can turn off usage statistics in the app at any time. This clears the unsent queue. Statistics contain no personal identifiers, so aggregates already sent cannot be identified and deleted by individual. To correct or delete a manual report, contact the operator with your report ID. Changes to service configuration require renewed consent to usage statistics.\n\nConnection and host logs\nData is transmitted over HTTPS. After you accept the terms, the app sends a random installation UUID and version and checks service status at startup and during use. The server records the source IP address and latest connection time to authorize support access and prevent abuse. It does not create a hardware fingerprint or add the UUID or IP address to optional anonymous statistics. Unblocked identity records are retained for no more than 365 days after inactivity and when no retained reports remain. Active block records remain until an administrator removes the block. An explicit blocked status causes the app to save the recording before a shutdown countdown; connection failure does not mean you are blocked. The operator configures and discloses other NAS, network proxy, and host logs according to the actual environment."
+  },
+  "手動問題與建議\n只有同意並送出後，才傳送回報、對話文字、選填聯絡方式、版本及明確選取的音檔或截圖；不會自動上傳錄音。回報與附件連結程式 UUID，以獨立憑證限制查看及回覆權限，與匿名統計分開保存，於最後活動後保存 {4} 天。到期或刪除時移除索引；未引用的附件會在安全緩衝期與清理排程後刪除，通常不超過 25 小時。程式可讀取自己的歷史對話與管理員回覆。請勿提供密碼或不必要的他人資料；送出音檔及截圖前請確認必要同意。": {
+    "zh-CN": "手动问题与建议\n只有同意并提交后，才会发送反馈、对话文字、选填联系方式、版本及明确选取的音频或截图；不会自动上传录音。反馈与附件关联程序 UUID，以独立凭证限制查看与回复权限，与匿名统计分开保存，在最后活动后保存 {4} 天。到期或删除时移除索引；未引用的附件会在安全缓冲期和清理任务后删除，通常不超过 25 小时。程序可读取自己的历史对话与管理员回复。请勿提供密码或不必要的他人资料；提交音频及截图前请确认必要同意。",
+    "en": "Manual problems and suggestions\nOnly after you consent and send a report will the report, conversation text, optional contact details, version, and audio or screenshots you explicitly select be transmitted. Recordings are not uploaded automatically. Reports and attachments are linked to the installation UUID, with a separate credential restricting access and replies. They are stored separately from anonymous statistics for {4} days after the last activity. When a report expires or is deleted, its attachment index is removed. Unreferenced files are deleted after a safety grace period and scheduled cleanup, usually within 25 hours. The app can retrieve your own conversation history and administrator replies. Do not provide passwords or unnecessary information about others; obtain any necessary consent before sending audio or screenshots."
+  },
+  "聽眾聽到人聲與伴奏同時斷音": {
+    "zh-CN": "听众听到人声与伴奏同时断音",
+    "en": "Voice and music cut out together for listeners"
+  },
+  "請一次只改一項，使用相同伴奏及說話方式比較；沒改善就還原原設定。這些步驟用於排查，不保證解決所有斷音。": {
+    "zh-CN": "请一次只改一项，使用相同伴奏和说话方式比较；没有改善就恢复原设置。这些步骤用于排查，不保证解决所有断音。",
+    "en": "Change one setting at a time. Compare using the same music and speech, and restore the original setting if it does not help. These steps help diagnose dropouts; they may not resolve every case."
+  },
+  "1. Discord 輸入裝置確認為 CABLE Output。若有「音訊子系統」，將標準（Standard）改為傳統（Legacy），依提示重新啟動 Discord 再測試；找不到此選項可略過。": {
+    "zh-CN": "1. 确认 Discord 输入设备为 CABLE Output。如果有“音频子系统”，将标准（Standard）改为传统（Legacy），按提示重启 Discord 后测试；没有此选项可跳过。",
+    "en": "1. Select CABLE Output as the Discord input device. If Audio Subsystem is available, change Standard to Legacy and restart Discord if prompted, then test again. Skip this step if the option is unavailable."
+  },
+  "2. 仍斷音時，另測「按鍵發話」，全程按住按鍵，檢查是否與自動輸入靈敏度門檻有關；每次測試後再決定保留或還原。": {
+    "zh-CN": "2. 如果仍断音，另测“按键说话”，全程按住按键，检查是否与自动输入灵敏度门槛有关；每次测试后再决定保留或恢复。",
+    "en": "2. If dropouts continue, test Push to Talk separately while holding the key throughout. This helps check whether the automatic input threshold is involved. Decide whether to keep or restore each setting after testing."
+  },
+  "3. 混音與 Discord 連線時開啟 VB-CABLE 控制面板，觀察 Push loss／Pull loss 是否持續增加。先記錄輸入、輸出、Internal SR 與 Max Latency；保留目前取樣率，不直接套用他人的緩衝數值。": {
+    "zh-CN": "3. 混音且 Discord 已连接时打开 VB-CABLE 控制面板，观察 Push loss／Pull loss 是否持续增加。先记录输入、输出、Internal SR 和 Max Latency；保留当前采样率，不直接套用他人的缓冲数值。",
+    "en": "3. Open the VB-CABLE control panel while mixing and connected to Discord. Check whether Push loss or Pull loss keeps increasing. Record the input/output formats, Internal SR and Max Latency. Keep the current sample rates and avoid copying someone else's buffer settings."
+  },
+  "4. 用雙軌錄音持續說話並播放伴奏約 30 秒，記下聽眾聽到斷音的時間。透過問題回報主動附上 -mix.wav、-mic.wav 及控制面板截圖；錄音正常仍不能完全排除程式輸出、VB-CABLE 或 Discord 問題。": {
+    "zh-CN": "4. 用双轨录音持续说话并播放伴奏约 30 秒，记录听众听到断音的时间。通过问题反馈主动附上 -mix.wav、-mic.wav 和控制面板截图；录音正常仍不能完全排除程序输出、VB-CABLE 或 Discord 问题。",
+    "en": "4. Record both tracks for about 30 seconds while speaking and playing music. Note when listeners hear a dropout. Explicitly attach -mix.wav, -mic.wav and a control-panel screenshot to a support report. A clean recording does not fully rule out the app output, VB-CABLE or Discord."
+  },
+  "本程式不會自動變更 Discord、VB-CABLE 或 Windows 音訊設定；附件需另外選取並確認上傳。": {
+    "zh-CN": "本程序不会自动更改 Discord、VB-CABLE 或 Windows 音频设置；附件需要另行选择并确认上传。",
+    "en": "The app does not automatically change Discord, VB-CABLE or Windows audio settings. Attachments require a separate selection and upload confirmation."
+  },
+  "Windows 版本不受支援": {
+    "zh-CN": "Windows 版本不受支持",
+    "en": "Unsupported Windows version"
+  },
+  "此版本不支援 Windows 10": {
+    "zh-CN": "此版本不支持 Windows 10",
+    "en": "This release does not support Windows 10"
+  },
+  "本程式目前支援 Windows 11 x64。Windows 10 無法啟動此版本，請在符合支援條件的電腦使用。": {
+    "zh-CN": "本程序目前支持 Windows 11 x64。Windows 10 无法启动此版本，请在符合支持条件的电脑上使用。",
+    "en": "This app currently supports Windows 11 x64. This release cannot start on Windows 10. Please use a computer that meets the supported requirements."
+  },
+  "偵測到的系統版本：{0}": {
+    "zh-CN": "检测到的系统版本：{0}",
+    "en": "Detected Windows version: {0}"
+  },
+  "現有設定、客服草稿及錄音會保留；程式不會自動升級 Windows 或安裝驅動。": {
+    "zh-CN": "现有设置、客服草稿和录音会保留；程序不会自动升级 Windows 或安装驱动。",
+    "en": "Your settings, support drafts and recordings are preserved. The app will not upgrade Windows or install drivers automatically."
+  },
+  "無法確認 Windows 版本，請聯絡作者。": {
+    "zh-CN": "无法确认 Windows 版本，请联系作者。",
+    "en": "Unable to determine the Windows version. Please contact the author."
+  },
+  "K 歌混音台 — 使用條款與免責聲明（第 4 版）\n作者：阿Q x Codex\n聯絡方式：Discord id:quebecliec\n\n1. 著作權與平台規則\n本軟體提供播放、混音、升降調及錄音工具，不授予歌曲、影片、歌詞、表演或其他內容的使用權。使用者應取得必要授權，遵守所在地法令及 Discord、影音網站等平台規則。請勿利用本軟體侵害他人權利或規避網站的存取限制。\n\n2. 錄音與他人隱私\n錄音會儲存完整混音與獨立乾麥克風兩個 WAV 檔。乾軌代表本軟體加入回音之前的麥克風輸入；若裝置本身混入他人聲音或效果，乾軌也可能包含。錄音、公開直播或分享前，請依法告知相關人員並取得必要同意。麥克風靜音同時套用至兩軌。\n\n3. 本機檔案與相容性\n錄音只儲存在使用者選擇的本機資料夾，不會自動上傳。請保留原始媒體並自行備份重要錄音。電腦效能、音效裝置、網路、編解碼器、網站限制及儲存空間均可能影響使用；重要直播或錄音前請先測試。斷電、磁碟損壞等情形可能造成資料不完整，復原功能無法保證完整救回。\n\n4. 更新及第三方元件\n更新檢查可自行開啟或關閉；安裝前會詢問，混音或錄音期間不執行更新或強制重新啟動。更新保留個人設定、瀏覽器資料、媒體及錄音。VB-CABLE 等第三方元件由各自作者提供，適用各自授權與條款；本軟體與 Discord、YouTube 或其他平台無隸屬或背書關係。\n\n5. 自願使用統計\n同意本使用條款不代表同意傳送使用統計。統計需獨立勾選，預設關閉；尚未設定完整隱私告知與服務前不會開放啟用。可收集軟體版本、工作階段次數與時間、功能使用次數及分類錯誤碼。不收集音訊、錄音、媒體檔案、完整路徑、歌曲網址、搜尋文字、聊天內容或裝置識別碼。不提供個人追蹤或出售資料。撤回同意即停止收集與傳送並清除尚未送出的統計；已送出的匿名彙總無法識別或單獨刪除。\n\n6. 手動問題回報與功能建議\n此功能與使用統計獨立。只有你同意並送出後，才會傳送填寫的回報、對話文字、選填聯絡方式、程式版本及明確選取的附件。音檔與截圖不會自動上傳，送出前請確認內容與相關人員同意，勿包含密碼或不必要的他人資料。回報會連結本機程式 UUID，並以獨立憑證驗證查看與回覆權限；UUID 本身不是登入密碼。程式可讀取自己的歷史回報與管理員回覆。回報與附件依告知期限保存，與匿名統計分開；如需更正或刪除請提供回報編號聯絡營運者。本機識別與對話憑證請勿分享，遺失後可能無法重新存取原對話。\n\n7. 區域網路手機遙控\n手機遙控預設關閉，由你在電腦上啟用並提供配對碼。此功能限同一區域網路，使用未加密 HTTP，請只在可信任的私人網路使用。手機只交換控制指令及必要的混音、播放與錄音狀態，不接收麥克風音訊、錄音、歌曲檔案或後台管理帳密。電腦端配對授權在停用遙控或關閉程式後失效；瀏覽器可能保存配對 Cookie，直到期限或你自行清除。可隨時撤銷所有配對。手機斷線不停止電腦混音及錄音，請在電腦確認最終狀態。\n\n8. 責任範圍\n軟體按現況提供，於法律允許範圍內不保證特定用途、不中斷或零錯誤。責任限制僅在適用法律允許範圍內有效，不排除依法不得免除的責任、故意或重大過失責任，以及使用者依法享有的強制性權利。\n\n9. 服務識別與濫用處理\n接受本條款後，程式啟動與使用期間會透過 HTTPS 向營運者確認服務狀態，傳送隨機產生並保存在本機的程式 UUID 與版本；伺服器會記錄來源 IP 與最近連線時間，用於回報權限及防止濫用。這與可撤回的自願匿名統計分開，不建立硬體指紋。未封鎖識別資料於無活動且無保存中的回報後最多保留 365 天；生效中的封鎖紀錄保留至管理員解除。管理員可封鎖 UUID 或 IP；IP 可能由多人共用，若認為有誤請聯絡作者。明確收到封鎖結果時，程式會顯示缺少使用授權並倒數關閉，先完成錄音保存，不刪除本機資料。無法連線不等於被封鎖，離線時無法即時確認新封鎖。\n\n10. 自願電腦環境與回報診斷\n基本環境分享與匿名統計分開，預設關閉。另行同意並儲存後，會以本機 UUID 傳送 Windows 名稱、發行版本、完整組建、系統與程式架構、CPU 型號及核心數、記憶體總量、WebView2 與程式版本；之後在啟動時更新。可先預覽，取消分享會停止後續更新；已送出的基本資料可另外要求刪除。後台保留最新 10 份環境，超過設定期限（最多 365 天）未更新會清除。\n回報診斷須另行擷取、預覽並確認，只包含所列電腦環境、當下本程式 CPU／記憶體用量、選用音訊設備名稱及格式、可取得的驅動版本、混音設定、程式緩衝計數、分類錯誤碼與你填寫的 Discord／VB-CABLE 觀察。診斷會連結 UUID 及指定回報，不是匿名資料。草稿與重試編號保留在本機，不自動重送；明確送出的診斷隨回報保存，每份回報最多 20 份。停用或刪除基本分享不會刪除已手動送出的回報診斷，可提供回報編號聯絡作者處理。\n不收集電腦名稱、帳號、網域、MAC、硬體序號、歌曲網址、完整檔案路徑、錄音內容或其他程序清單。音檔與截圖仍須另行選取及確認。營運者可在私人後台查看規格歷史、差異、篩選彙整與匯出診斷，只供相容性與問題處理，不出售資料。\n\n如不同意，請關閉並停止使用本軟體。條款變更會重新提示。正式對外提供前，應依實際服務地區與營運方式確認條款及個資告知。": {
+    "en": "Karaoke Mixer — Terms of Use and Disclaimer (Version 4)\nAuthor: 阿Q x Codex\nContact: Discord id:quebecliec\n\n1. Copyright and platform rules\nThis software provides playback, mixing, pitch shifting, and recording tools. It does not grant rights to use songs, videos, lyrics, performances, or any other content. You must obtain any required permissions and comply with local laws and the rules of Discord, media websites, and other platforms. Do not use this software to infringe others' rights or bypass website access restrictions.\n\n2. Recording and other people's privacy\nRecording saves two WAV files: the full mix and a separate dry microphone track. The dry track is the microphone input before this software adds echo. If the device itself mixes in other people's voices or effects, those may also be present in the dry track. Before recording, broadcasting publicly, or sharing, inform the people concerned and obtain any consent required by law. Muting the microphone affects both tracks.\n\n3. Local files and compatibility\nRecordings are saved only in the local folder you choose and are not uploaded automatically. Keep your original media and back up important recordings yourself. Computer performance, audio devices, networking, codecs, website restrictions, and available storage may affect operation. Test before important broadcasts or recordings. Power loss, disk damage, and similar events may leave data incomplete. Recovery cannot guarantee that all data will be restored.\n\n4. Updates and third-party components\nYou can turn update checks on or off. You will be asked before installation, and updates or forced restarts will not occur during mixing or recording. Updates preserve personal settings, browser data, media, and recordings. Third-party components such as VB-CABLE are provided by their respective authors and are subject to their own licenses and terms. This software is not affiliated with or endorsed by Discord, YouTube, or other platforms.\n\n5. Voluntary usage statistics\nAccepting these terms does not mean consenting to usage statistics. Statistics require separate consent and are off by default. They cannot be enabled until the full privacy notice and service are configured. Collected data may include the app version, session counts and durations, feature usage counts, and categorized error codes. Audio, recordings, media files, full paths, song URLs, search text, chat content, and device identifiers are not collected. Individuals are not tracked and data is not sold. Withdrawing consent stops collection and transmission and clears unsent statistics. Anonymous aggregates already sent cannot identify individuals or be deleted individually.\n\n6. Manual problem reports and feature requests\nThis feature is independent of usage statistics. Only after you consent and send a report will the report, conversation text, optional contact details, app version, and attachments you explicitly select be transmitted. Audio and screenshots are not uploaded automatically. Check the content and obtain any necessary consent before sending; do not include passwords or unnecessary information about others. Reports are linked to a locally stored installation UUID, with a separate credential controlling access and replies. The UUID is not a login password. The app can retrieve your own report history and administrator replies. Reports and attachments are kept for the disclosed period, separately from anonymous statistics. Contact the operator with the report ID for corrections or deletion. Do not share your local identity or conversation credential; losing them may prevent access to earlier conversations.\n\n7. Local network phone remote\nPhone remote is off by default. You enable it on your computer and provide the pairing code. This feature works only on the same local network and uses unencrypted HTTP. Use it only on a trusted private network. The phone exchanges only control commands and the necessary mixing, playback, and recording status. It does not receive microphone audio, recordings, song files, or backend administrator credentials. Pairing authorization on the computer expires when you disable remote control or close the app. The browser may retain the pairing cookie until it expires or you clear it. You can revoke all pairings at any time. Disconnecting the phone does not stop mixing or recording on the computer. Check the final status on the computer.\n\n8. Scope of liability\nThis software is provided as is. To the extent permitted by law, no guarantee is made of fitness for a particular purpose, uninterrupted operation, or error-free operation. Limitations of liability apply only where permitted by applicable law. They do not exclude liability that cannot legally be excluded, liability for intentional misconduct or gross negligence, or mandatory rights you have under the law.\n\n9. Service identification and abuse prevention\nAfter you accept these terms, the app checks service status with the operator over HTTPS at startup and during use, sending a randomly generated installation UUID stored locally and the app version. The server records the source IP address and most recent connection time to authorize support access and prevent abuse. This is separate from optional anonymous statistics, whose consent can be withdrawn, and does not create a hardware fingerprint. Unblocked identity records are retained for no more than 365 days after inactivity and when no retained reports remain. Active block records remain until an administrator removes the block. Administrators may block a UUID or IP address. IP addresses can be shared by multiple people; contact the author if you believe a block is mistaken. On receiving an explicit blocked status, the app displays a missing authorization notice and closes after a countdown, first saving the recording and keeping local data. Connection failure does not mean you are blocked; new blocks cannot be checked immediately while offline.\n\n10. Optional computer environment and support diagnostics\nBasic environment sharing is separate from anonymous usage statistics and is off by default. After separate consent is saved, the app sends the installation UUID with Windows name, release, full build, OS and app architecture, CPU model and core counts, total memory, WebView2 and app versions. It can refresh this information at startup. You may preview it first. Turning sharing off stops future refreshes; previously submitted basic data can be deleted separately. The backend keeps the latest 10 environments and clears them after the configured inactivity period, no more than 365 days.\nSupport diagnostics require separate capture, preview and confirmation. They contain the displayed environment, this app's current CPU/memory use, selected audio device names and formats, available driver versions, mixer settings, app buffer counters, classified error codes and your manually entered Discord/VB-CABLE observations. They are linked to the UUID and selected ticket and are not anonymous. Drafts and retry IDs remain locally; they are never resent automatically. Explicitly submitted diagnostics follow the ticket retention period, up to 20 snapshots per ticket. Disabling or deleting basic sharing does not remove diagnostics already submitted to tickets. Contact the author with the ticket ID for assistance.\nComputer/account/domain names, MAC addresses, hardware serials, song URLs, full file paths, recording contents and other process lists are not collected. Audio files and screenshots still require separate selection and confirmation. The operator can review environment history, changes, filtered summaries and diagnostic exports in the private admin console solely for compatibility and support, and does not sell this data.\n\nIf you do not agree, close the software and stop using it. Changes to the terms will be presented again. Before offering the software publicly, the terms and personal data notice should be reviewed for the actual service regions and operating practices.",
+    "zh-CN": "K 歌混音台 — 使用条款与免责声明（第 4 版）\n作者：阿Q x Codex\n联系方式：Discord id:quebecliec\n\n1. 著作权与平台规则\n本软件提供播放、混音、升降调和录音工具，不授予歌曲、视频、歌词、表演或其他内容的使用权。用户应取得必要授权，遵守所在地法律法规以及 Discord、影音网站等平台的规则。请勿使用本软件侵犯他人权利或绕过网站的访问限制。\n\n2. 录音与他人隐私\n录音会保存完整混音和独立干声麦克风两个 WAV 文件。干声轨是指本软件添加回声之前的麦克风输入；如果设备本身混入了他人的声音或音效，干声轨也可能包含这些内容。录音、公开直播或分享之前，请依法告知相关人员，并取得必要同意。麦克风静音同时应用于双轨。\n\n3. 本地文件与兼容性\n录音只保存在用户选择的本地文件夹中，不会自动上传。请保留原始媒体，并自行备份重要录音。电脑性能、音频设备、网络、编解码器、网站限制和存储空间都可能影响使用；重要直播或录音前请先测试。断电、磁盘损坏等情况可能造成数据不完整，恢复功能无法保证完全恢复。\n\n4. 更新与第三方组件\n可自行开启或关闭更新检查；安装前会询问，混音或录音期间不会执行更新或强制重启。更新将保留个人设置、浏览器数据、媒体和录音。VB-CABLE 等第三方组件由各自作者提供，适用其各自的许可和条款；本软件与 Discord、YouTube 或其他平台无隶属关系，也未获得其背书。\n\n5. 自愿使用统计\n同意本使用条款不代表同意发送使用统计。统计需要单独勾选，默认关闭；完整隐私说明和服务配置完成之前，不会开放启用。可收集软件版本、会话次数与时长、功能使用次数及分类错误码。不收集音频、录音、媒体文件、完整路径、歌曲网址、搜索文本、聊天内容或设备标识符。不进行个人跟踪，也不出售数据。撤回同意后，将停止收集和发送，并清除尚未发送的统计；已发送的匿名汇总无法按个人识别或单独删除。\n\n6. 手动问题反馈与功能建议\n此功能与使用统计相互独立。只有你同意并提交后，才会发送填写的反馈、对话文字、选填联系方式、程序版本及明确选取的附件。音频与截图不会自动上传，提交前请确认内容与相关人员的同意，不要包含密码或不必要的他人资料。反馈会关联本地程序 UUID，并以独立凭证验证查看与回复权限；UUID 本身不是登录密码。程序可读取自己的历史反馈与管理员回复。反馈与附件按告知期限保存，与匿名统计分开；如需更正或删除，请提供反馈编号联系运营者。请勿分享本地标识与对话凭证，遗失后可能无法重新访问原对话。\n\n7. 局域网手机遥控\n手机遥控默认关闭，由你在电脑上启用并提供配对码。此功能仅限同一局域网，使用未加密的 HTTP，请仅在可信任的专用网络中使用。手机只交换控制指令以及必要的混音、播放和录音状态，不接收麦克风音频、录音、歌曲文件或后台管理账号密码。停用遥控或关闭程序后，电脑端的配对授权即失效；浏览器可能保留配对 Cookie，直到其过期或你自行清除。可随时撤销所有配对。手机断开连接不会停止电脑上的混音和录音，请在电脑上确认最终状态。\n\n8. 责任范围\n本软件按现状提供，在法律允许范围内，不保证适合特定用途、不间断或完全无错误。责任限制仅在适用法律允许范围内有效，不排除依法不得免除的责任、故意或重大过失责任，以及用户依法享有的强制性权利。\n\n9. 服务识别与滥用处理\n接受本条款后，程序在启动及使用期间会通过 HTTPS 向运营者确认服务状态，发送随机生成并保存在本地的程序 UUID 和版本；服务器会记录来源 IP 与最近连接时间，用于反馈权限及防止滥用。这与可撤回的自愿匿名统计分开，不建立硬件指纹。未封禁的识别资料在无活动且无保留中的反馈后最多保存 365 天；生效中的封禁记录保留至管理员解除。管理员可封禁 UUID 或 IP；IP 可能由多人共用，若认为有误请联系作者。明确收到封禁结果时，程序会显示缺少使用授权并倒数关闭，先完成录音保存，不删除本地资料。无法连接不等于被封禁，离线时无法即时确认新的封禁。\n\n10. 自愿电脑环境与回报诊断\r\n基本环境分享与匿名统计分开，预设关闭。另行同意并储存後，会以本机 UUID 传送 Windows 名称、发行版本、完整组建、系统与程序架构、CPU 型号及核心数、记忆体总量、WebView2 与程序版本；之後在启动时更新。可先预览，取消分享会停止後续更新；已送出的基本资料可另外要求删除。後台保留最新 10 份环境，超过设定期限（最多 365 天）未更新会清除。\r\n回报诊断须另行撷取、预览并确认，只包含所列电脑环境、当下本程序 CPU／记忆体用量、选用音讯设备名称及格式、可取得的驱动版本、混音设定、程序缓冲计数、分类错误码与你填写的 Discord／VB-CABLE 观察。诊断会连结 UUID 及指定回报，不是匿名资料。草稿与重试编号保留在本机，不自动重送；明确送出的诊断随回报保存，每份回报最多 20 份。停用或删除基本分享不会删除已手动送出的回报诊断，可提供回报编号联络作者处理。\r\n不收集电脑名称、帐号、网域、MAC、硬体序号、歌曲网址、完整文件路径、录音内容或其他程序清单。音档与截图仍须另行选取及确认。营运者可在私人後台查看规格历史、差异、筛选汇整与汇出诊断，只供相容性与问题处理，不出售资料。\n\n如果不同意，请关闭并停止使用本软件。条款变更时将重新提示。正式对外提供前，应根据实际服务地区和运营方式确认条款及个人信息说明。"
+  },
+  "我已檢查預覽，並同意將這份診斷連結到此回報": {
+    "en": "I reviewed the preview and agree to attach these diagnostics to this ticket",
+    "zh-CN": "我已检查预览，并同意将这份诊断连结到此回报"
+  },
+  "擷取／預覽診斷": {
+    "en": "Capture / preview diagnostics",
+    "zh-CN": "撷取／预览诊断"
+  },
+  "送出這份診斷": {
+    "en": "Send these diagnostics",
+    "zh-CN": "送出这份诊断"
+  },
+  "查看已送出診斷": {
+    "en": "View submitted diagnostics",
+    "zh-CN": "查看已送出诊断"
+  },
+  "回報診斷資訊": {
+    "en": "Support diagnostics",
+    "zh-CN": "回报诊断信息"
+  },
+  "這份診斷會連結此回報與程式 UUID，包含預覽中的電腦環境、當下程式負載、選用音訊設備、混音設定與分類錯誤碼。這不是匿名統計；基本規格分享關閉時仍可單獨確認送出。": {
+    "en": "These diagnostics are linked to this ticket and installation UUID. They include the previewed computer environment, current app load, selected audio devices, mixer settings and classified error codes. They are not anonymous statistics. You can submit them separately even when basic environment sharing is off.",
+    "zh-CN": "这份诊断会连结此回报与程序 UUID，包含预览中的电脑环境、当下程序负载、选用音讯设备、混音设定与分类错误码。这不是匿名统计；基本规格分享关闭时仍可单独确认送出。"
+  },
+  "不會自動附上錄音、歌曲、網址、檔案路徑或原始錯誤記錄。診斷草稿保留在本機，重開後不自動重送。": {
+    "en": "Recordings, songs, URLs, file paths and raw error logs are not attached automatically. Diagnostic drafts remain on this computer and are not resent automatically after reopening.",
+    "zh-CN": "不会自动附上录音、歌曲、网址、文件路径或原始错误记录。诊断草稿保留在本机，重开後不自动重送。"
+  },
+  "未知／未確認": {
+    "en": "Unknown / not checked",
+    "zh-CN": "未知／未确认"
+  },
+  "標準（Standard）": {
+    "en": "Standard",
+    "zh-CN": "标准（Standard）"
+  },
+  "傳統（Legacy）": {
+    "en": "Legacy",
+    "zh-CN": "传统（Legacy）"
+  },
+  "開啟": {
+    "zh-CN": "开启",
+    "en": "on"
+  },
+  "以下 Discord／VB-CABLE 狀態由你填寫，程式不會自動讀取或修改其他軟體設定。": {
+    "en": "Enter the Discord / VB-CABLE observations below yourself. The app does not read or change settings in other apps automatically.",
+    "zh-CN": "以下 Discord／VB-CABLE 状态由你填写，程序不会自动读取或修改其他软件设定。"
+  },
+  "Discord 音訊子系統": {
+    "en": "Discord audio subsystem",
+    "zh-CN": "Discord 音讯子系统"
+  },
+  "Discord 降噪": {
+    "en": "Discord noise suppression",
+    "zh-CN": "Discord 降噪"
+  },
+  "Discord 自動增益": {
+    "en": "Discord automatic gain control",
+    "zh-CN": "Discord 自动增益"
+  },
+  "VB-CABLE loss 觀察（選填，最多 500 字）": {
+    "en": "VB-CABLE loss observations (optional, up to 500 characters)",
+    "zh-CN": "VB-CABLE loss 观察（选填，最多 500 字）"
+  },
+  "本機診斷草稿無法讀取，原檔與備份已保留。": {
+    "en": "The local diagnostic draft could not be read. The original file and backup are preserved.",
+    "zh-CN": "本机诊断草稿无法读取，原档与备份已保留。"
+  },
+  "重新擷取會取代目前預覽並建立新的編號；舊草稿會保留備份。是否繼續？": {
+    "en": "Capturing again replaces this preview and creates a new ID. A backup of the old draft is retained. Continue?",
+    "zh-CN": "重新撷取会取代目前预览并建立新的编号；旧草稿会保留备份。是否继续？"
+  },
+  "診斷已送出。": {
+    "en": "Diagnostics submitted.",
+    "zh-CN": "诊断已送出。"
+  },
+  "尚無已送出的診斷。": {
+    "en": "No diagnostics have been submitted.",
+    "zh-CN": "尚无已送出的诊断。"
+  },
+  "已送出診斷": {
+    "en": "Submitted diagnostics",
+    "zh-CN": "已送出诊断"
+  },
+  "診斷草稿無法保存。仍要關閉並捨棄尚未保存的內容嗎？": {
+    "en": "The diagnostic draft could not be saved. Close and discard the unsaved content?",
+    "zh-CN": "诊断草稿无法保存。仍要关闭并舍弃尚未保存的内容吗？"
+  },
+  "先前送出結果尚未確認；重新同意後會沿用原編號及內容重試。": {
+    "en": "The previous submission is unconfirmed. After you consent again, retrying uses the same ID and content.",
+    "zh-CN": "先前送出结果尚未确认；重新同意後会沿用原编号及内容重试。"
+  },
+  "診斷草稿未能保存；請保留原檔並稍後重試。": {
+    "en": "The diagnostic draft was not saved. Preserve the original file and try again later.",
+    "zh-CN": "诊断草稿未能保存；请保留原档并稍後重试。"
+  },
+  "診斷尚未完成，內容與編號會保留。請確認後台已更新，再用同一份內容重試。": {
+    "en": "Diagnostics could not be completed. The content and ID are preserved. Confirm that the backend is updated, then retry the same submission.",
+    "zh-CN": "诊断尚未完成，内容与编号会保留。请确认後台已更新，再用同一份内容重试。"
+  },
+  "診斷資訊過大。": {
+    "en": "The diagnostic data is too large.",
+    "zh-CN": "诊断信息过大。"
+  },
+  "診斷服務尚未設定。": {
+    "en": "The diagnostics service is not configured.",
+    "zh-CN": "诊断服务尚未设定。"
+  },
+  "預覽本機基本環境": {
+    "en": "Preview this computer's basic environment",
+    "zh-CN": "预览本机基本环境"
+  },
+  "刪除已送出的基本環境資料": {
+    "en": "Delete submitted basic environment data",
+    "zh-CN": "删除已送出的基本环境资料"
+  },
+  "基本環境資料與隱私": {
+    "en": "Basic environment and privacy",
+    "zh-CN": "基本环境资料与隐私"
+  },
+  "自願提供基本環境資料": {
+    "en": "Optional basic environment sharing",
+    "zh-CN": "自愿提供基本环境资料"
+  },
+  "這是獨立且預設關閉的選項，不是匿名使用統計。資料會連結本程式的識別碼（UUID），供作者檢查版本與硬體相容性。": {
+    "en": "This separate option is off by default. It is not anonymous usage statistics. The data is linked to this installation UUID so the author can investigate version and hardware compatibility.",
+    "zh-CN": "这是独立且预设关闭的选项，不是匿名使用统计。资料会连结本程序的识别码（UUID），供作者检查版本与硬体相容性。"
+  },
+  "基本資料包含 Windows 名稱、版本與完整組建、系統與程式架構、CPU 型號與核心數、實體記憶體總量、WebView2 及程式版本。不包含電腦名稱、帳號、網域名稱、MAC、序號、歌曲、檔案路徑、網址、錄音或原始程序清單。": {
+    "en": "Basic data includes Windows name, version and full build, OS and app architecture, CPU model and core counts, total physical memory, WebView2 and app versions. It excludes computer/account/domain names, MAC addresses, serial numbers, songs, file paths, URLs, recordings and raw process lists.",
+    "zh-CN": "基本资料包含 Windows 名称、版本与完整组建、系统与程序架构、CPU 型号与核心数、实体记忆体总量、WebView2 及程序版本。不包含电脑名称、帐号、网域名称、MAC、序号、歌曲、文件路径、网址、录音或原始程序清单。"
+  },
+  "只有同意並儲存後才會傳送基本資料，之後可在啟動時更新；取消勾選並儲存可停止後續傳送。這不代表同意送出詳細音訊診斷。": {
+    "en": "Basic data is sent only after you consent and save. It may refresh at startup afterward. Uncheck this option and save to stop future sharing. This does not consent to detailed audio diagnostics.",
+    "zh-CN": "只有同意并储存後才会传送基本资料，之後可在启动时更新；取消勾选并储存可停止後续传送。这不代表同意送出详细音讯诊断。"
+  },
+  "預覽只在本機擷取並顯示，不會上傳。尚未預覽時不會自動擷取。": {
+    "en": "Preview collects and displays data locally without uploading. No collection occurs automatically before you request a preview.",
+    "zh-CN": "预览只在本机撷取并显示，不会上传。尚未预览时不会自动撷取。"
+  },
+  "我自願提供與本程式識別碼連結的基本環境資料": {
+    "en": "I agree to share basic environment data linked to this installation",
+    "zh-CN": "我自愿提供与本程序识别码连结的基本环境资料"
+  },
+  "刪除會停用基本環境分享，並移除後台的基本環境與歷史；不會刪除已在問題回報中主動送出的詳細診斷。": {
+    "en": "Deletion disables basic sharing and removes basic environment history from the backend. Detailed diagnostics explicitly submitted to support tickets are retained.",
+    "zh-CN": "删除会停用基本环境分享，并移除後台的基本环境与历史；不会删除已在问题回报中主动送出的详细诊断。"
+  },
+  "預覽完成，尚未上傳。": {
+    "en": "Preview ready. Nothing was uploaded.",
+    "zh-CN": "预览完成，尚未上传。"
+  },
+  "基本環境分享設定已套用。": {
+    "en": "Basic environment sharing settings applied.",
+    "zh-CN": "基本环境分享设定已套用。"
+  },
+  "已關閉基本環境分享。": {
+    "en": "Basic environment sharing is off.",
+    "zh-CN": "已关闭基本环境分享。"
+  },
+  "確定停用基本環境分享並刪除後台的基本環境與歷史？已手動送出的問題回報診斷會保留。": {
+    "en": "Disable basic environment sharing and delete its backend history? Diagnostics already submitted to support tickets will remain.",
+    "zh-CN": "确定停用基本环境分享并删除後台的基本环境与历史？已手动送出的问题回报诊断会保留。"
+  },
+  "刪除基本環境資料": {
+    "en": "Delete basic environment data",
+    "zh-CN": "删除基本环境资料"
+  },
+  "基本環境與歷史已刪除；問題回報中的詳細診斷仍保留。": {
+    "en": "Basic environment history was deleted. Detailed diagnostics in support tickets remain.",
+    "zh-CN": "基本环境与历史已删除；问题回报中的详细诊断仍保留。"
+  },
+  "尚未預覽。": {
+    "en": "No preview yet.",
+    "zh-CN": "尚未预览。"
+  },
+  "目前已儲存的基本環境分享：{0}": {
+    "en": "Currently saved basic environment sharing: {0}",
+    "zh-CN": "目前已储存的基本环境分享：{0}"
+  },
+  "開": {
+    "en": "On",
+    "zh-CN": "开"
+  },
+  "關": {
+    "en": "Off",
+    "zh-CN": "关"
+  },
+  "操作仍在進行。關閉只會取消尚未完成的連線，不會撤回已儲存的分享設定。仍要關閉嗎？": {
+    "en": "An operation is in progress. Closing cancels pending communication but does not revoke sharing settings already saved. Close anyway?",
+    "zh-CN": "操作仍在进行。关闭只会取消尚未完成的连接，不会撤回已储存的分享设定。仍要关闭吗？"
+  },
+  "尚未儲存的分享選擇將捨棄，已儲存設定保持不變。仍要關閉嗎？": {
+    "en": "Unsaved sharing choices will be discarded. Saved settings will remain unchanged. Close anyway?",
+    "zh-CN": "尚未储存的分享选择将舍弃，已储存设定保持不变。仍要关闭吗？"
+  },
+  "操作已取消，請確認設定狀態後重試。": {
+    "en": "The operation was cancelled. Check the saved settings before retrying.",
+    "zh-CN": "操作已取消，请确认设定状态後重试。"
+  },
+  "操作尚未確認成功，請確認設定狀態後重試。": {
+    "en": "The operation is unconfirmed. Check the saved settings before retrying.",
+    "zh-CN": "操作尚未确认成功，请确认设定状态後重试。"
+  },
+  "基本環境分享設定已儲存；傳送或刪除尚未確認，請稍後重試。": {
+    "en": "Sharing settings were saved, but upload or deletion is unconfirmed. Try again later.",
+    "zh-CN": "基本环境分享设定已储存；传送或删除尚未确认，请稍後重试。"
+  },
+  "操作尚未確認成功；請查看目前已儲存的分享設定後重試。": {
+    "en": "The operation is unconfirmed. Review the currently saved sharing setting before retrying.",
+    "zh-CN": "操作尚未确认成功；请查看目前已储存的分享设定後重试。"
+  },
+  "作業系統": {
+    "en": "Operating system",
+    "zh-CN": "操作系统"
+  },
+  "Windows 發行版本": {
+    "en": "Windows release",
+    "zh-CN": "Windows 发行版本"
+  },
+  "系統版本": {
+    "en": "System version",
+    "zh-CN": "系统版本"
+  },
+  "完整組建編號": {
+    "en": "Full build number",
+    "zh-CN": "完整组建编号"
+  },
+  "系統架構": {
+    "en": "OS architecture",
+    "zh-CN": "系统架构"
+  },
+  "程式架構": {
+    "en": "App architecture",
+    "zh-CN": "程序架构"
+  },
+  "CPU 型號": {
+    "en": "CPU model",
+    "zh-CN": "CPU 型号"
+  },
+  "實體核心數": {
+    "en": "Physical cores",
+    "zh-CN": "实体核心数"
+  },
+  "邏輯處理器數": {
+    "en": "Logical processors",
+    "zh-CN": "逻辑处理器数"
+  },
+  "實體記憶體總量": {
+    "en": "Total physical memory",
+    "zh-CN": "实体记忆体总量"
+  },
+  "WebView2 版本": {
+    "en": "WebView2 version",
+    "zh-CN": "WebView2 版本"
+  },
+  "程式版本": {
+    "en": "App version",
+    "zh-CN": "程序版本"
+  },
+  "擷取時間": {
+    "en": "Captured at",
+    "zh-CN": "撷取时间"
+  },
+  "目前可用記憶體": {
+    "en": "Available memory",
+    "zh-CN": "目前可用记忆体"
+  },
+  "本程式工作集": {
+    "en": "App working set",
+    "zh-CN": "本程序工作集"
+  },
+  "本程式 CPU 使用率": {
+    "en": "App CPU use",
+    "zh-CN": "本程序 CPU 使用率"
+  },
+  "CPU 為約 250 ms 的本程式取樣；不是全機負載或持續監控。": {
+    "en": "CPU use is sampled for this app over about 250 ms. It is not total system load or continuous monitoring.",
+    "zh-CN": "CPU 为约 250 ms 的本程序取样；不是全机负载或持续监控。"
+  },
+  "伴奏來源": {
+    "zh-CN": "伴奏来源",
+    "en": "Music source"
+  },
+  "相容模式": {
+    "en": "Compatibility mode",
+    "zh-CN": "相容模式"
+  },
+  "麥克風音量": {
+    "en": "Microphone level",
+    "zh-CN": "麦克风音量"
+  },
+  "伴奏音量": {
+    "en": "Accompaniment level",
+    "zh-CN": "伴奏音量"
+  },
+  "伴奏監聽音量": {
+    "zh-CN": "伴奏监听音量",
+    "en": "Music monitor volume"
+  },
+  "總輸出音量": {
+    "zh-CN": "总输出音量",
+    "en": "Master output"
+  },
+  "回音比例": {
+    "en": "Echo amount",
+    "zh-CN": "回音比例"
+  },
+  "正在錄音": {
+    "en": "Recording",
+    "zh-CN": "正在录音"
+  },
+  "本程式混音格式": {
+    "en": "App mix format",
+    "zh-CN": "本程序混音格式"
+  },
+  "{0} Hz／{1} 位元浮點／{2} 聲道": {
+    "en": "{0} Hz / {1}-bit float / {2} channels",
+    "zh-CN": "{0} Hz／{1} 位元浮点／{2} 声道"
+  },
+  "設定的輸出延遲": {
+    "en": "Configured output latency",
+    "zh-CN": "设定的输出延迟"
+  },
+  "混音引擎格式與實體音效裝置格式分開列出；設定延遲不代表實測往返延遲。": {
+    "en": "The app mix format and audio-device formats are listed separately. Configured latency is not a measured round-trip delay.",
+    "zh-CN": "混音引擎格式与实体音效装置格式分开列出；设定延迟不代表实测往返延迟。"
+  },
+  "麥克風裝置": {
+    "en": "Microphone device",
+    "zh-CN": "麦克风装置"
+  },
+  "混音輸出裝置": {
+    "en": "Mix output device",
+    "zh-CN": "混音输出装置"
+  },
+  "監聽裝置": {
+    "en": "Monitor device",
+    "zh-CN": "监听装置"
+  },
+  "瀏覽器輸入緩衝": {
+    "en": "Browser input buffer",
+    "zh-CN": "浏览器输入缓冲"
+  },
+  "麥克風輸入緩衝": {
+    "en": "Microphone input buffer",
+    "zh-CN": "麦克风输入缓冲"
+  },
+  "監聽輸出緩衝": {
+    "en": "Monitor output buffer",
+    "zh-CN": "监听输出缓冲"
+  },
+  "這些是本程式的緩衝計數，不能判定為 VB-CABLE 丟包或故障原因。": {
+    "en": "These are this app's buffer counters. They do not establish VB-CABLE packet loss or the cause of a fault.",
+    "zh-CN": "这些是本程序的缓冲计数，不能判定为 VB-CABLE 丢包或故障原因。"
+  },
+  "近期分類錯誤碼": {
+    "en": "Recent classified error codes",
+    "zh-CN": "近期分类错误码"
+  },
+  "無": {
+    "en": "None",
+    "zh-CN": "无"
+  },
+  "音訊狀態": {
+    "en": "Audio state",
+    "zh-CN": "音讯状态"
+  },
+  "Discord 音訊子系統（手動填寫）": {
+    "en": "Discord audio subsystem (manual)",
+    "zh-CN": "Discord 音讯子系统（手动填写）"
+  },
+  "Discord 噪音抑制（手動填寫）": {
+    "en": "Discord noise suppression (manual)",
+    "zh-CN": "Discord 噪音抑制（手动填写）"
+  },
+  "Discord 自動增益（手動填寫）": {
+    "en": "Discord automatic gain control (manual)",
+    "zh-CN": "Discord 自动增益（手动填写）"
+  },
+  "使用者觀察（手動填寫）": {
+    "en": "User observations (manual)",
+    "zh-CN": "使用者观察（手动填写）"
+  },
+  "裝置格式": {
+    "en": "Device format",
+    "zh-CN": "装置格式"
+  },
+  "{0} Hz／{1} 位元／{2} 聲道": {
+    "en": "{0} Hz / {1}-bit / {2} channels",
+    "zh-CN": "{0} Hz／{1} 位元／{2} 声道"
+  },
+  "驅動程式版本": {
+    "en": "Driver version",
+    "zh-CN": "驱动程序版本"
+  },
+  "未知": {
+    "en": "Unknown",
+    "zh-CN": "未知"
+  },
+  "是": {
+    "en": "Yes",
+    "zh-CN": "是"
+  },
+  "否": {
+    "en": "No",
+    "zh-CN": "否"
+  },
+  "讀取不足 {0}；寫入溢位 {1}": {
+    "en": "Read underruns: {0}; write overruns: {1}",
+    "zh-CN": "读取不足 {0}；写入溢位 {1}"
+  },
+  "尚未混音": {
+    "en": "Not mixing",
+    "zh-CN": "尚未混音"
+  },
+  "本機媒體": {
+    "en": "Local media",
+    "zh-CN": "本机媒体"
+  },
+  "內建瀏覽器": {
+    "en": "Built-in browser",
+    "zh-CN": "内建浏览器"
+  },
+  "標準": {
+    "en": "Standard",
+    "zh-CN": "标准"
+  },
+  "舊版": {
+    "en": "Legacy",
+    "zh-CN": "旧版"
+  },
+  "未填寫": {
+    "en": "Not provided",
+    "zh-CN": "未填写"
+  },
+  "電腦環境／診斷設定": {
+    "en": "Computer environment / diagnostics",
+    "zh-CN": "电脑环境／诊断设定"
+  },
+  "預覽／附加診斷資訊": {
+    "en": "Preview / attach diagnostics",
+    "zh-CN": "预览／附加诊断信息"
+  },
+  "診斷資訊需另外預覽並確認，與音檔／截圖附件及匿名統計分開。": {
+    "en": "Diagnostics require a separate preview and confirmation. They are separate from file attachments and anonymous statistics.",
+    "zh-CN": "诊断信息需另外预览并确认，与音档／截图附件及匿名统计分开。"
+  },
+  "請先同意傳送電腦環境資訊。": {
+    "en": "Please consent before sharing computer environment data.",
+    "zh-CN": "请先同意传送电脑环境信息。"
+  },
+  "請先確認傳送這份診斷資訊。": {
+    "en": "Please confirm submission of these diagnostics.",
+    "zh-CN": "请先确认传送这份诊断信息。"
+  },
+  "已開啟": {
+    "en": "On",
+    "zh-CN": "已开启"
+  },
+  "已關閉": {
+    "en": "Off",
+    "zh-CN": "已关闭"
+  },
+  "10. 自願電腦環境與回報診斷\r\n基本環境分享與匿名統計分開，預設關閉。另行同意並儲存後，會以本機 UUID 傳送 Windows 名稱、發行版本、完整組建、系統與程式架構、CPU 型號及核心數、記憶體總量、WebView2 與程式版本；之後在啟動時更新。可先預覽，取消分享會停止後續更新；已送出的基本資料可另外要求刪除。後台保留最新 10 份環境，超過設定期限（最多 365 天）未更新會清除。\r\n回報診斷須另行擷取、預覽並確認，只包含所列電腦環境、當下本程式 CPU／記憶體用量、選用音訊設備名稱及格式、可取得的驅動版本、混音設定、程式緩衝計數、分類錯誤碼與你填寫的 Discord／VB-CABLE 觀察。診斷會連結 UUID 及指定回報，不是匿名資料。草稿與重試編號保留在本機，不自動重送；明確送出的診斷隨回報保存，每份回報最多 20 份。停用或刪除基本分享不會刪除已手動送出的回報診斷，可提供回報編號聯絡作者處理。\r\n不收集電腦名稱、帳號、網域、MAC、硬體序號、歌曲網址、完整檔案路徑、錄音內容或其他程序清單。音檔與截圖仍須另行選取及確認。營運者可在私人後台查看規格歷史、差異、篩選彙整與匯出診斷，只供相容性與問題處理，不出售資料。": {
+    "en": "10. Optional computer environment and support diagnostics\nBasic environment sharing is separate from anonymous usage statistics and is off by default. After separate consent is saved, the app sends the installation UUID with Windows name, release, full build, OS and app architecture, CPU model and core counts, total memory, WebView2 and app versions. It can refresh this information at startup. You may preview it first. Turning sharing off stops future refreshes; previously submitted basic data can be deleted separately. The backend keeps the latest 10 environments and clears them after the configured inactivity period, no more than 365 days.\nSupport diagnostics require separate capture, preview and confirmation. They contain the displayed environment, this app's current CPU/memory use, selected audio device names and formats, available driver versions, mixer settings, app buffer counters, classified error codes and your manually entered Discord/VB-CABLE observations. They are linked to the UUID and selected ticket and are not anonymous. Drafts and retry IDs remain locally; they are never resent automatically. Explicitly submitted diagnostics follow the ticket retention period, up to 20 snapshots per ticket. Disabling or deleting basic sharing does not remove diagnostics already submitted to tickets. Contact the author with the ticket ID for assistance.\nComputer/account/domain names, MAC addresses, hardware serials, song URLs, full file paths, recording contents and other process lists are not collected. Audio files and screenshots still require separate selection and confirmation. The operator can review environment history, changes, filtered summaries and diagnostic exports in the private admin console solely for compatibility and support, and does not sell this data.",
+    "zh-CN": "10. 自愿电脑环境与回报诊断\r\n基本环境分享与匿名统计分开，预设关闭。另行同意并储存後，会以本机 UUID 传送 Windows 名称、发行版本、完整组建、系统与程序架构、CPU 型号及核心数、记忆体总量、WebView2 与程序版本；之後在启动时更新。可先预览，取消分享会停止後续更新；已送出的基本资料可另外要求删除。後台保留最新 10 份环境，超过设定期限（最多 365 天）未更新会清除。\r\n回报诊断须另行撷取、预览并确认，只包含所列电脑环境、当下本程序 CPU／记忆体用量、选用音讯设备名称及格式、可取得的驱动版本、混音设定、程序缓冲计数、分类错误码与你填写的 Discord／VB-CABLE 观察。诊断会连结 UUID 及指定回报，不是匿名资料。草稿与重试编号保留在本机，不自动重送；明确送出的诊断随回报保存，每份回报最多 20 份。停用或删除基本分享不会删除已手动送出的回报诊断，可提供回报编号联络作者处理。\r\n不收集电脑名称、帐号、网域、MAC、硬体序号、歌曲网址、完整文件路径、录音内容或其他程序清单。音档与截图仍须另行选取及确认。营运者可在私人後台查看规格历史、差异、筛选汇整与汇出诊断，只供相容性与问题处理，不出售资料。"
+  },
+  "麥克風額外增益": {
+    "en": "Extra microphone gain",
+    "zh-CN": "麦克风额外增益"
+  },
+  "0 dB 不加強；提高增益也會放大底噪。": {
+    "en": "0 dB adds no gain. Increasing gain also raises background noise.",
+    "zh-CN": "0 dB 不增强；提高增益也会放大底噪。"
+  },
+  "人聲增益限幅中，請降低麥克風音量或額外增益。": {
+    "en": "Microphone boost is limiting. Reduce microphone volume or extra gain.",
+    "zh-CN": "人声增益限幅中，请降低麦克风音量或额外增益。"
+  },
+  "Windows 相容性提醒": {
+    "zh-CN": "Windows 兼容性提醒",
+    "en": "Windows compatibility notice"
+  },
+  "Windows 10 相容性提醒": {
+    "zh-CN": "Windows 10 兼容性提醒",
+    "en": "Windows 10 compatibility notice"
+  },
+  "無法確認 Windows 版本，仍可繼續使用": {
+    "zh-CN": "无法确认 Windows 版本，仍可继续使用",
+    "en": "Windows version could not be confirmed. You can continue."
+  },
+  "未確認": {
+    "zh-CN": "未确认",
+    "en": "Not confirmed"
+  },
+  "建議使用 Windows 11 x64。Windows 10 仍可啟動，但部分音訊擷取或播放器功能可能無法使用；實際相容性取決於系統與驅動。": {
+    "zh-CN": "建议使用 Windows 11 x64。Windows 10 仍可启动，但部分音频捕获或播放器功能可能无法使用；实际兼容性取决于系统与驱动。",
+    "en": "Windows 11 x64 is recommended. Windows 10 can still start the app, but some audio capture or player features may be unavailable. Compatibility depends on your system and drivers."
+  },
+  "這只是提醒，關閉此視窗後會繼續啟動。遇到問題時，可在程式內附上診斷資訊回報。": {
+    "zh-CN": "这只是提醒，关闭此窗口后会继续启动。遇到问题时，可在程序内附上诊断信息反馈。",
+    "en": "This is only a notice. Closing it continues startup. If you encounter a problem, attach diagnostics to a support ticket in the app."
+  },
+  "繼續使用": {
+    "zh-CN": "继续使用",
+    "en": "Continue"
+  },
+  "套用此項": {
+    "zh-CN": "应用此项",
+    "en": "Apply this setting"
+  },
+  "我同意以 HTTPS 分享本次調音狀態與指令；不傳音訊或檔案，連線結束清除暫存。": {
+    "zh-CN": "我同意通过 HTTPS 分享本次调音状态与指令；不传输音频或文件，连接结束后清除暂存数据。",
+    "en": "I agree to share tuning state and commands for this session over HTTPS. No audio or files are sent; temporary data is cleared when the session ends."
+  },
+  "混音": {
+    "zh-CN": "混音",
+    "en": "Mix"
+  },
+  "產生協助碼": {
+    "zh-CN": "生成协助码",
+    "en": "Generate assistance code"
+  },
+  "連線並申請協助": {
+    "zh-CN": "连接并申请协助",
+    "en": "Connect and request access"
+  },
+  "結束協助並撤回權限": {
+    "zh-CN": "结束协助并撤销权限",
+    "en": "End assistance and revoke access"
+  },
+  "複製協助碼": {
+    "zh-CN": "复制协助码",
+    "en": "Copy assistance code"
+  },
+  "允許本次協助": {
+    "zh-CN": "允许本次协助",
+    "en": "Allow this assistance session"
+  },
+  "拒絕並結束": {
+    "zh-CN": "拒绝并结束",
+    "en": "Decline and end"
+  },
+  "放棄編輯並讀取目前設定": {
+    "zh-CN": "放弃编辑并读取当前设置",
+    "en": "Discard edits and load current settings"
+  },
+  "尚未連線": {
+    "zh-CN": "尚未连接",
+    "en": "Not connected"
+  },
+  "請先勾選本次分享同意，再選擇主機或協助者。": {
+    "zh-CN": "请先勾选本次分享同意，再选择主机或协助者。",
+    "en": "First consent to sharing for this session, then choose to host or help."
+  },
+  "跨網路協助調音": {
+    "zh-CN": "跨网络协助调音",
+    "en": "Remote tuning assistance"
+  },
+  "雙方開啟同一程式，以 10 位協助碼連線。主機必須另外按下允許，才會開放所選調音權限。": {
+    "zh-CN": "双方打开本程序，通过 10 位协助码连接。主机必须另行点击允许，才会开放所选调音权限。",
+    "en": "Both people open this app and connect using a 10-digit assistance code. The host must explicitly approve before the selected tuning controls become available."
+  },
+  "請只將協助碼交給信任的人。離線或結束即停止授權，本機混音會繼續。": {
+    "zh-CN": "请只将协助码交给信任的人。离线或结束后即停止授权，本机混音会继续。",
+    "en": "Share the code only with someone you trust. Going offline or ending the session revokes access; local mixing continues."
+  },
+  "主機：讓別人協助這台電腦": {
+    "zh-CN": "主机：让别人协助这台电脑",
+    "en": "Host: get help with this computer"
+  },
+  "允許分享的調音範圍（至少一組；連線期間固定）：": {
+    "zh-CN": "允许分享的调音范围（至少一组；连接期间固定）：",
+    "en": "Allowed controls (select at least one group; fixed for this session):"
+  },
+  "協助者：調整另一台電腦": {
+    "zh-CN": "协助者：调整另一台电脑",
+    "en": "Helper: adjust another computer"
+  },
+  "輸入對方的 10 位協助碼": {
+    "zh-CN": "输入对方的 10 位协助码",
+    "en": "Enter the other person’s 10-digit assistance code"
+  },
+  "有協助者申請連線。允許對方調整已勾選的項目嗎？": {
+    "zh-CN": "有协助者申请连接。允许对方调整已勾选的项目吗？",
+    "en": "A helper has requested access. Allow them to adjust the selected controls?"
+  },
+  "允許的調音項目": {
+    "zh-CN": "允许的调音项目",
+    "en": "Allowed tuning controls"
+  },
+  "編輯時會保留原版本。若主機已變更，套用可能發生衝突；請重新讀取後再手動操作。": {
+    "zh-CN": "编辑时会保留原版本。如果主机设置已变更，应用时可能发生冲突；请重新读取后再手动操作。",
+    "en": "Edits retain their original revision. If the host changes settings, applying an edit may conflict. Reload the settings before trying again manually."
+  },
+  "麥克風音量（%）": {
+    "zh-CN": "麦克风音量（%）",
+    "en": "Microphone volume (%)"
+  },
+  "麥克風額外增益（dB）": {
+    "zh-CN": "麦克风额外增益（dB）",
+    "en": "Microphone boost (dB)"
+  },
+  "啟用麥克風噪音門": {
+    "zh-CN": "启用麦克风噪声门",
+    "en": "Enable microphone noise gate"
+  },
+  "噪音門門檻（dB）": {
+    "zh-CN": "噪声门阈值（dB）",
+    "en": "Noise gate threshold (dB)"
+  },
+  "伴奏輸出（聽眾，%）": {
+    "zh-CN": "伴奏输出（听众，%）",
+    "en": "Backing output (audience, %)"
+  },
+  "伴奏監聽（自己，%）": {
+    "zh-CN": "伴奏监听（自己，%）",
+    "en": "Backing monitor (you, %)"
+  },
+  "伴奏升降 Key": {
+    "zh-CN": "伴奏升降调",
+    "en": "Backing pitch"
+  },
+  "混音輸出（聽眾，%）": {
+    "zh-CN": "混音输出（听众，%）",
+    "en": "Mix output (audience, %)"
+  },
+  "人聲回音（%）": {
+    "zh-CN": "人声回声（%）",
+    "en": "Vocal echo (%)"
+  },
+  "本次連線最長 1 小時；協助碼 5 分鐘有效。只傳調音狀態與指令，不提供音訊、檔案、播放或錄音控制。": {
+    "zh-CN": "本次连接最长 1 小时；协助码 5 分钟内有效。只传输调音状态与指令，不提供音频、文件、播放或录音控制。",
+    "en": "A session lasts up to 1 hour; the code is valid for 5 minutes. Only tuning state and commands are sent. Audio, files, playback and recording controls are not shared."
+  },
+  "協助碼已複製。請只提供給信任的人。": {
+    "zh-CN": "协助码已复制。请只提供给信任的人。",
+    "en": "Code copied. Share it only with someone you trust."
+  },
+  "暫時無法複製，請手動抄下協助碼。": {
+    "zh-CN": "暂时无法复制，请手动记下协助码。",
+    "en": "Unable to copy right now. Write down the assistance code manually."
+  },
+  "協助碼有效至：{0}\n本次連線截止：{1}": {
+    "zh-CN": "协助码有效至：{0}\n本次连接截止：{1}",
+    "en": "Code expires: {0}\nSession ends: {1}"
+  },
+  "輸入依據版本：{0}": {
+    "zh-CN": "输入所依据的版本：{0}",
+    "en": "Editing revision: {0}"
+  },
+  "請至少允許一組調音權限。": {
+    "zh-CN": "请至少允许一组调音权限。",
+    "en": "Allow at least one group of tuning controls."
+  },
+  "請輸入 10 位數字協助碼。": {
+    "zh-CN": "请输入 10 位数字协助码。",
+    "en": "Enter a 10-digit assistance code."
+  },
+  "目前角色：主機": {
+    "zh-CN": "当前角色：主机",
+    "en": "Current role: host"
+  },
+  "目前角色：協助者": {
+    "zh-CN": "当前角色：协助者",
+    "en": "Current role: helper"
+  },
+  "正在建立安全連線，請稍候。": {
+    "zh-CN": "正在建立安全连接，请稍候。",
+    "en": "Establishing a secure connection. Please wait."
+  },
+  "等待協助者輸入代碼；連線申請仍需要你明確允許。": {
+    "zh-CN": "等待协助者输入代码；连接申请仍需要你明确允许。",
+    "en": "Waiting for a helper to enter the code. You must still explicitly approve their request."
+  },
+  "已送出連線申請，等待主機允許。": {
+    "zh-CN": "已发送连接申请，等待主机允许。",
+    "en": "Request sent. Waiting for the host to approve."
+  },
+  "無法建立協助連線。請確認代碼、服務設定與網路後重新勾選同意。": {
+    "zh-CN": "无法建立协助连接。请确认代码、服务设置与网络后，重新勾选同意。",
+    "en": "Unable to connect for assistance. Check the code, service settings and network, then consent again."
+  },
+  "已拒絕協助申請；本機混音不受影響。": {
+    "zh-CN": "已拒绝协助申请；本机混音不受影响。",
+    "en": "Assistance request declined. Local mixing is unaffected."
+  },
+  "協助已允許；可隨時結束並撤回權限。": {
+    "zh-CN": "协助已获允许；可随时结束并撤销权限。",
+    "en": "Assistance approved. You can end the session and revoke access at any time."
+  },
+  "連線無法確認，已停止授權；本機混音會繼續。": {
+    "zh-CN": "无法确认连接，已停止授权；本机混音会继续。",
+    "en": "The connection could not be confirmed, so access has been revoked. Local mixing continues."
+  },
+  "本次協助已到期，已停止授權；本機混音會繼續。": {
+    "zh-CN": "本次协助已到期，已停止授权；本机混音会继续。",
+    "en": "This assistance session has expired and access has been revoked. Local mixing continues."
+  },
+  "有協助者申請連線，請選擇允許或拒絕。": {
+    "zh-CN": "有协助者申请连接，请选择允许或拒绝。",
+    "en": "A helper has requested access. Choose Allow or Decline."
+  },
+  "已套用協助者的調音指令。": {
+    "zh-CN": "已应用协助者的调音指令。",
+    "en": "The helper’s tuning command was applied."
+  },
+  "調音指令已過期、衝突或超出允許範圍，未套用。": {
+    "zh-CN": "调音指令已过期、发生冲突或超出允许范围，未应用。",
+    "en": "The tuning command expired, conflicted or exceeded the allowed scope. It was not applied."
+  },
+  "已獲主機允許，可調整下列項目。只會傳送你手動套用的指令。": {
+    "zh-CN": "已获主机允许，可调整下列项目。只会发送你手动应用的指令。",
+    "en": "The host has approved access to the controls below. Only commands you manually apply are sent."
+  },
+  "主機已確認套用。": {
+    "zh-CN": "主机已确认应用。",
+    "en": "The host confirmed the setting was applied."
+  },
+  "主機設定已變更，未套用；已讀取目前設定，請手動重試。": {
+    "zh-CN": "主机设置已变更，未应用；已读取当前设置，请手动重试。",
+    "en": "The host’s settings changed, so the command was not applied. Current settings have been loaded; try again manually."
+  },
+  "指令已過期，未套用；請確認目前設定後再手動操作。": {
+    "zh-CN": "指令已过期，未应用；请确认当前设置后再手动操作。",
+    "en": "The command expired and was not applied. Check the current settings before making another adjustment manually."
+  },
+  "操作結果尚未確認；請確認目前設定，不會自動重送。": {
+    "zh-CN": "操作结果尚未确认；请确认当前设置，不会自动重发。",
+    "en": "The result is not yet confirmed. Check the current settings; the command will not be resent automatically."
+  },
+  "目前版本：{0}": {
+    "zh-CN": "当前版本：{0}",
+    "en": "Current revision: {0}"
+  },
+  "麥克風原始輸入：{0:0.0} dBFS": {
+    "zh-CN": "麦克风原始输入：{0:0.0} dBFS",
+    "en": "Raw microphone input: {0:0.0} dBFS"
+  },
+  "噪音門未啟用": {
+    "zh-CN": "噪声门未启用",
+    "en": "Noise gate disabled"
+  },
+  "噪音門開啟，人聲通過": {
+    "zh-CN": "噪声门打开，人声通过",
+    "en": "Noise gate open; voice passes through"
+  },
+  "噪音門關閉，抑制底噪": {
+    "zh-CN": "噪声门关闭，抑制底噪",
+    "en": "Noise gate closed; background noise suppressed"
+  },
+  "不支援的監聽或升降 Key 項目會停用。調音不會開始播放或錄音。": {
+    "zh-CN": "不支持的监听或升降调项目会被禁用。调音不会启动播放或录音。",
+    "en": "Unsupported monitoring or pitch controls are disabled. Tuning does not start playback or recording."
+  },
+  "請輸入範圍內的有效數值；升降 Key 須為整數。": {
+    "zh-CN": "请输入范围内的有效数值；升降调必须为整数。",
+    "en": "Enter a valid value within range. Pitch must be a whole number."
+  },
+  "指令傳送中；確認結果前無法傳送下一項。": {
+    "zh-CN": "正在发送指令；确认结果前无法发送下一项。",
+    "en": "Sending the command. Wait for confirmation before sending another setting."
+  },
+  "指令等待主機確認；不會自動重送。": {
+    "zh-CN": "指令等待主机确认；不会自动重发。",
+    "en": "Waiting for the host to confirm the command. It will not be resent automatically."
+  },
+  "操作結果尚未確認，已停止授權；請確認目前設定，不會自動重送。": {
+    "zh-CN": "操作结果尚未确认，已停止授权；请确认当前设置，不会自动重发。",
+    "en": "The result could not be confirmed, so access has been revoked. Check the current settings; the command will not be resent automatically."
+  },
+  "協助已結束；本機混音不受影響。": {
+    "zh-CN": "协助已结束；本机混音不受影响。",
+    "en": "Assistance ended. Local mixing is unaffected."
+  },
+  "噪音門已關閉": {
+    "zh-CN": "噪声门已禁用",
+    "en": "Noise gate disabled"
+  },
+  "開始混音後顯示收音狀態": {
+    "zh-CN": "开始混音后显示收音状态",
+    "en": "Input status appears when mixing starts"
+  },
+  "收音開啟": {
+    "zh-CN": "收音开启",
+    "en": "Microphone gate open"
+  },
+  "低於門檻，收音關閉": {
+    "zh-CN": "低于阈值，收音关闭",
+    "en": "Below threshold; microphone gate closed"
+  },
+  "原始收音 {0} dB": {
+    "zh-CN": "原始输入 {0} dB",
+    "en": "Raw input {0} dB"
+  },
+  "跨網路協助調音須另行同意及允許，僅分享控制狀態；可隨時結束撤權，不傳音訊或檔案。": {
+    "zh-CN": "跨网络协助调音须另行同意并明确允许，仅分享控制状态；可随时结束并撤销权限，不传输音频或文件。",
+    "en": "Remote tuning assistance requires separate consent and approval. Only control state is shared; end the session at any time to revoke access. No audio or files are transmitted."
+  },
+  "跨網路協助調音\n預設不連線；每次分享或協助前須另外勾選同意。以 HTTPS 將本次音量、增益、噪音門、回音、升降 Key、監聽能力與必要控制狀態傳至營運者伺服器，連結雙方程式 UUID 以驗證權限，沿用來源 IP 防濫用。主機明確允許後，配對協助者只能調整允許項目，不取得管理員權限。伺服器只在記憶體暫存本場狀態與有界指令回條，最長一小時；結束、失聯或服務重啟即撤權並清除暫存。無音訊、歌曲、檔案或錄音傳輸，不永久保存調音歷史。套用後的設定保存在主機，結束協助不自動還原。可隨時結束；連線中斷不停止本機混音，未確認的指令不自動重送。請只把協助碼交給信任的人。": {
+    "zh-CN": "跨网络协助调音\n默认不连接；每次分享或协助前须另行勾选同意。通过 HTTPS 将本次音量、增益、噪声门、回声、升降调、监听能力与必要控制状态传至运营者服务器，关联双方程序 UUID 以验证权限，并继续使用来源 IP 防止滥用。主机明确允许后，配对的协助者只能调整获准项目，不会获得管理员权限。服务器仅在内存中暂存本次状态与有数量限制的指令回执，最长一小时；结束、失联或服务重启后立即撤销权限并清除暂存数据。不传输音频、歌曲、文件或录音，不永久保存调音历史。应用后的设置保存在主机，结束协助不会自动还原。可随时结束；连接中断不会停止本机混音，未确认的指令不会自动重发。请只把协助码交给信任的人。",
+    "en": "Remote tuning assistance\nDisconnected by default. Separate consent is required before each sharing or assistance session. HTTPS sends the session’s volume, gain, noise gate, echo, pitch, monitoring capabilities and necessary control state to the operator’s server. Both app UUIDs are linked to verify permissions; source IP addresses continue to be used to prevent abuse. After the host explicitly approves access, the paired helper can adjust only the allowed controls and receives no administrator privileges. The server temporarily holds session state and a bounded set of command acknowledgments in memory for up to one hour. Ending the session, losing contact or restarting the service revokes access and clears temporary data. No audio, songs, files or recordings are transmitted, and no permanent tuning history is kept. Applied settings remain on the host; ending assistance does not automatically restore earlier settings. Either party can end the session at any time. Losing the connection does not stop local mixing, and unconfirmed commands are not resent automatically. Share the code only with someone you trust."
+  },
+  "越接近 0，越大聲才收音；門檻太高會切掉輕聲或尾音。作用於監聽及兩軌中的麥克風，伴奏不變。": {
+    "zh-CN": "越接近 0，需要越大声才收音；门槛太高会切掉轻声或尾音。作用于监听及双轨中的麦克风，伴奏不变。",
+    "en": "Closer to 0 requires a louder voice. A high threshold can cut quiet words or tails. Applies to the microphone in monitoring and both recordings; music is unchanged."
+  },
+  "伴奏時間偏移（OFFSET）": {
+    "zh-CN": "伴奏时间偏移（OFFSET）",
+    "en": "Music timing offset (audience)"
+  },
+  "直接輸入 0～2000 毫秒；數值越大，聽眾伴奏越晚播放。": {
+    "zh-CN": "直接输入 0～2000 毫秒；数值越大，听众伴奏越晚播放。",
+    "en": "Enter 0–2000 milliseconds. Higher values delay the audience music further."
+  },
+  "0～2000 ms；只延後聽眾伴奏與混音錄音，自己的伴奏監聽及乾麥克風軌不變。": {
+    "zh-CN": "0～2000 ms；仅延后听众伴奏与混音录音，自己的伴奏监听及干麦克风轨不变。",
+    "en": "0–2000 ms. Delays music for the audience and mixed recording only. Your music monitor and dry microphone track stay unchanged."
+  },
+  "阿Q K歌": {
+    "zh-CN": "阿Q K歌",
+    "en": "阿Q K歌"
+  },
+  "混音台": {
+    "zh-CN": "混音台",
+    "en": "Mixer"
+  },
+  "裝置與來源": {
+    "zh-CN": "设备与来源",
+    "en": "Devices & source"
+  },
+  "錄音與檔案": {
+    "zh-CN": "录音与文件",
+    "en": "Recordings"
+  },
+  "遙控與設定": {
+    "zh-CN": "遥控与设置",
+    "en": "Remote & settings"
+  },
+  "切換主題": {
+    "zh-CN": "切换主题",
+    "en": "Toggle theme"
+  },
+  "切換深色／淺色模式": {
+    "zh-CN": "切换深色／浅色模式",
+    "en": "Switch dark / light theme"
+  },
+  "你的聲音，調成剛剛好。": {
+    "zh-CN": "把你的声音调到恰到好处。",
+    "en": "Your sound, just right."
+  },
+  "設定一次，安心開唱。": {
+    "zh-CN": "设置一次，安心开唱。",
+    "en": "Set up once. Ready to sing."
+  },
+  "把這次的好聲音留下來。": {
+    "zh-CN": "把这次的好声音留下来。",
+    "en": "Keep your next great performance."
+  },
+  "需要時再打開，唱歌時更專注。": {
+    "zh-CN": "需要时再打开，唱歌时更专注。",
+    "en": "Stay focused on singing."
+  },
+  "切換來源": {
+    "zh-CN": "切换来源",
+    "en": "Change source"
+  },
+  "影片與歌詞在獨立視窗顯示": {
+    "zh-CN": "视频与歌词在独立窗口显示",
+    "en": "Video and lyrics open in a separate window"
+  },
+  "擷取所選瀏覽器所有分頁的聲音。": {
+    "zh-CN": "采集所选浏览器全部标签页的声音。",
+    "en": "Captures audio from all tabs in the selected browser."
+  },
+  "影片／歌詞": {
+    "zh-CN": "视频／歌词",
+    "en": "Video / lyrics"
+  },
+  "聽眾聽到": {
+    "zh-CN": "听众听到",
+    "en": "Audience hears"
+  },
+  "送往 Discord 與完整混音錄音": {
+    "zh-CN": "发送至 Discord 与完整混音录音",
+    "en": "Sent to Discord and the mixed recording"
+  },
+  "自己聽到": {
+    "zh-CN": "自己听到",
+    "en": "You hear"
+  },
+  "只影響你的耳機": {
+    "zh-CN": "仅影响你的耳机",
+    "en": "Only your headphones"
+  },
+  "直接輸入 0～150%；100% 是原音量，0% 為靜音。": {
+    "zh-CN": "直接输入 0～150%；100% 是原音量，0% 为静音。",
+    "en": "Enter 0–150%. 100% is the original level; 0% is silent."
+  },
+  "雙軌錄音": {
+    "zh-CN": "双轨录音",
+    "en": "Dual-track recording"
+  },
+  "完整混音 + 乾麥克風 · WAV": {
+    "zh-CN": "完整混音 + 干麦克风 · WAV",
+    "en": "Full mix + dry microphone · WAV"
+  },
+  "進階調音": {
+    "zh-CN": "高级调音",
+    "en": "Advanced tuning"
+  },
+  "噪音門{0} · Key {1} · 偏移 {2} ms": {
+    "zh-CN": "噪声门{0} · Key {1} · 偏移 {2} ms",
+    "en": "Gate {0} · Key {1} · Offset {2} ms"
+  },
+  "+0% 不加強；提高增益也會放大底噪。": {
+    "zh-CN": "+0% 不增强；提高增益也会放大底噪。",
+    "en": "+0% adds no gain. Increasing gain also raises background noise."
+  },
+  "門檻太高會切掉輕聲或尾音。": {
+    "zh-CN": "阈值过高会切掉轻声或尾音。",
+    "en": "A high threshold can cut off quiet speech or word endings."
+  },
+  "只調整人聲效果。": {
+    "zh-CN": "仅调整人声效果。",
+    "en": "Affects voice effects only."
+  },
+  "±12 半音；速度與人聲不變。": {
+    "zh-CN": "±12 半音；速度与人声不变。",
+    "en": "±12 semitones. Speed and voice remain unchanged."
+  },
+  "只延後聽眾伴奏與混音錄音，自己的監聽不變。": {
+    "zh-CN": "仅延后听众伴奏与混音录音，自己的监听不变。",
+    "en": "Delays audience music and the mixed recording only. Your monitor stays unchanged."
+  },
+  "對齊人聲與伴奏": {
+    "zh-CN": "对齐人声与伴奏",
+    "en": "Align voice and music"
+  },
+  "人聲比伴奏慢時，增加伴奏時間偏移，請聽眾協助確認。": {
+    "zh-CN": "人声比伴奏慢时，增加伴奏时间偏移，请听众协助确认。",
+    "en": "If the voice is late, increase the music offset and ask a listener to check."
+  },
+  "影片畫面與歌詞時間不隨設定移動。": {
+    "zh-CN": "视频画面与歌词时间不随设置移动。",
+    "en": "Video and lyrics timing stays unchanged."
+  },
+  "使用說明": {
+    "zh-CN": "使用说明",
+    "en": "Help"
+  },
+  "Discord 輸入裝置選擇 CABLE Output。": {
+    "zh-CN": "Discord 输入设备选择 CABLE Output。",
+    "en": "Select CABLE Output as your Discord input."
+  },
+  "音訊裝置": {
+    "zh-CN": "音频设备",
+    "en": "Audio devices"
+  },
+  "第一次設定完成後，平常開唱直接使用混音台。": {
+    "zh-CN": "首次设置完成后，日常开唱直接使用混音台。",
+    "en": "After setup, use the mixer for everyday singing."
+  },
+  "外部瀏覽器由原播放器直接出聲；內建相容模式及本機歌曲可分開調整自己與聽眾音量。": {
+    "zh-CN": "外部浏览器由原播放器直接播放；内置兼容模式及本地歌曲可分别调整自己与听众音量。",
+    "en": "External browsers play directly. Built-in compatibility mode and local songs support independent audience and monitor levels."
+  },
+  "回到混音台": {
+    "zh-CN": "返回混音台",
+    "en": "Back to mixer"
+  },
+  "保存位置": {
+    "zh-CN": "保存位置",
+    "en": "Save location"
+  },
+  "協助調音": {
+    "zh-CN": "协助调音",
+    "en": "Tuning assistance"
+  },
+  "手機遙控與跨網協助各自保留配對及同意流程。": {
+    "zh-CN": "手机遥控与跨网络协助分别保留配对及同意流程。",
+    "en": "Phone remote and internet assistance each require their existing pairing and consent steps."
+  },
+  "偏好設定與支援": {
+    "zh-CN": "偏好设置与支持",
+    "en": "Preferences & support"
+  },
+  "麥克風額外增益（%）": {
+    "zh-CN": "麦克风额外增益（%）",
+    "en": "Extra microphone gain (%)"
+  },
+  "自己的伴奏音量不影響聽眾或錄音。": {
+    "zh-CN": "自己的伴奏音量不影响听众或录音。",
+    "en": "Your music monitor does not affect the audience or recording."
+  }
+}

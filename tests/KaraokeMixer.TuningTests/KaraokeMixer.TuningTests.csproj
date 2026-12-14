@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/Shared/TuningContracts.cs" Link="TuningContracts.cs" />
+    <Compile Include="../../src/Shared/ChoirContracts.cs" Link="ChoirContracts.cs" />
+    <Compile Include="../../src/Shared/AutomaticErrorReport.cs" Link="AutomaticErrorReport.cs" />
+    <Compile Include="../../src/KaraokeMixer.App/TuningClient.cs" Link="TuningClient.cs" />
+    <Compile Include="../../src/KaraokeMixer.App/ClientIdentity.cs" Link="ClientIdentity.cs" />
+    <Compile Include="../../src/KaraokeMixer.App/ClientAccess.cs" Link="ClientAccess.cs" />
+    <Compile Include="../../src/KaraokeMixer.App/UsageClient.cs" Link="UsageClient.cs" />
+    <Compile Include="../../src/KaraokeMixer.App/UserSettings.cs" Link="UserSettings.cs" />
+  </ItemGroup>
+</Project>
